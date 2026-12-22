@@ -1,0 +1,1023 @@
+{
+ "schemaVersion": 2,
+ "id": "lesson-01",
+ "number": 1,
+ "level": "N5",
+ "contentVersion": 1,
+ "status": "draft",
+ "title": "Names, countries and jobs",
+ "scene": "scene-01-kagoshima",
+ "vocabulary": [
+  {
+   "id": "l01-watashi",
+   "text": "{私|わたし}",
+   "reading": "わたし",
+   "english": "I, me",
+   "taglish": "ako",
+   "type": "people",
+   "audio": "watashi.mp3"
+  },
+  {
+   "id": "l01-anata",
+   "text": "あなた",
+   "reading": "あなた",
+   "english": "you",
+   "taglish": "ikaw, kayo",
+   "type": "people",
+   "audio": "anata.mp3"
+  },
+  {
+   "id": "l01-anohito",
+   "text": "あの{人|ひと}",
+   "reading": "あのひと",
+   "english": "that person, he, she",
+   "taglish": "ang taong iyon, siya",
+   "type": "people",
+   "audio": "anohito.mp3",
+   "group": "that-person",
+   "confusedWith": [
+    "l01-anata"
+   ]
+  },
+  {
+   "id": "l01-anokata",
+   "text": "あの{方|かた}",
+   "reading": "あのかた",
+   "english": "that person (polite)",
+   "taglish": "siya po, magalang",
+   "type": "people",
+   "audio": "anokata.mp3",
+   "group": "that-person"
+  },
+  {
+   "id": "l01-san",
+   "text": "～さん",
+   "reading": "～さん",
+   "english": "Mr., Ms. (after a name)",
+   "taglish": "G., Gng., Bb.",
+   "type": "suffix",
+   "audio": "san.mp3",
+   "spoken": "田中さん"
+  },
+  {
+   "id": "l01-chan",
+   "text": "～ちゃん",
+   "reading": "～ちゃん",
+   "english": "(added to a child’s name)",
+   "taglish": "para sa pangalan ng bata",
+   "type": "suffix",
+   "audio": "chan.mp3",
+   "spoken": "ななこちゃん"
+  },
+  {
+   "id": "l01-jin",
+   "text": "～{人|じん}",
+   "reading": "～じん",
+   "english": "person from (a country)",
+   "taglish": "taga-(bansa)",
+   "type": "suffix",
+   "audio": "jin.mp3",
+   "spoken": "フィリピン人"
+  },
+  {
+   "id": "l01-sensei",
+   "text": "{先生|せんせい}",
+   "reading": "せんせい",
+   "english": "teacher (not used for yourself)",
+   "taglish": "guro, hindi para sa sarili",
+   "type": "job",
+   "audio": "sensei.mp3",
+   "group": "teacher"
+  },
+  {
+   "id": "l01-kyoushi",
+   "text": "{教師|きょうし}",
+   "reading": "きょうし",
+   "english": "teacher (as a job)",
+   "taglish": "guro, bilang trabaho",
+   "type": "job",
+   "audio": "kyoushi.mp3",
+   "group": "teacher"
+  },
+  {
+   "id": "l01-gakusei",
+   "text": "{学生|がくせい}",
+   "reading": "がくせい",
+   "english": "student",
+   "taglish": "estudyante",
+   "type": "job",
+   "audio": "gakusei.mp3"
+  },
+  {
+   "id": "l01-kaishain",
+   "text": "{会社員|かいしゃいん}",
+   "reading": "かいしゃいん",
+   "english": "company employee",
+   "taglish": "empleyado",
+   "type": "job",
+   "audio": "kaishain.mp3",
+   "group": "employee"
+  },
+  {
+   "id": "l01-shain",
+   "text": "{社員|しゃいん}",
+   "reading": "しゃいん",
+   "english": "employee of (a named company)",
+   "taglish": "empleyado ng (kumpanya)",
+   "type": "job",
+   "audio": "shain.mp3",
+   "group": "employee"
+  },
+  {
+   "id": "l01-ginkouin",
+   "text": "{銀行員|ぎんこういん}",
+   "reading": "ぎんこういん",
+   "english": "bank employee",
+   "taglish": "empleyado sa bangko",
+   "type": "job",
+   "audio": "ginkouin.mp3",
+   "confusedWith": [
+    "l01-byouin",
+    "l01-kaishain"
+   ]
+  },
+  {
+   "id": "l01-isha",
+   "text": "{医者|いしゃ}",
+   "reading": "いしゃ",
+   "english": "doctor",
+   "taglish": "doktor",
+   "type": "job",
+   "audio": "isha.mp3",
+   "confusedWith": [
+    "l01-kaishain",
+    "l01-gakusei"
+   ]
+  },
+  {
+   "id": "l01-kenkyuusha",
+   "text": "{研究者|けんきゅうしゃ}",
+   "reading": "けんきゅうしゃ",
+   "english": "researcher",
+   "taglish": "mananaliksik",
+   "type": "job",
+   "audio": "kenkyuusha.mp3",
+   "confusedWith": [
+    "l01-kaishain"
+   ]
+  },
+  {
+   "id": "l01-daigaku",
+   "text": "{大学|だいがく}",
+   "reading": "だいがく",
+   "english": "university",
+   "taglish": "unibersidad",
+   "type": "place",
+   "audio": "daigaku.mp3"
+  },
+  {
+   "id": "l01-byouin",
+   "text": "{病院|びょういん}",
+   "reading": "びょういん",
+   "english": "hospital",
+   "taglish": "ospital",
+   "type": "place",
+   "audio": "byouin.mp3",
+   "confusedWith": [
+    "l01-ginkouin"
+   ]
+  },
+  {
+   "id": "l01-dare",
+   "text": "だれ",
+   "reading": "だれ",
+   "english": "who",
+   "taglish": "sino",
+   "type": "question",
+   "audio": "dare.mp3",
+   "group": "who",
+   "confusedWith": [
+    "l01-nansai"
+   ]
+  },
+  {
+   "id": "l01-donata",
+   "text": "どなた",
+   "reading": "どなた",
+   "english": "who (polite)",
+   "taglish": "sino po",
+   "type": "question",
+   "audio": "donata.mp3",
+   "group": "who"
+  },
+  {
+   "id": "l01-sai",
+   "text": "～{歳|さい}",
+   "reading": "～さい",
+   "english": "~ years old",
+   "taglish": "~ taong gulang",
+   "type": "suffix",
+   "audio": "sai.mp3",
+   "spoken": "にじゅうよんさい"
+  },
+  {
+   "id": "l01-nansai",
+   "text": "{何歳|なんさい}",
+   "reading": "なんさい",
+   "english": "how old",
+   "taglish": "ilang taon",
+   "type": "question",
+   "audio": "nansai.mp3",
+   "group": "age"
+  },
+  {
+   "id": "l01-oikutsu",
+   "text": "おいくつ",
+   "reading": "おいくつ",
+   "english": "how old (polite)",
+   "taglish": "ilang taon na po",
+   "type": "question",
+   "audio": "oikutsu.mp3",
+   "group": "age"
+  },
+  {
+   "id": "l01-hai",
+   "text": "はい",
+   "reading": "はい",
+   "english": "yes",
+   "taglish": "oo, opo",
+   "type": "phrase",
+   "audio": "hai.mp3"
+  },
+  {
+   "id": "l01-iie",
+   "text": "いいえ",
+   "reading": "いいえ",
+   "english": "no",
+   "taglish": "hindi, hindi po",
+   "type": "phrase",
+   "audio": "iie.mp3"
+  },
+  {
+   "id": "l01-hajimemashite",
+   "text": "{初|はじ}めまして。",
+   "reading": "はじめまして。",
+   "english": "How do you do? (first meeting)",
+   "taglish": "unang pagkikita",
+   "type": "phrase",
+   "audio": "hajimemashite.mp3",
+   "group": "greet"
+  },
+  {
+   "id": "l01-karakimashita",
+   "text": "～から {来|き}ました。",
+   "reading": "～から きました。",
+   "english": "I came from ~.",
+   "taglish": "galing ako sa ~",
+   "type": "phrase",
+   "audio": "karakimashita.mp3",
+   "spoken": "フィリピンから来ました。",
+   "confusedWith": [
+    "l01-kochira"
+   ]
+  },
+  {
+   "id": "l01-yoroshiku",
+   "text": "どうぞ よろしく お{願|ねが}いします。",
+   "reading": "どうぞ よろしく おねがいします。",
+   "english": "Pleased to meet you.",
+   "taglish": "ikinagagalak kitang makilala",
+   "type": "phrase",
+   "audio": "yoroshiku.mp3",
+   "group": "greet"
+  },
+  {
+   "id": "l01-shitsurei",
+   "text": "{失礼|しつれい}ですが",
+   "reading": "しつれいですが",
+   "english": "Excuse me, but …",
+   "taglish": "mawalang-galang na po",
+   "type": "phrase",
+   "audio": "shitsurei.mp3"
+  },
+  {
+   "id": "l01-onamae",
+   "text": "お{名前|なまえ}は？",
+   "reading": "おなまえは？",
+   "english": "May I have your name?",
+   "taglish": "ano po ang pangalan ninyo",
+   "type": "phrase",
+   "audio": "onamae.mp3"
+  },
+  {
+   "id": "l01-kochira",
+   "text": "こちらは ～さんです。",
+   "reading": "こちらは ～さんです。",
+   "english": "This is Mr./Ms. ~.",
+   "taglish": "ito po si ~",
+   "type": "phrase",
+   "audio": "kochira.mp3",
+   "spoken": "こちらは、リーさんです。"
+  },
+  {
+   "id": "l01-amerika",
+   "text": "アメリカ",
+   "reading": "アメリカ",
+   "english": "U.S.A.",
+   "taglish": "Amerika",
+   "type": "country",
+   "audio": "amerika.mp3"
+  },
+  {
+   "id": "l01-igirisu",
+   "text": "イギリス",
+   "reading": "イギリス",
+   "english": "U.K.",
+   "taglish": "UK",
+   "type": "country",
+   "audio": "igirisu.mp3"
+  },
+  {
+   "id": "l01-indo",
+   "text": "インド",
+   "reading": "インド",
+   "english": "India",
+   "taglish": "India",
+   "type": "country",
+   "audio": "indo.mp3",
+   "confusedWith": [
+    "l01-indoneshia"
+   ]
+  },
+  {
+   "id": "l01-indoneshia",
+   "text": "インドネシア",
+   "reading": "インドネシア",
+   "english": "Indonesia",
+   "taglish": "Indonesia",
+   "type": "country",
+   "audio": "indoneshia.mp3",
+   "confusedWith": [
+    "l01-indo"
+   ]
+  },
+  {
+   "id": "l01-kankoku",
+   "text": "{韓国|かんこく}",
+   "reading": "かんこく",
+   "english": "South Korea",
+   "taglish": "South Korea",
+   "type": "country",
+   "audio": "kankoku.mp3",
+   "confusedWith": [
+    "l01-chuugoku"
+   ]
+  },
+  {
+   "id": "l01-tai",
+   "text": "タイ",
+   "reading": "タイ",
+   "english": "Thailand",
+   "taglish": "Thailand",
+   "type": "country",
+   "audio": "tai.mp3"
+  },
+  {
+   "id": "l01-chuugoku",
+   "text": "{中国|ちゅうごく}",
+   "reading": "ちゅうごく",
+   "english": "China",
+   "taglish": "China",
+   "type": "country",
+   "audio": "chuugoku.mp3",
+   "confusedWith": [
+    "l01-kankoku"
+   ]
+  },
+  {
+   "id": "l01-doitsu",
+   "text": "ドイツ",
+   "reading": "ドイツ",
+   "english": "Germany",
+   "taglish": "Germany",
+   "type": "country",
+   "audio": "doitsu.mp3"
+  },
+  {
+   "id": "l01-nihon",
+   "text": "{日本|にほん}",
+   "reading": "にほん",
+   "english": "Japan",
+   "taglish": "Japan",
+   "type": "country",
+   "audio": "nihon.mp3"
+  },
+  {
+   "id": "l01-burajiru",
+   "text": "ブラジル",
+   "reading": "ブラジル",
+   "english": "Brazil",
+   "taglish": "Brazil",
+   "type": "country",
+   "audio": "burajiru.mp3"
+  }
+ ],
+ "lesson": {
+  "topics": [
+   {
+    "id": "t1",
+    "pattern": "A は B です",
+    "key": "です",
+    "point": "Say what someone is. As a particle, は is read わ.",
+    "taglish": "Parang “Si A ay B.”",
+    "examples": [
+     {
+      "text": "{私|わたし}はアナです。",
+      "english": "I am Ana."
+     },
+     {
+      "text": "リーさんは{先生|せんせい}です。",
+      "english": "Mr. Lee is a teacher."
+     }
+    ]
+   },
+   {
+    "id": "t2",
+    "pattern": "A は B じゃありません",
+    "point": "Say what someone is not. ではありません means the same and sounds more formal.",
+    "taglish": "Parang “Hindi B si A.”",
+    "examples": [
+     {
+      "text": "{私|わたし}は{学生|がくせい}じゃありません。",
+      "english": "I am not a student."
+     },
+     {
+      "text": "レオさんは{医者|いしゃ}じゃありません。",
+      "english": "Leo is not a doctor."
+     }
+    ]
+   },
+   {
+    "id": "t3",
+    "pattern": "A は B ですか",
+    "point": "Put か at the end to ask. The word order stays the same. Answer with はい or いいえ.",
+    "taglish": "Parang “Si A po ba ay B?”",
+    "examples": [
+     {
+      "text": "マリオさんは{会社員|かいしゃいん}ですか。",
+      "english": "Is Mario a company employee?"
+     },
+     {
+      "text": "はい、{会社員|かいしゃいん}です。",
+      "english": "Yes, he is."
+     }
+    ]
+   },
+   {
+    "id": "t4",
+    "pattern": "A も B です",
+    "point": "Use も in place of は when the same thing is true again.",
+    "taglish": "Parang “Si A rin ay B.”",
+    "examples": [
+     {
+      "text": "{田中|たなか}さんは{銀行員|ぎんこういん}です。",
+      "english": "Tanaka is a bank employee."
+     },
+     {
+      "text": "アナさんも{銀行員|ぎんこういん}です。",
+      "english": "Ana is a bank employee too."
+     }
+    ]
+   },
+   {
+    "id": "t5",
+    "pattern": "N1 の N2",
+    "point": "の links two nouns. In this lesson, N1 is the company or school that N2 belongs to.",
+    "taglish": "Parang “N2 ng N1.”",
+    "examples": [
+     {
+      "text": "あおぞら{電気|でんき}の{社員|しゃいん}です。",
+      "english": "I am an employee of Aozora Electric."
+     },
+     {
+      "text": "さくら{大学|だいがく}の{先生|せんせい}です。",
+      "english": "I am a teacher at Sakura University."
+     }
+    ]
+   },
+   {
+    "id": "t6",
+    "pattern": "～さん",
+    "point": "Add さん to other people’s names to be polite. Never add it to your own name.",
+    "taglish": "Huwag gamitin sa sarili mong pangalan.",
+    "examples": [
+     {
+      "text": "あの{方|かた}は{田中|たなか}さんです。",
+      "english": "That person is Mr. Tanaka."
+     },
+     {
+      "text": "{私|わたし}は{田中|たなか}です。",
+      "english": "I am Tanaka."
+     }
+    ]
+   }
+  ],
+  "summary": [
+   "は marks the topic, and です ends a polite sentence.",
+   "じゃありません makes it negative.",
+   "か at the end makes it a question.",
+   "も means “too” and replaces は.",
+   "の links two nouns: company の employee.",
+   "さん is for other people, never for yourself."
+  ],
+  "ticketCheck": [
+   {
+    "id": "l01-c1",
+    "kind": "choice",
+    "prompt": "リーさん＿＿{先生|せんせい}です。",
+    "options": [
+     "は",
+     "か",
+     "の"
+    ],
+    "answer": "は",
+    "explanation": "は marks who you are talking about."
+   },
+   {
+    "id": "l01-c2",
+    "kind": "choice",
+    "prompt": "{私|わたし}は{学生|がくせい}＿＿。{会社員|かいしゃいん}です。",
+    "options": [
+     "です",
+     "じゃありません",
+     "ですか"
+    ],
+    "answer": "じゃありません",
+    "explanation": "The second sentence says 会社員です, so the first one is negative."
+   },
+   {
+    "id": "l01-c3",
+    "kind": "choice",
+    "prompt": "アナさんは{医者|いしゃ}です。レオさん＿＿{医者|いしゃ}です。",
+    "options": [
+     "の",
+     "か",
+     "も"
+    ],
+    "answer": "も",
+    "explanation": "The same thing is true again, so use も."
+   },
+   {
+    "id": "l01-c4",
+    "kind": "choice",
+    "prompt": "あおぞら{電気|でんき}＿＿{社員|しゃいん}です。",
+    "options": [
+     "は",
+     "の",
+     "も"
+    ],
+    "answer": "の",
+    "explanation": "の links the company and its employee."
+   },
+   {
+    "id": "l01-c5",
+    "kind": "choice",
+    "prompt": "Your name is Ana. Which one do you say?",
+    "options": [
+     "{私|わたし}はアナです。",
+     "{私|わたし}はアナさんです。",
+     "{私|わたし}もアナさんですか。"
+    ],
+    "answer": "{私|わたし}はアナです。",
+    "explanation": "Do not add さん to your own name."
+   },
+   {
+    "id": "l01-c6",
+    "kind": "choice",
+    "prompt": "A：＿＿ですか。 B：24{歳|さい}です。",
+    "options": [
+     "だれ",
+     "{何歳|なんさい}",
+     "どなた"
+    ],
+    "answer": "{何歳|なんさい}",
+    "explanation": "The answer is an age, so ask 何歳."
+   }
+  ]
+ },
+ "reading": [
+  {
+   "id": "l01-r1",
+   "title": "{初|はじ}めまして",
+   "english": "Nice to meet you",
+   "sentences": [
+    {
+     "id": "s1",
+     "text": "{初|はじ}めまして。アナ・クルスです。"
+    },
+    {
+     "id": "s2",
+     "text": "フィリピンから{来|き}ました。"
+    },
+    {
+     "id": "s3",
+     "text": "{私|わたし}は24{歳|さい}です。"
+    },
+    {
+     "id": "s4",
+     "text": "{学生|がくせい}じゃありません。"
+    },
+    {
+     "id": "s5",
+     "text": "あおぞら{電気|でんき}の{社員|しゃいん}です。"
+    },
+    {
+     "id": "s6",
+     "text": "こちらは{田中|たなか}さんです。"
+    },
+    {
+     "id": "s7",
+     "text": "{田中|たなか}さんもあおぞら{電気|でんき}の{社員|しゃいん}です。"
+    },
+    {
+     "id": "s8",
+     "text": "あの{人|ひと}はリーさんです。"
+    },
+    {
+     "id": "s9",
+     "text": "リーさんは{中国人|ちゅうごくじん}です。"
+    },
+    {
+     "id": "s10",
+     "text": "{会社員|かいしゃいん}じゃありません。"
+    },
+    {
+     "id": "s11",
+     "text": "さくら{大学|だいがく}の{先生|せんせい}です。"
+    }
+   ],
+   "paragraphs": [
+    [
+     "s1",
+     "s2",
+     "s3",
+     "s4",
+     "s5"
+    ],
+    [
+     "s6",
+     "s7"
+    ],
+    [
+     "s8",
+     "s9",
+     "s10",
+     "s11"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "l01-rq1",
+     "kind": "trueFalse",
+     "statement": "アナさんは{学生|がくせい}です。",
+     "answer": false,
+     "explanation": "She says 学生じゃありません.",
+     "proof": "s4"
+    },
+    {
+     "id": "l01-rq2",
+     "kind": "trueFalse",
+     "statement": "{田中|たなか}さんはあおぞら{電気|でんき}の{社員|しゃいん}です。",
+     "answer": true,
+     "explanation": "田中さんも says that Tanaka works there too.",
+     "proof": "s7"
+    },
+    {
+     "id": "l01-rq3",
+     "kind": "trueFalse",
+     "statement": "リーさんは{会社員|かいしゃいん}です。",
+     "answer": false,
+     "explanation": "The passage says 会社員じゃありません.",
+     "proof": "s10"
+    },
+    {
+     "id": "l01-rq4",
+     "kind": "trueFalse",
+     "statement": "リーさんはさくら{大学|だいがく}の{先生|せんせい}です。",
+     "answer": true,
+     "explanation": "The last sentence says this about Lee.",
+     "proof": "s11"
+    }
+   ]
+  }
+ ],
+ "listening": [
+  {
+   "id": "l01-k0",
+   "title": "Are you Mario?",
+   "source": "computer",
+   "audio": "listening-1.mp3",
+   "lines": [
+    {
+     "id": "k1-l1",
+     "speaker": "A",
+     "text": "すみません。マリオさんですか。",
+     "start": 0,
+     "end": 2.73
+    },
+    {
+     "id": "k1-l2",
+     "speaker": "B",
+     "text": "いいえ、{私|わたし}はマリオじゃありません。レオです。",
+     "start": 3.13,
+     "end": 7.14
+    },
+    {
+     "id": "k1-l3",
+     "speaker": "A",
+     "text": "あ、すみません。レオさんは{学生|がくせい}ですか。",
+     "start": 7.54,
+     "end": 12.27
+    },
+    {
+     "id": "k1-l4",
+     "speaker": "B",
+     "text": "いいえ、{医者|いしゃ}です。",
+     "start": 12.67,
+     "end": 14.64
+    },
+    {
+     "id": "k1-l5",
+     "speaker": "A",
+     "text": "あの{方|かた}はどなたですか。",
+     "start": 15.04,
+     "end": 16.9
+    },
+    {
+     "id": "k1-l6",
+     "speaker": "B",
+     "text": "マリオさんです。マリオさんも{医者|いしゃ}です。",
+     "start": 17.3,
+     "end": 20.11
+    }
+   ],
+   "questions": [
+    {
+     "id": "l01-k0a",
+     "kind": "choice",
+     "prompt": "レオさんは…",
+     "options": [
+      "{学生|がくせい}です。",
+      "{医者|いしゃ}です。",
+      "{先生|せんせい}です。"
+     ],
+     "answer": "{医者|いしゃ}です。",
+     "explanation": "Leo says いいえ、医者です.",
+     "replay": {
+      "start": 7.54,
+      "end": 14.64
+     }
+    },
+    {
+     "id": "l01-k0b",
+     "kind": "trueFalse",
+     "statement": "B の{人|ひと}はマリオさんです。",
+     "answer": false,
+     "explanation": "B says 私はマリオじゃありません.",
+     "replay": {
+      "start": 0,
+      "end": 7.14
+     }
+    },
+    {
+     "id": "l01-k0c",
+     "kind": "trueFalse",
+     "statement": "マリオさんも{医者|いしゃ}です。",
+     "answer": true,
+     "explanation": "B says this at the end.",
+     "replay": {
+      "start": 15.04,
+      "end": 20.11
+     }
+    }
+   ]
+  },
+  {
+   "id": "l01-k1",
+   "title": "What is the name?",
+   "source": "publisher",
+   "file": "L01-1.mp3",
+   "original": "CD_A-01.mp3",
+   "length": 45.9,
+   "questions": [
+    {
+     "id": "l01-k1a",
+     "kind": "choice",
+     "prompt": "Example (れい): what is the person’s name?",
+     "options": [
+      "ますだ",
+      "まつだ",
+      "やまだ"
+     ],
+     "answer": "ますだ",
+     "explanation": "The other person says まつださん first, and the answer is いいえ、ますだです.",
+     "replay": {
+      "start": 6.7,
+      "end": 14.8
+     }
+    },
+    {
+     "id": "l01-k1b",
+     "kind": "choice",
+     "prompt": "Number 1: what is the person’s name?",
+     "options": [
+      "さとう",
+      "さの",
+      "くどう"
+     ],
+     "answer": "さの",
+     "explanation": "The person says さのです at the start and again at the end.",
+     "replay": {
+      "start": 16,
+      "end": 25.4
+     }
+    },
+    {
+     "id": "l01-k1c",
+     "kind": "choice",
+     "prompt": "Number 3: what is the person’s name?",
+     "options": [
+      "ごとう",
+      "かとう",
+      "くどう"
+     ],
+     "answer": "くどう",
+     "explanation": "The person says くどうです twice.",
+     "replay": {
+      "start": 34.7,
+      "end": 44.6
+     }
+    }
+   ]
+  },
+  {
+   "id": "l01-k2",
+   "title": "Where are they from?",
+   "source": "publisher",
+   "file": "L01-2.mp3",
+   "original": "CD_A-02.mp3",
+   "length": 75.5,
+   "questions": [
+    {
+     "id": "l01-k2a",
+     "kind": "choice",
+     "prompt": "Number 1: the new person came from…",
+     "options": [
+      "インドネシア",
+      "インド",
+      "タイ"
+     ],
+     "answer": "インド",
+     "explanation": "You hear インドから来ました.",
+     "replay": {
+      "start": 25.7,
+      "end": 37.9
+     }
+    },
+    {
+     "id": "l01-k2b",
+     "kind": "choice",
+     "prompt": "Number 2: the new person came from…",
+     "options": [
+      "フランス",
+      "ドイツ",
+      "ブラジル"
+     ],
+     "answer": "フランス",
+     "explanation": "You hear フランスから来ました.",
+     "replay": {
+      "start": 39.3,
+      "end": 56.9
+     }
+    },
+    {
+     "id": "l01-k2c",
+     "kind": "trueFalse",
+     "statement": "Number 3: コールさんはドイツから{来|き}ました。",
+     "answer": true,
+     "explanation": "You hear ドイツから来ました.",
+     "replay": {
+      "start": 58.2,
+      "end": 73.8
+     }
+    }
+   ]
+  },
+  {
+   "id": "l01-k3",
+   "title": "What do they do?",
+   "source": "publisher",
+   "file": "L01-3.mp3",
+   "original": "CD_A-03.mp3",
+   "length": 93.1,
+   "questions": [
+    {
+     "id": "l01-k3a",
+     "kind": "choice",
+     "prompt": "Number 1: both people are…",
+     "options": [
+      "{教師|きょうし}",
+      "{医者|いしゃ}",
+      "{会社員|かいしゃいん}"
+     ],
+     "answer": "{医者|いしゃ}",
+     "explanation": "The other person answers 私も医者です. も means “too”.",
+     "replay": {
+      "start": 36.2,
+      "end": 49.8
+     }
+    },
+    {
+     "id": "l01-k3b",
+     "kind": "trueFalse",
+     "statement": "Number 2: {山田|やまだ}さんは{銀行員|ぎんこういん}です。",
+     "answer": true,
+     "explanation": "You hear 私は山田です。銀行員です.",
+     "replay": {
+      "start": 51,
+      "end": 66.3
+     }
+    },
+    {
+     "id": "l01-k3c",
+     "kind": "trueFalse",
+     "statement": "Number 3: ミラーさんは{学生|がくせい}です。",
+     "answer": false,
+     "explanation": "Miller is asked 会社員ですか and answers はい.",
+     "replay": {
+      "start": 67.6,
+      "end": 91.4
+     }
+    }
+   ]
+  },
+  {
+   "id": "l01-k4",
+   "title": "How old are they?",
+   "source": "publisher",
+   "file": "L01-4.mp3",
+   "original": "CD_A-04.mp3",
+   "length": 56.2,
+   "questions": [
+    {
+     "id": "l01-k4a",
+     "kind": "choice",
+     "prompt": "Example (れい): how old is the second speaker?",
+     "options": [
+      "18{歳|さい}",
+      "28{歳|さい}",
+      "38{歳|さい}"
+     ],
+     "answer": "28{歳|さい}",
+     "explanation": "You hear 私も二十八です.",
+     "replay": {
+      "start": 4.7,
+      "end": 15.7
+     }
+    },
+    {
+     "id": "l01-k4b",
+     "kind": "choice",
+     "prompt": "Number 1: how old is the doctor?",
+     "options": [
+      "15{歳|さい}",
+      "41{歳|さい}",
+      "51{歳|さい}"
+     ],
+     "answer": "51{歳|さい}",
+     "explanation": "You hear 五十一歳です.",
+     "replay": {
+      "start": 17,
+      "end": 29.9
+     }
+    },
+    {
+     "id": "l01-k4c",
+     "kind": "choice",
+     "prompt": "Number 2: how old is the child?",
+     "options": [
+      "4{歳|さい}",
+      "8{歳|さい}",
+      "10{歳|さい}"
+     ],
+     "answer": "8{歳|さい}",
+     "explanation": "You hear 八歳です.",
+     "replay": {
+      "start": 31.1,
+      "end": 39.9
+     }
+    }
+   ]
+  }
+ ]
+}

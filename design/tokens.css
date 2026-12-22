@@ -1,0 +1,28 @@
+:root {
+  --train-blue: #23407a;
+  --sign-yellow: #ffdc5e;
+  --tara-yellow: #fff0b8;
+  --platform-blue: #e6f3f5;
+  --pill-blue: #ddeff3;
+  --stamp-red: #d3452a;
+  --signal-red: #d9502f;
+  --cover-pink: #ffb9ac;
+  --ink: #17303a;
+  --furigana: #44596a;
+  --dotted-line: #a9bec6;
+  --paper: #ffffff;
+  --font-ja: 'BIZ UDPGothic', 'Noto Sans JP', sans-serif;
+  --font-en: 'Atkinson Hyperlegible', 'BIZ UDPGothic', sans-serif;
+  --radius-bubble: 18px;
+  --radius-panel: 16px;
+  --radius-button: 12px;
+}
+.grammar-key {
+  text-decoration: underline;
+  text-decoration-color: #ffd23f;
+  text-decoration-thickness: 0.16em;
+  text-underline-offset: 0.24em;
+  text-decoration-skip-ink: none;
+}
+.ja { font-family: var(--font-ja); line-height: 2.1; word-break: auto-phrase; }
+.ja rt { font-size: 0.44em; color: var(--furigana); }
