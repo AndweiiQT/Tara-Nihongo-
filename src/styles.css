@@ -276,3 +276,4 @@ html:has(.landing) { scroll-padding: 70px 0 0 }
 @media (max-width: 599px) { .kanji-page .pair { grid-template-columns: 1fr 1.2fr } .kanji-page .pair .big-button { font-size: 16px; padding-inline: 6px; white-space: nowrap } }
 .on-vocabulary.talk .chat > .tara:first-child { margin-top: auto } @media (min-width: 800px) and (max-width: 999px) { .fit .pages.one .col { max-width: none } .focus.paged:has(.measuring) { max-height: 900px } }
 @media (min-width: 800px) and (max-width: 999px) { .focus .slim > b { visibility: hidden; width: 0; height: 0; overflow: hidden; white-space: nowrap } .focus .steps { margin-left: 16px !important; left: 0 !important; justify-self: start !important } }
+.strip.numbers a { font: 700 18px/1 var(--font-en) }

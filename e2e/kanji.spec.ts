@@ -37,6 +37,7 @@ test('writes a kanji five times without the guide on every screen', async ({ pag
   const errors: string[] = []; page.on('pageerror', e => errors.push(String(e)))
   for (const [w, h] of [[360, 740], [412, 780], [820, 1180], [1180, 820], [1366, 630], [1530, 693]] as const) {
     await page.setViewportSize({ width: w, height: h }); await page.goto('/#home'); await page.goto('/#kanji-13-five')
+    expect(await page.locator('body').innerText()).not.toMatch(/[一二三四五六七八九十]/)
     const pads = page.locator('.five .pad'); await expect(pads).toHaveCount(5); await expect(page.locator('.five .guide')).toHaveCount(0)
     const write = async (n: number, ys: number[]) => { const b = (await pads.nth(n).boundingBox())!; for (const y of ys) { await page.mouse.move(b.x + b.width * .2, b.y + b.height * y); await page.mouse.down(); await page.mouse.move(b.x + b.width * .8, b.y + b.height * y, { steps: 8 }); await page.mouse.up() } }
     await write(0, [.8, .5, .2]); await expect(page.getByRole('status')).toContainText('Box 1: stroke 1'); await expect(page.locator('.five .bad')).toHaveCount(1)
@@ -57,4 +58,11 @@ test('every page outside the lessons fits all screens', async ({ page }) => {
       const r = await page.evaluate(() => { const c = document.querySelector('.chat'); return { side: document.documentElement.scrollWidth - innerWidth, tall: Math.max(document.documentElement.scrollHeight - innerHeight, c && getComputedStyle(c).overflowY !== 'visible' ? c.scrollHeight - c.clientHeight : 0), cut: [...document.querySelectorAll('.strip a, .seg button, .decks a, .papers a, .stations a, .page-head h1, .big-button')].filter(e => e.scrollWidth > e.clientWidth + 1).map(e => e.textContent) } })
       expect.soft(r.side, `${s} ${w} sideways`).toBeLessThanOrEqual(0); expect.soft(r.cut, `${s} ${w} cut`).toEqual([]); if (w >= 800 && h > 640 || !lists.includes(s)) expect.soft(r.tall, `${s} ${w}x${h}`).toBeLessThanOrEqual(4)
     } }
+})
+
+test('the kanji row gives nothing away when writing from memory', async ({ page }) => {
+  await page.goto('/#kanji-94-write'); const row = page.locator('.strip'), level = (n: string) => page.locator('.steps').getByRole('button', { name: n }).click()
+  await expect(row).toHaveText(/\p{Script=Han}/u); await level('First stroke'); await expect(row).toHaveText('12345678910'); await level('From memory'); await expect(row).toHaveText('12345678910'); await level('Trace'); await expect(row).toHaveText(/\p{Script=Han}/u)
+  await page.goto('/#kanji-94-five'); await expect(row).toHaveText('12345678910'); await page.getByRole('button', { name: /Show the kanji/ }).click(); await expect(page.locator('.five-ask button')).toHaveText(/\p{Script=Han}/u); await expect(page.locator('.five-ask button')).toHaveText('Peek')
+  await row.locator('a').nth(4).click(); await expect(page).toHaveURL(/#kanji-\d+-five/); await expect(row.locator('[aria-current]')).toHaveText('5')
 })

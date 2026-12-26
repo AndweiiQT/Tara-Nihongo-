@@ -50,10 +50,10 @@ function OneSet({ number }: { number: number }) {
     <div className="papers">{s.kanji.map(k => <a key={k.id} href={`#kanji-${at(k)}`} className={wrote.has(k.id) ? 'known' : ''} aria-label={`${k.char}, ${k.meaning}${wrote.has(k.id) ? ', written' : ''}`}><b lang="ja">{k.char}</b><small>{short(k)}</small></a>)}
       <a className="do" href={`#kanji-${at(next)}-five`}><b>5×</b><small>Write from memory</small></a><a className="do" href={`#kanji-quiz-${number}`}><b>?</b><small>Quiz, {words.filter(w => known.has(w.id)).length} of {words.length} right</small></a></div></main></div>
 }
-/** All kanji of the lesson in one row, to jump between them. */
-function Strip({ k, mode }: { k: Kanji; mode: string }) {
+/** All kanji of the lesson in one row, to jump between them. When writing from memory it shows numbers, so it never gives the answer away. */
+function Strip({ k, mode, hide = false }: { k: Kanji; mode: string; hide?: boolean }) {
   const s = kanjiSets[setOf(k) - 1], { wrote } = useProgress()
-  return <nav className="strip" aria-label={`Kanji in ${s.title}`}>{s.kanji.map(x => <a key={x.id} href={`#kanji-${at(x)}${mode}`} lang="ja" aria-label={`${x.char}, ${short(x)}`} aria-current={x === k ? 'page' : undefined} className={wrote.has(x.id) ? 'known' : ''}>{x.char}</a>)}</nav>
+  return <nav className={`strip ${hide ? 'numbers' : ''}`} aria-label={`Kanji in ${s.title}`}>{s.kanji.map((x, i) => <a key={x.id} href={`#kanji-${at(x)}${mode}`} lang={hide ? undefined : 'ja'} title={hide ? cap(short(x)) : undefined} aria-label={hide ? `Kanji ${i + 1}, ${short(x)}` : `${x.char}, ${short(x)}`} aria-current={x === k ? 'page' : undefined} className={wrote.has(x.id) ? 'known' : ''}>{hide ? i + 1 : x.char}</a>)}</nav>
 }
 const KanjiHead = ({ k, title }: { k: Kanji; title: string }) => { const s = kanjiSets[setOf(k) - 1]; return <Scene number={15} menu="kanji" small title={<><h1>{title}</h1><a className="back" href={`#kanji-set-${setOf(k)}`}><Icon name="back" size={20} />{s.title}</a></>} /> }
 /** Learn, write with help, then five times without help. */
@@ -74,7 +74,7 @@ function Learn({ k }: { k: Kanji }) {
 }
 function Five({ k }: { k: Kanji }) {
   const next = kanji[at(k)], same = next?.set === k.set
-  return <div className="simple kanji-page five-page"><KanjiHead k={k} title={cap(short(k))} /><div className="k-nav"><Strip k={k} mode="-five" /><Modes k={k} on="-five" /></div><FiveTimes k={k} onNext={() => go(same ? `kanji-${at(next)}-five` : `kanji-set-${setOf(k)}`)} nextLabel={same ? 'Next kanji' : 'Finish'} /></div>
+  return <div className="simple kanji-page five-page"><KanjiHead k={k} title={cap(short(k))} /><div className="k-nav"><Strip k={k} mode="-five" hide /><Modes k={k} on="-five" /></div><FiveTimes k={k} onNext={() => go(same ? `kanji-${at(next)}-five` : `kanji-set-${setOf(k)}`)} nextLabel={same ? 'Next kanji' : 'Finish'} /></div>
 }
 type Level = 'trace' | 'hint' | 'memory'
 const LEVELS: Record<Level, string> = { trace: 'Trace', hint: 'First stroke', memory: 'From memory' }
@@ -106,7 +106,7 @@ function Write({ k }: { k: Kanji }) {
   const cancel = () => { active.current = null; setLine([]) }
   const guide = level === 'trace' || (level === 'hint' && done.length === 0) || slips - done.length > 2, next = k.strokes[done.length], d = (l: Point[]) => 'M' + l.map(p => p.map(n => n.toFixed(1)).join(' ')).join('L')
   const levels = Object.keys(LEVELS) as Level[], after = levels[levels.indexOf(level) + 1]
-  return <div className="simple kanji-page write"><KanjiHead k={k} title={cap(short(k))} /><div className="k-nav"><Strip k={k} mode="-write" /><Modes k={k} on="-write" /></div>
+  return <div className="simple kanji-page write"><KanjiHead k={k} title={cap(short(k))} /><div className="k-nav"><Strip k={k} mode="-write" hide={level !== 'trace'} /><Modes k={k} on="-write" /></div>
     <div className="steps">{levels.map(l => <button key={l} type="button" aria-current={l === level ? 'step' : undefined} onClick={() => reset(l)}>{LEVELS[l]}</button>)}</div>
     <main className="pad-area"><p className="prompt"><b lang="ja">{reading(k.words[0].text)}</b>{k.words[0].english}</p><svg ref={pad} className={`pad ${k.strokes.length > 11 ? 'dense' : ''}`} viewBox="0 0 109 109" role="img" aria-label={`Writing area for ${short(k)}`} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={cancel} onContextMenu={e => e.preventDefault()}>
       <path className="grid" d="M54.5 0V109M0 54.5H109" />{level === 'trace' && k.strokes.map((s, i) => <path key={i} className="ghost" d={s.d} />)}

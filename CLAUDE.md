@@ -37,4 +37,4 @@ A private study app for one learner: Minna no Nihongo lessons 1-50 (N5 to N4). I
 No sideways scrolling from 360 to 1440 px. Touch targets at least 44 px. Japanese in `lang="ja"` with real `<ruby>`. Text contrast 4.5:1. Never show meaning by color alone. Respect reduced motion.
 
 ## Kanji practice
-`#kanji-N` learn, `#kanji-N-write` trace, `#kanji-N-five` five empty boxes (`FiveTimes.tsx`). `judge()` in `src/lib/strokes.ts` moves and scales the drawing onto the model, checks each stroke, and refuses a look-alike such as 入 for 八. Five right counts as written from memory. Kanji lesson names are in `sets` of `kanji-n5-n4.json`.
+`#kanji-N` learn, `#kanji-N-write` trace, `#kanji-N-five` five empty boxes (`FiveTimes.tsx`). `judge()` in `src/lib/strokes.ts` moves and scales the drawing onto the model, checks each stroke, and refuses a look-alike such as 入 for 八. Five right counts as written from memory. The kanji row shows numbers (`Strip hide`) whenever the learner writes without the guide: never show the answer on a memory screen. Kanji lesson names are in `sets` of `kanji-n5-n4.json`.
