@@ -59,7 +59,7 @@ for (const [width, height] of [[360, 740], [412, 915], [1280, 900]] as const) te
     await all.nth((await noRuby(all)).indexOf(right)).click(); if (!i) await shot(p, '16-listen'); await button(p, i + 1 < lesson.listening[0].questions.length ? 'Next question' : 'Finish this clip').click()
   }
   await button(p, 'Get your stamp').click(); await expect(p.getByRole('img', { name: 'Lesson stamp' })).toBeVisible(); await p.waitForTimeout(400); await shot(p, '17-stamp'); await fits(p)
-  for (const h of ['home', 'today', 'route', 'mistakes', 'listening', 'listening-4', 'listening-4-2', 'kanji', 'kanji-set-5', 'kanji-quiz', 'kanji-290', 'kanji-290-write', 'offline']) { await p.goto('/#' + h); await p.waitForTimeout(150); await fits(p); await shot(p, '20-' + h.replace('/', '-')) }
+  for (const h of ['home', 'today', 'route', 'mistakes', 'listening', 'listening-4', 'listening-4-2', 'kanji', 'kanji-set-5', 'kanji-quiz', 'kanji-290', 'kanji-290-write', 'offline']) { await p.goto('/#' + h); await p.waitForTimeout(h === 'home' ? 2500 : 150); await fits(p); await shot(p, '20-' + h.replace('/', '-')) }
   expect(errors).toEqual([])
 })
 
@@ -96,11 +96,23 @@ test('Moves between lessons in any order', async ({ page: p }) => {
   }
 })
 
-test('The landing page starts the first lesson', async ({ page: p }) => {
-  for (const [w, h] of [[360, 740], [412, 780], [1366, 630]] as const) {
-    await p.setViewportSize({ width: w, height: h }); await p.goto('/#home'); await p.goto('/'); await expect(p.getByRole('heading', { level: 1 })).toContainText('one station at a time'); await fits(p)
-    expect(await p.evaluate(() => document.documentElement.scrollHeight - innerHeight)).toBeLessThanOrEqual(0); await p.getByRole('link', { name: 'Start Lesson 1' }).click(); await expect(p.locator('.word-list li')).toHaveCount(40)
+const pads = [...kanji.kanji.slice(0, 1)]
+test('The landing page is a ride, a board and a writing pad on every screen', async ({ page: p }) => {
+  test.setTimeout(120_000); const errors: string[] = []; p.on('pageerror', e => errors.push(String(e)))
+  for (const [w, h] of [[360, 740], [412, 780], [820, 1180], [1180, 820], [1366, 630], [1920, 950]] as const) {
+    await p.setViewportSize({ width: w, height: h }); await p.goto('/#today'); await p.goto('/'); await expect(p.getByRole('heading', { level: 1 })).toContainText('one station at a time'); await p.waitForTimeout(2000); await fits(p)
+    for (const n of ['Hokkaido', 'Chubu', 'Kyushu']) {
+      await p.getByRole('button', { name: new RegExp(`^${n}, from`) }).click(); await p.waitForTimeout(3700); await expect(p.locator('.speech p')).toContainText(n)
+      const box = await p.evaluate(() => { const r = (q: string) => { const b = document.querySelector(q)!.getBoundingClientRect(); return { l: b.left, r: b.right, t: b.top, b: b.bottom } }; return { bubble: r('.speech'), cta: r('.trip-text .big-button'), ja: r('.speech .ja'), w: innerWidth } })
+      expect(box.bubble.l, `${n} ${w}`).toBeGreaterThanOrEqual(4); expect(box.bubble.r, `${n} ${w}`).toBeLessThanOrEqual(box.w - 4); expect(box.ja.r, `${n} ${w} text`).toBeLessThanOrEqual(box.bubble.r); expect(box.bubble.t > box.cta.b || box.bubble.l > box.cta.r, `${n} ${w} bubble on button`).toBe(true)
+    }
+    await p.locator('.trip').scrollIntoViewIfNeeded(); await p.evaluate(() => scrollTo(0, 0)); const y = h * .5; await p.mouse.move(w * .9, y); await p.mouse.down(); await p.mouse.move(w * .1, y, { steps: 12 }); await p.mouse.up(); await p.waitForTimeout(2300); await expect(p.locator('.speech p')).not.toContainText('Kyushu')
+    await p.getByRole('button', { name: 'Change ending' }).click(); await p.getByRole('button', { name: 'Change ending' }).click(); await p.getByRole('button', { name: 'Change who' }).click(); await expect(p.locator('.out')).toHaveText('Is Ana a student?Estudyante ba si Ana?')
+    const pad = p.locator('.try-pad .pad'); await pad.evaluate(e => e.scrollIntoView({ block: 'center' })); const b = (await pad.boundingBox())!
+    for (const s of pads[0].strokes) { const at = (q: number[]) => [b.x + q[0] / 109 * b.width, b.y + q[1] / 109 * b.height] as const; await p.mouse.move(...at(s.points[0])); await p.mouse.down(); for (const q of s.points.slice(1)) await p.mouse.move(...at(q)); await p.mouse.up() }
+    await expect(p.locator('.try-pad .picture')).toBeVisible(); await expect(p.getByText('Mountain.')).toBeVisible(); await fits(p); await shot(p, '60-landing')
   }
+  await p.evaluate(() => scrollTo(0, 0)); await p.locator('.trip-text').getByRole('link', { name: 'Start Lesson 1' }).click(); await expect(p.locator('.word-list li')).toHaveCount(40); expect(errors).toEqual([])
 })
 test('Every lesson from 1 to 26 fits the screen without scrolling, and a finished one opens the next', async ({ page: p }) => {
   test.setTimeout(600_000); const errors: string[] = []; p.on('pageerror', e => errors.push(String(e)))

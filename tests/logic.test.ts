@@ -1,3 +1,4 @@
+import { meaning } from '../src/screens/Landing'
 import { balance, fill, lanes } from '../src/ui/pages'
 import { describe, expect, it } from 'vitest'
 import lesson from '../src/content/lesson-01.json'
@@ -137,4 +138,8 @@ describe('lesson pages', () => {
   it('fills columns in order and starts a new one where asked', () => { expect(fill([100, 100, 100], [false, false, false], 220)).toEqual([[0, 1], [2]]); expect(fill([50, 50], [false, true], 220)).toEqual([[0], [1]]) })
   it('makes even columns without adding a page', () => expect(balance([100, 100, 100, 100], [false, false, false, false], 400, 2)).toEqual([[0, 1], [2, 3]]))
   it('puts tables on the right and loses nothing', () => { const l = lanes([80, 300, 60, 60], [false, true, false, false], 320); expect(l[0]).toEqual([0, 2, 3]); expect(l[1]).toEqual([1]); expect(l.flat().sort()).toEqual([0, 1, 2, 3]) })
+})
+
+describe('the sentence board', () => {
+  it('translates every ending', () => { expect(meaning(0, 0, 0)).toEqual({ en: 'I am a student.', tl: 'Estudyante ako.' }); expect(meaning(0, 0, 1)).toEqual({ en: 'I am not a student.', tl: 'Hindi ako estudyante.' }); expect(meaning(1, 3, 1)).toEqual({ en: 'Ana is not Filipino.', tl: 'Hindi Pilipino si Ana.' }); expect(meaning(3, 1, 2)).toEqual({ en: 'Is that person a teacher?', tl: 'Guro ba ang taong iyon?' }) })
 })
