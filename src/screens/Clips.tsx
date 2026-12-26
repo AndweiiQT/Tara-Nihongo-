@@ -3,9 +3,9 @@ import { practiceFor, stations } from '../content'
 import { fileUrl, pause, play, player } from '../lib/audio'
 import { ALL_CLIPS, clipsFor, needClips, useClips } from '../lib/clips'
 import { shuffle } from '../lib/random'
-import { newId, record, useStore } from '../lib/store'
+import { getSetting, newId, record, useStore } from '../lib/store'
 import type { StudyEvent } from '../lib/types'
-import { Big, Chat, go, Icon, LessonNav, Me, Mixed, Options, Scene, Tara, Them } from '../ui/parts'
+import { Big, Chat, go, Icon, LessonNav, Me, Mixed, Options, Scene, Tabs, Tara, Them } from '../ui/parts'
 import { ImportClips } from './ImportClips'
 
 const mm = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`
@@ -13,20 +13,21 @@ const mm = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).pa
 export function Clips({ number, clip }: { number: number; clip: number }) { return !stations[number - 1] ? <AllLessons /> : clipsFor(number)[clip - 1] ? <Practice key={`${number}-${clip}`} number={number} index={clip} /> : <OneLesson key={number} number={number} /> }
 function AllLessons() {
   const { files } = useStore(), { online, busy, left } = useClips(), here = ALL_CLIPS.filter(n => files.includes(n)).length, more = [...online].filter(n => !files.includes(n))
-  const group = (from: number, to: number) => <ol className="clip-lessons">{stations.slice(from - 1, to).map(s => { const all = clipsFor(s.number), n = all.filter(c => files.includes(c)).length, cloud = all.filter(c => online.has(c)).length
-    return <li key={s.number}><a href={`#listening-${s.number}`}><span><b>Lesson {s.number}</b> <span lang="ja">{s.kana}</span></span><small>{n === all.length ? `${n} clips` : cloud === all.length ? `${n} of ${all.length} on device` : n ? `${n} of ${all.length} clips` : 'Not added'}</small></a></li> })}</ol>
-  return <div className="simple"><Scene number={4} menu="listening" small title={<h1>Listening</h1>} /><Chat turn="clips" top>
+  const [level, setLevel] = useState(getSetting('lastLesson', 1) > 25 ? 'N4' : 'N5')
+  const group = (from: number, to: number) => <ol className="stations">{stations.slice(from - 1, to).map(s => { const all = clipsFor(s.number), n = all.filter(c => files.includes(c)).length
+    return <li key={s.number}><a href={`#listening-${s.number}`}><b>{s.number}</b><span lang="ja">{s.kana}</span><small>{n === all.length ? `${n} clips` : `${n} of ${all.length} clips`}</small></a></li> })}</ol>
+  return <div className="simple"><Scene number={4} menu="listening" small title={<><h1>Listening</h1><Tabs label="Level" on={level} pick={setLevel} items={[{ key: 'N5', name: 'N5' }, { key: 'N4', name: 'N4' }]} /></>} /><Chat turn="clips" top>
     <p>{here} of {ALL_CLIPS.length} clips are on this device.{busy && ` ${busy === 'uploading' ? 'Uploading' : 'Downloading'}, ${left} left.`}</p>
     {here + more.length < ALL_CLIPS.length && <ImportClips />}
-    <h2>N5, lessons 1 to 25</h2>{group(1, 25)}<h2>N4, lessons 26 to 50</h2>{group(26, 50)}</Chat>
+    {level === 'N5' ? group(1, 25) : group(26, 50)}</Chat>
     {more.length > 0 && <div className="action"><Big plain disabled={busy === 'downloading'} onClick={() => needClips(ALL_CLIPS)}>{busy === 'downloading' ? `Downloading, ${left} left` : `Save all for offline (about ${Math.round(more.length * 1.75)} MB)`}</Big></div>}</div>
 }
 function OneLesson({ number }: { number: number }) {
   const { files, events } = useStore(), { online } = useClips(), all = clipsFor(number)
   useEffect(() => needClips(all), [number])
   const results = latestAnswers(events)
-  return <div className="simple"><Scene number={number} menu="listening" small title={<><h1 className="hidden">Lesson {number} listening</h1><LessonNav number={number} to={n => `listening-${n}`} /></>} /><Chat turn={number} top>
-    <h2>Listening, <span lang="ja">{stations[number - 1].kana}</span></h2><a className="back" href="#listening"><Icon name="back" size={20} /> All lessons</a>
+  return <div className="simple"><Scene number={number} menu="listening" small title={<><h1><span className="hidden">Lesson {number} listening, </span><span lang="ja">{stations[number - 1].kana}</span></h1><LessonNav number={number} to={n => `listening-${n}`} /></>} /><Chat turn={number} top>
+    <a className="back" href="#listening"><Icon name="back" size={20} /> All lessons</a>
     <ol className="clip-list">{all.map((n, i) => { const have = files.includes(n), p = practiceFor(n), done = p.questions.filter(q => results.has(q.id)), right = done.filter(q => results.get(q.id)).length
       return <li key={n}><a href={`#listening-${number}-${i + 1}`}><b>Clip {i + 1}</b><span>{p.task}</span><small>{!have ? online.has(n) ? 'Downloading, or waiting for internet' : 'Not added yet' : done.length === p.questions.length ? `${right} of ${done.length} right` : `${p.questions.length} questions`}</small></a></li> })}</ol>
     {all.some(n => !files.includes(n) && !online.has(n)) && <ImportClips />}</Chat></div>
@@ -49,7 +50,7 @@ function Practice({ number, index }: { number: number; index: number }) {
   const show = (v: string) => q?.kind === 'choice' ? <Mixed>{v}</Mixed> : v === 'true' ? 'True' : 'False'
   const pick = (v: string) => { setPicked(v); if (v === correct) setRight(right + 1); void record('listening.answered', q.id, { correct: v === correct, choice: v }) }
   const total = t.of || p.length || 0
-  return <div className="simple practice"><Scene number={number} menu="listening" small title={<><h1 className="hidden">Lesson {number}, clip {index}</h1><LessonNav number={number} to={n => `listening-${n}`} /></>} /><Chat turn={`${i}${picked}${heard}`} top={!heard}>
+  return <div className="simple practice"><Scene number={number} menu="listening" small title={<><h1>Clip {index}</h1><LessonNav number={number} to={n => `listening-${n}`} /></>} /><Chat turn={`${i}${picked}${heard}`} top={!heard}>
     <a className="back" href={`#listening-${number}`}><Icon name="back" size={20} /> Lesson {number} clips</a>
     {have ? <section className="player" aria-label="Player"><input type="range" aria-label="Position" min={0} max={total || 1} step={.1} value={Math.min(t.at, total || 1)} onChange={e => listen(Number(e.target.value))} /><div className="times"><span>{mm(t.at)}</span><b>Clip {index}</b><span>{mm(total)}</span></div>
       <div className="controls"><button type="button" disabled={!src} onClick={() => listen(t.at - 5)}>Back 5 s</button><button type="button" className="play" disabled={!src} aria-label={t.playing ? 'Pause' : 'Play'} onClick={() => t.playing ? pause() : listen(t.at < total - .3 ? t.at : 0)}><Icon name={t.playing ? 'pause' : 'play'} size={28} /></button><button type="button" aria-pressed={slow} onClick={() => { setSlow(!slow); player().playbackRate = slow ? 1 : .75 }}>Speed {slow ? '0.75' : '1.0'}</button></div></section>

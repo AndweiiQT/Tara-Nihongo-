@@ -4,7 +4,8 @@ import { answerQuiz, firstTryRight, quizFinished, quizOptions, startQuiz, type Q
 import { shuffle } from '../lib/random'
 import { getDraft, newId, record, setDraft } from '../lib/store'
 import type { Lesson, Word } from '../lib/types'
-import { Big, En, go, Help, Ja, Me, Options, Speak, Tara, Them } from '../ui/parts'
+import { usePages } from '../ui/pages'
+import { Big, En, go, Ja, Me, Options, Speak, Tara, Them } from '../ui/parts'
 import { Frame } from './Frame'
 
 type Phase = 'list' | 'cards' | 'quiz' | 'recall' | 'done'
@@ -28,15 +29,15 @@ export function Vocabulary({ lesson }: { lesson: Lesson }) {
     { name: 'Word list', on: d.phase === 'list', go: () => save({ ...d, phase: 'list' }) },
     { name: 'Flashcards', on: d.phase === 'cards', go: () => save(toCards(d)) },
     { name: 'Quiz', on: d.phase === 'quiz' || d.phase === 'recall' || d.phase === 'done', go: () => { if (d.phase === 'quiz' || d.phase === 'recall') return; save(d.recall.length ? { ...d, phase: 'recall' } : toQuiz(d)) } }]
+  const [page, setPage] = useState(0), list = usePages(`${key}${d.phase}`, () => d.phase !== 'list' ? [] : [{ name: 'words', blocks: words.map(w => ({ key: w.id, node: <div className="word"><Ja>{w.text}</Ja><span className="mean"><b>{w.english}</b>{w.taglish && <small>{w.taglish}</small>}</span><Speak src={src(w)} label={`Hear ${w.reading}`} /></div> })) }]), pages = list.pages.length, here = Math.min(page, Math.max(0, pages - 1))
   const frame = (turn: unknown, chat: React.ReactNode, action: React.ReactNode, top = false) => <Frame number={lesson.number} part="vocabulary" steps={steps} turn={turn} top={top} action={action}>{chat}</Frame>
   const card = (w: Word, show: boolean) => <div className="card">
     <Ja className="huge">{w.text}</Ja><Speak src={src(w)} label={`Hear ${w.reading}`} />
     {show ? <p><b>{w.english}</b>{w.taglish && <span>{w.taglish}</span>}{w.spoken && <small>The sound is an example: <Ja>{w.spoken}</Ja></small>}</p> : <p>Say the meaning, then check.</p>}
   </div>
 
-  if (d.phase === 'list') return frame('list', <><Tara>Read all {words.length} words first. Tap the speaker to hear each one.</Tara>
-    <ul className="word-list">{words.map(w => <li key={w.id}><Ja>{w.text}</Ja><span className="mean"><b>{w.english}</b>{w.taglish && <small>{w.taglish}</small>}</span><Speak src={src(w)} label={`Hear ${w.reading}`} /></li>)}</ul></>,
-    <><Help /><Big onClick={() => save(toCards(d))}>Start flashcards</Big></>, true)
+  if (d.phase === 'list') return <Frame number={lesson.number} part="vocabulary" steps={steps} turn="list" paged action={<div className="turner"><Big plain disabled={!here} onClick={() => setPage(here - 1)}>Back</Big><p>Page {here + 1} of {Math.max(1, pages)}</p>{here + 1 < pages ? <Big onClick={() => setPage(here + 1)}>Next</Big> : <Big onClick={() => save(toCards(d))}>Start flashcards</Big>}</div>}>
+    <header className="point-head"><h2>{words.length} words</h2><p>Read them all first. Tap the speaker to listen.</p></header><div className="teach fit words">{list.view(here)}</div></Frame>
   if (d.phase === 'cards') {
     const w = word(d.cards[0]), choose = (known: boolean) => {
       void record('vocab.sorted', w.id, { known })

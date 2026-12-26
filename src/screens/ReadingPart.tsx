@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { getDraft, record, setDraft } from '../lib/store'
 import type { Lesson } from '../lib/types'
-import { Big, go, Help, Ja, Mixed } from '../ui/parts'
+import { Big, go, Ja, Mixed } from '../ui/parts'
 import { Frame } from './Frame'
 
 interface Draft { i: number; said: boolean | null; proof: string | null; tries: number; right: number; reading: boolean; done: boolean }
@@ -23,7 +23,7 @@ export function ReadingPart({ lesson }: { lesson: Lesson }) {
   const steps = [{ name: 'Read', on: d.reading, go: () => save({ ...d, reading: true }) }, { name: 'True or false', on: asking, go: () => save(d.done ? { ...fresh, reading: false } : { ...d, reading: false }) }]
   return <Frame number={lesson.number} part="reading" steps={steps} turn="r" top action={
     d.done ? <><p className="note">You got {d.right} of {text.questions.length} right. {d.right === text.questions.length ? 'Ayos!' : 'Read it once more later.'}</p><div className="pair"><Big plain onClick={() => save(fresh)}>Read again</Big><Big onClick={() => go(`lesson-${lesson.number}-listening`)}>Next: listening</Big></div></>
-      : d.reading ? <><Help /><Big onClick={() => save({ ...d, reading: false })}>I’ve read it</Big></>
+      : d.reading ? <Big onClick={() => save({ ...d, reading: false })}>I’ve read it</Big>
         : <div className="ask-box" aria-live="polite"><p className="count">{d.i + 1} of {text.questions.length}</p><p><Mixed>{q.statement}</Mixed></p>
           {!answered ? <div className="pair"><Big plain onClick={() => say(true)}>True</Big><Big plain onClick={() => say(false)}>False</Big></div>
             : !found ? <p className="note">{d.said === q.answer ? 'Ayos! ' : `Sayang! It is ${q.answer ? 'true' : 'false'}. `}{d.tries ? 'Not that one. Try once more.' : 'Now tap the sentence that proves it.'}</p>

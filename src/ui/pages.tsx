@@ -4,7 +4,7 @@ export interface Block { key: string; node: ReactNode; alone?: boolean; table?: 
 /** One part of a point, such as the explanation or the examples. It always starts on a new page. */
 export interface Section { name: string; blocks: Block[] }
 export interface Fit { section: number; cols: number[][] }
-const GAP = 12, wide = () => matchMedia('(min-width: 860px)').matches
+const GAP = 12, wide = (min = 800) => matchMedia(`(min-width: ${min}px)`).matches
 
 /** Fills columns from top to bottom. `alone` starts a new column. */
 export function fill(heights: number[], alone: boolean[], limit: number): number[][] {
@@ -27,7 +27,7 @@ export function lanes(heights: number[], table: boolean[], limit: number): numbe
   return out
 }
 /** Lays the sections out in pages that fit the screen, so nothing scrolls. Measures once, before the first paint. */
-export function usePages(id: string, make: (rows: number) => Section[]) {
+export function usePages(id: string, make: (rows: number) => Section[], two = 1000) {
   useStore()
   const [fit, setFit] = useState({ id: '', rows: 9 })          // the most rows a table may have on one page
   const [size, setSize] = useState(''), key = [id, size, getSetting('furigana', true), getSetting('big', false)].join(), rows = fit.id === key ? fit.rows : 9, sections = make(rows), [made, setMade] = useState<{ key: string; pages: Fit[]; height: number } | null>(null), box = useRef<HTMLDivElement>(null)
@@ -37,18 +37,18 @@ export function usePages(id: string, make: (rows: number) => Section[]) {
     if (ready || !box.current) return
     const limit = box.current.clientHeight, parts = [...box.current.querySelectorAll<HTMLElement>('.measure')]
     if (rows > 3 && limit > 0 && parts.some((el, s) => [...el.children].some((c, i) => sections[s].blocks[i].table && c.getBoundingClientRect().height > limit))) { setFit({ id: key, rows: rows - 1 }); return }
-    const cols = wide() ? 2 : 1, pages: Fit[] = []; let height = 0
+    const cols = wide(two) ? 2 : 1, pages: Fit[] = []; let height = 0
     parts.forEach((el, s) => {
       const h = [...el.children].map(c => c.getBoundingClientRect().height), tables = sections[s].blocks.map(b => !!b.table)
       let all = balance(h, sections[s].blocks.map(b => !!b.alone && cols === 2), limit, cols)
-      if (cols === 2 && tables.some((t, i) => t && h[i] > limit * .5)) { const two = lanes(h, tables, limit); if (Math.ceil(two.length / 2) <= Math.ceil(all.length / 2)) all = two }
+      if (cols === 2 && tables.some((t, i) => t && h[i] > limit * .5)) { const split = lanes(h, tables, limit); if (Math.ceil(split.length / 2) <= Math.ceil(all.length / 2)) all = split }
       for (let i = 0; i < all.length; i += cols) pages.push({ section: s, cols: all.slice(i, i + cols) })
       for (const c of all) height = Math.max(height, c.reduce((a, i) => a + h[i] + GAP, -GAP))
     })
     setMade({ key, pages, height: Math.min(limit, Math.max(cols === 2 ? 250 : 0, Math.ceil(height) + 10)) })
   })
   const view = (page: number) => {
-    if (!ready) return <div ref={box} className="pages measuring">{sections.map((s, i) => <div key={i} className="measure">{s.blocks.map(b => <div key={b.key}>{b.node}</div>)}</div>)}</div>
+    if (!ready) return <div ref={box} className={`pages measuring ${wide(two) ? '' : 'one'}`}>{sections.map((s, i) => <div key={i} className="measure">{s.blocks.map(b => <div key={b.key}>{b.node}</div>)}</div>)}</div>
     const p = made.pages[Math.min(page, made.pages.length - 1)], s = sections[p.section]
     return <div ref={box} className={`pages ${p.cols.length === 1 ? 'one' : ''}`} style={wide() ? { height: made.height } : undefined}>{p.cols.map((c, i) => <div key={`${id}${page}${i}`} className="col">{c.map(b => <div key={s.blocks[b].key}>{s.blocks[b].node}</div>)}</div>)}</div>
   }

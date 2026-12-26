@@ -1,4 +1,5 @@
-import { lessonByNumber, partLink, partsOf, stations } from '../content'
+import { useState } from 'react'
+import { lessonByNumber, partLink, partsOf, sceneFor, stations } from '../content'
 import { journey, lessonId, nextPart, studied } from '../lib/journey'
 import { lessonProgress } from '../lib/progress'
 import { dueNow, reviewList } from '../lib/review'
@@ -27,8 +28,8 @@ export function Today() {
       <section><h2>Your route <a href="#route">All 50 stations</a></h2><Tickets from={from} to={from + 3} current={current} /></section></main></div>
 }
 export function Route() {
-  const { events } = useStore(), { done, current } = journey(events, getSetting('lastLesson', 0)), spot = current || Math.max(1, ...done)
-  return <div className="home"><Scene number={current || 1} menu="route" small title={<h1>Route</h1>} /><main className="wide"><p className="lead">{done.size} of 50 lessons done. Choose a region, then any lesson in it.</p>
-    {REGIONS.map(([name, from, to]) => { const n = [...done].filter(x => x >= from && x <= to).length
-      return <details key={name} className="region" open={spot >= from && spot <= to}><summary><span><b>{name}</b><small>Lessons {from} to {to}, {to <= 25 ? 'N5' : from > 25 ? 'N4' : 'N5 and N4'}</small></span><em>{n} of {to - from + 1} done</em><Icon name="next" size={20} /></summary><Tickets from={from} to={to} current={current} /></details> })}</main></div>
+  const { events } = useStore(), { done, current } = journey(events, getSetting('lastLesson', 0)), spot = current || 1, [at, setAt] = useState(() => Math.max(0, REGIONS.findIndex(([, a, b]) => spot >= a && spot <= b))), [, from, to] = REGIONS[at]
+  return <div className="simple route"><Scene number={current || 1} menu="route" small title={<h1>Route</h1>} /><main className="chat"><p className="lead">{done.size} of 50 lessons done</p>
+    <div className="regions" role="group" aria-label="Region">{REGIONS.map(([name, a, b], i) => { const n = [...done].filter(x => x >= a && x <= b).length; return <button key={name} type="button" aria-pressed={i === at} onClick={() => setAt(i)}><b>{name}</b><small>{n} of {b - a + 1}</small></button> })}</div>
+    <Tickets from={from} to={to} current={current} /><img className="scenery" src={sceneFor(from)} alt="" /></main></div>
 }

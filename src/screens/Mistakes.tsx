@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react'
 import { findCheck, findKanjiWord, findWord, kanji } from '../content'
 import { play, wordAudio } from '../lib/audio'
 import { kanjiOptions, written } from '../lib/kanjiQuiz'
+import taraArt from '../art/tara.svg?url'
 import { quizOptions } from '../lib/quiz'
 import { shuffle } from '../lib/random'
 import { dueNow, reviewList } from '../lib/review'
@@ -24,10 +25,11 @@ export function Mistakes() {
   const [run, setRun] = useState<{ ids: string[]; i: number; seed: string; right: number } | null>(null), [picked, setPicked] = useState<string | null>(null)
   if (run && run.i < run.ids.length) {
     const id = run.ids[run.i], c = cardFor(id, run.seed.slice(run.i % 20) + id)!, right = picked === c.right
-    return <div className="simple"><Scene number={1} menu="mistakes" small title={<h1>Review</h1>} /><Chat turn={`${run.i}${picked}`}><p className="count">{run.i + 1} of {run.ids.length}</p><Them>{c.ask}</Them>{picked && <><Me>{c.items.find(x => x.key === picked)!.node}</Me><Tara live>{right ? 'Ayos! ' : 'Sayang! '}{c.why}</Tara></>}</Chat>
+    return <div className="simple quiz"><Scene number={1} menu="mistakes" small title={<h1>Review</h1>} /><Chat turn={`${run.i}${picked}`}><p className="count">{run.i + 1} of {run.ids.length}</p><Them>{c.ask}</Them>{picked && <><Me>{c.items.find(x => x.key === picked)!.node}</Me><Tara live>{right ? 'Ayos! ' : 'Sayang! '}{c.why}</Tara></>}</Chat>
       <div className="action">{picked ? <Big onClick={() => { setPicked(null); setRun({ ...run, i: run.i + 1, right: run.right + (right ? 1 : 0) }) }}>Next</Big> : <Options stack={c.stack} items={c.items} picked={picked} right={c.right} onPick={k => { setPicked(k); void record('review.answered', id, { correct: k === c.right }); if (c.sound) void play(c.sound) }} />}</div></div>
   }
   const begin = (ids: string[]) => { setPicked(null); setRun({ ids: shuffle(ids, newId()).slice(0, 30), i: 0, seed: newId().replace(/-/g, ''), right: 0 }) }
+  if (!list.length) return <div className="simple"><Scene number={1} menu="mistakes" small title={<h1>Mistakes</h1>} /><main className="empty"><img src={taraArt} alt="" /><h2>{run ? 'All clear!' : 'Nothing to review'}</h2><p>Words and questions you miss wait for you here. They come back the same evening, then after 1, 3, 7 and 14 days.</p><Big onClick={() => go('today')}>Back to today</Big></main></div>
   return <div className="simple"><Scene number={1} menu="mistakes" small title={<h1>Mistakes</h1>} /><Chat turn="list" top>
     <Tara>{run ? `Done! ${run.right} of ${run.ids.length} right. Words you know now will wait longer before they come back.` : !list.length ? 'Nothing here yet. Words and questions you miss will wait for you here.' : due.length ? `${due.length} ready to review now.` : `Nothing is due right now. The next one is due ${list[0].due.toLocaleString([], { weekday: 'short', hour: 'numeric', minute: '2-digit' })}.`}</Tara>
     {list.length > 0 && <ul className="mistake-list">{list.map(i => { const c = cardFor(i.itemId, '00')!; return <li key={i.itemId}><span>{c.name}</span><small>{i.due <= new Date() ? 'Now' : i.due.toLocaleDateString([], { month: 'short', day: 'numeric' })}, missed {i.misses}×</small></li> })}</ul>}</Chat>

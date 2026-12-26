@@ -11,9 +11,15 @@ async function fits(p: Page) {
 }
 /** Lesson pages turn like slides: nothing may be cut off or need scrolling. */
 async function noScroll(p: Page, where: string) {
-  await fits(p); expect(await p.evaluate(() => ({ page: document.documentElement.scrollHeight - innerHeight > 1, cut: [...document.querySelectorAll('.col, .forms, .lesson')].filter(e => e.scrollHeight > e.clientHeight + 2 || e.scrollWidth > e.clientWidth + 1).map(e => e.className) })), where).toEqual({ page: false, cut: [] })
+  await fits(p); expect(await p.evaluate(() => { const t = document.querySelector('.steps button:last-child'), n = document.querySelector('.slim .lesson-nav'); if (!t || !n) return false; const a = t.getBoundingClientRect(), b = n.getBoundingClientRect(); return a.right > b.left + 1 && a.left < b.right && a.bottom > b.top + 1 && a.top < b.bottom }), `${where} tabs under the lesson switcher`).toBe(false); expect(await p.evaluate(() => (document.querySelector(".slim")?.getBoundingClientRect().height ?? 0) < 70), `${where} bar height`).toBe(true); expect(await p.evaluate(() => ({ page: document.documentElement.scrollHeight - innerHeight > 1, cut: [...document.querySelectorAll('.col, .forms, .lesson')].filter(e => e.scrollHeight > e.clientHeight + 2 || e.scrollWidth > e.clientWidth + 1).map(e => e.className) })), where).toEqual({ page: false, cut: [] })
 }
 const button = (p: Page, name: string | RegExp) => p.getByRole('button', { name, exact: typeof name === 'string' })
+/** Turns through the word list and starts the flashcards. All 40 words must come by. */
+async function readWords(p: Page, check = false) {
+  const seen = new Set<string>()
+  for (let i = 0; i < 20; i++) { await expect(p.locator('.pages:not(.measuring) .word').first()).toBeVisible(); for (const t of await p.locator('.word').allTextContents()) seen.add(t); if (check) await noScroll(p, `words ${i}`); if (await button(p, 'Start flashcards').count()) break; await button(p, 'Next').click() }
+  expect(seen.size).toBe(40); await button(p, 'Start flashcards').click()
+}
 const plain = (t: string) => t.replace(/\{(.+?)\|.+?\}/g, '$1')
 const noRuby = (l: import('@playwright/test').Locator) => l.evaluateAll(es => es.map(e => { const c = e.cloneNode(true) as HTMLElement; c.querySelectorAll('rt').forEach(r => r.remove()); return c.textContent!.trim() }))
 async function quizAnswer(p: Page, wrong: boolean) {
@@ -28,7 +34,7 @@ for (const [width, height] of [[360, 740], [412, 915], [1280, 900]] as const) te
   const errors: string[] = []; p.on('pageerror', e => errors.push(String(e))); p.on('console', m => { if (m.type() === 'error') errors.push(m.text()) })
   await p.setViewportSize({ width, height }); await p.goto('/#today'); await expect(p.getByRole('heading', { level: 1 })).toContainText('Lesson 1'); await fits(p); await shot(p, '01-today')
   if (width < 800) { await button(p, 'Open menu').click(); await shot(p, '02-menu'); await p.keyboard.press('Escape') }
-  await button(p, /Start Lesson 1/).click(); await expect(p.locator('.word-list li')).toHaveCount(40); await shot(p, '03-list'); await fits(p); await button(p, 'Start flashcards').click()
+  await button(p, /Start Lesson 1/).click(); await shot(p, '03-list'); await readWords(p, true)
   for (let i = 0; i < 43; i++) { await button(p, 'Show meaning').click(); if (!i) { await shot(p, '04-card'); await fits(p) } await button(p, i < 3 ? 'Not yet' : 'I know it').click() }
   let n = 0
   while (await p.locator('.options').count() || await button(p, 'Next').count()) {
@@ -65,22 +71,22 @@ for (const [width, height] of [[360, 740], [412, 915], [1280, 900]] as const) te
 
 test('Works offline after one visit and keeps progress', async ({ page: p, context }) => {
   await p.goto('/#today'); await p.evaluate(() => navigator.serviceWorker.ready); await p.waitForTimeout(1500); await p.reload()
-  await button(p, /Start Lesson 1/).click(); await button(p, 'Start flashcards').click(); await button(p, 'Show meaning').click(); await button(p, 'I know it').click(); await context.setOffline(true); await p.reload()
+  await button(p, /Start Lesson 1/).click(); await readWords(p); await button(p, 'Show meaning').click(); await button(p, 'I know it').click(); await context.setOffline(true); await p.reload()
   await expect(p.getByText('1 of 40 known')).toBeVisible()
   const sound = await p.evaluate(async f => { const a = new Audio(f); return new Promise(r => { a.oncanplaythrough = () => r('ok'); a.onerror = () => r('failed'); a.load() }) }, `/audio/lesson-01/${lesson.vocabulary[3].audio}`); expect(sound).toBe('ok')
   expect(await p.evaluate(() => document.fonts.load('20px "BIZ UDPGothic"').then(f => f.length))).toBeGreaterThan(0)
 })
 
 test('Writing a kanji checks each stroke', async ({ page: p }) => {
-  await p.setViewportSize({ width: 412, height: 915 }); const k = kanji.kanji[0]; await p.goto('/#kanji-1'); await shot(p, '30-kanji'); await button(p, 'Write it').click()
+  await p.setViewportSize({ width: 412, height: 915 }); const k = kanji.kanji[0]; await p.goto('/#kanji-1'); await shot(p, '30-kanji'); await button(p, 'Trace it first').click()
   const pad = p.locator('.pad'), box = (await pad.boundingBox())!, draw = async (pts: number[][]) => { const at = (q: number[]) => [box.x + q[0] / 109 * box.width, box.y + q[1] / 109 * box.height] as const; await p.mouse.move(...at(pts[0])); await p.mouse.down(); for (const q of pts.slice(1)) await p.mouse.move(...at(q)); await p.mouse.up() }
-  await draw([...k.strokes[0].points].reverse()); await expect(p.getByRole('status')).toContainText('other end'); await button(p, 'Trace').click()
+  await draw([...k.strokes[0].points].reverse()); await expect(p.getByRole('status')).toContainText('other end'); await p.locator('.steps').getByRole('button', { name: 'Trace' }).click()
   for (const [i, s] of k.strokes.entries()) { await draw(s.points); if (!i) await shot(p, '31-write') }
   await expect(p.getByRole('status')).toContainText('Ayos'); await shot(p, '32-written')
 })
 
 test('Keeps the last answer even if the app closes right after a tap', async ({ page: p }) => {
-  await p.goto('/#lesson-1-vocabulary'); await button(p, 'Start flashcards').click()
+  await p.goto('/#lesson-1-vocabulary'); await readWords(p)
   for (let i = 1; i < 36; i++) { await button(p, 'Show meaning').click(); await button(p, 'I know it').click(); await p.reload(); await expect(p.locator('.count')).toHaveText(`${i} of 40 known`) }
   const saved = await p.evaluate(() => new Promise(r => { const q = indexedDB.open('tara-nihongo'); q.onsuccess = () => { const c = q.result.transaction('events').objectStore('events').count(); c.onsuccess = () => r(c.result) } })); expect(saved).toBe(35)
 })
@@ -90,8 +96,8 @@ test('Moves between lessons in any order', async ({ page: p }) => {
     await p.setViewportSize({ width: w, height: h }); await p.goto('/#lesson-1-reading'); await fits(p); await expect(p.getByLabel('Previous: Lesson 0')).toHaveCount(0)
     await p.getByRole('link', { name: 'Next: Lesson 2' }).click(); await expect(p.getByRole('heading', { level: 1 })).toContainText('Lesson 2:'); await fits(p); await shot(p, '50-lesson2')
     await p.getByLabel('Choose a lesson').selectOption('37'); await expect(p.getByRole('heading', { level: 1 })).toHaveText('Lesson 37')
-    await button(p, 'Practice listening').click(); await expect(p.getByRole('heading', { level: 1 })).toHaveText('Lesson 37 listening'); await fits(p); await shot(p, '51-listening37'); await p.getByLabel('Choose a lesson').selectOption('50'); await expect(p.getByRole('link', { name: /^Next: Lesson/ })).toHaveCount(0)
-    await p.goto('/#route'); await p.getByText('Kansai').click(); await fits(p); await shot(p, '53-route'); await p.getByRole('link', { name: /Lesson 12,/ }).click(); await expect(p.getByRole('heading', { level: 1 })).toContainText('Lesson 12:')
+    await button(p, 'Practice listening').click(); await expect(p.getByRole('heading', { level: 1 })).toContainText('Lesson 37 listening'); await fits(p); await shot(p, '51-listening37'); await p.getByLabel('Choose a lesson').selectOption('50'); await expect(p.getByRole('link', { name: /^Next: Lesson/ })).toHaveCount(0)
+    await p.goto('/#route'); await p.getByRole('button', { name: /Kansai/ }).click(); await fits(p); await shot(p, '53-route'); await p.getByRole('link', { name: /Lesson 12,/ }).click(); await expect(p.getByRole('heading', { level: 1 })).toContainText('Lesson 12:')
     await p.getByLabel('Choose a lesson').selectOption('1'); await expect(p.locator('.stops')).toBeVisible(); await shot(p, '52-lesson1')
   }
 })
@@ -112,11 +118,11 @@ test('The landing page is a ride, a board and a writing pad on every screen', as
     for (const s of pads[0].strokes) { const at = (q: number[]) => [b.x + q[0] / 109 * b.width, b.y + q[1] / 109 * b.height] as const; await p.mouse.move(...at(s.points[0])); await p.mouse.down(); for (const q of s.points.slice(1)) await p.mouse.move(...at(q)); await p.mouse.up() }
     await expect(p.locator('.try-pad .picture')).toBeVisible(); await expect(p.getByText('Mountain.')).toBeVisible(); await fits(p); await shot(p, '60-landing')
   }
-  await p.evaluate(() => scrollTo(0, 0)); await p.locator('.trip-text').getByRole('link', { name: 'Start Lesson 1' }).click(); await expect(p.locator('.word-list li')).toHaveCount(40); expect(errors).toEqual([])
+  await p.evaluate(() => scrollTo(0, 0)); await p.locator('.trip-text').getByRole('link', { name: 'Start Lesson 1' }).click(); await expect(p.getByRole('heading', { name: '40 words' })).toBeVisible(); expect(errors).toEqual([])
 })
 test('Every lesson from 1 to 26 fits the screen without scrolling, and a finished one opens the next', async ({ page: p }) => {
   test.setTimeout(600_000); const errors: string[] = []; p.on('pageerror', e => errors.push(String(e)))
-  for (const [w, h] of [[360, 740], [412, 780], [1366, 630], [1536, 730]] as const) { await p.setViewportSize({ width: w, height: h })
+  for (const [w, h] of [[360, 740], [412, 780], [800, 1180], [820, 1180], [1000, 700], [1366, 630], [1536, 730]] as const) { await p.setViewportSize({ width: w, height: h })
     for (let n = 1; n <= 26; n++) { await p.goto(`/#lesson-${n}-lesson`); if (w > 360) await p.locator('.steps button').first().click(); await button(p, 'Start with point 1').click(); for (let turns = 0; ; turns++) { await noScroll(p, `lesson ${n} page ${turns}`); if (await button(p, 'Start the ticket check').count()) break; await p.locator('.action .big-button').last().click(); expect(turns).toBeLessThan(80) } } }
   await p.goto('/#lesson-2'); await button(p, 'Check').click()
   for (let i = 0; await p.locator('.options').count(); i++) { await p.locator('.options button').first().click(); await button(p, 'Next').click(); expect(i).toBeLessThan(60) }

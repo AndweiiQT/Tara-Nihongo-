@@ -69,7 +69,12 @@ export function Sign({ number }: { number: number }) {
   </div>
 }
 export function Scene({ number, menu, title, children, small }: { number: number; menu: string; title?: ReactNode; children?: ReactNode; small?: boolean }) {
+  if (small) return <header className="page-head"><Menu current={menu} />{title}</header>
   return <header className={`scene ${small ? 'small' : ''}`}><img className={`bg ${number === 4 ? 'high' : ''}`} src={sceneFor(number)} alt="" /><div className="bar"><Menu current={menu} />{title}</div>{children}</header>
+}
+/** Two or more views of the same page. */
+export function Tabs({ items, on, pick, label }: { items: { key: string; name: string }[]; on: string; pick: (k: string) => void; label: string }) {
+  return <div className="seg" role="group" aria-label={label}>{items.map(i => <button key={i.key} type="button" aria-pressed={i.key === on} onClick={() => pick(i.key)}>{i.name}</button>)}</div>
 }
 export function Help() {
   useStore()
@@ -90,7 +95,7 @@ export function TextMenu() {
 export function Chat({ children, turn, top }: { children: ReactNode; turn: unknown; top?: boolean }) {
   const ref = useRef<HTMLElement>(null)
   useLayoutEffect(() => { const e = ref.current; if (!e) return; e.scrollTop = top ? 0 : e.scrollHeight
-    if (!matchMedia('(min-width: 860px)').matches) return            // on a laptop the page scrolls, not the chat
+    if (!matchMedia('(min-width: 800px)').matches) return            // on a laptop the page scrolls, not the chat
     if (top) scrollTo(0, 0); else e.lastElementChild?.scrollIntoView({ block: 'nearest' }) }, [turn, top])
   return <main className="chat" ref={ref}>{children}</main>
 }
