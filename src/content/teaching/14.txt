@@ -1,0 +1,85 @@
+go: Make the て form, give polite requests, offer help and say what is happening now.
+k: 人先生男力友上手学校外川名前
+r: {男|おとこ}の{人|ひと}は{力|ちから}があります。 -- The man is strong.
+r: {友達|ともだち}は{歌|うた}が{上手|じょうず}です。 -- My friend is good at singing.
+r: {学校|がっこう}の{外|そと}に{川|かわ}があります。 -- There is a river outside the school.
+r: ここに{名前|なまえ}を{書|か}いてください。 -- Please write your name here.
+r: {先生|せんせい}は{日本人|にほんじん}です。 -- The teacher is Japanese.
+## Verb groups 1, 2 and 3 ~ Sort the verb first
+i: From here on, almost every new pattern asks you to change the verb. The change depends on its group, so always sort first.
+t: Group / Look before ます / Examples
+t: 1 / i sound / {書|か}きます, {飲|の}みます, {待|ま}ちます
+t: 2 / e sound / {食|た}べます, {寝|ね}ます, {見|み}せます
+t: 3 / only two / します, {来|き}ます
+p: Step 1: is it します or {来|き}ます? Group 3. Words like {勉強|べんきょう}します are here too.
+p: Step 2: is it an e sound before ます? Group 2.
+p: Step 3: everything else has an i sound. It is group 1, except a short list that is group 2.
+p: Group 2 with an i sound, learn by heart: {見|み}ます, {起|お}きます, {借|か}ります, {浴|あ}びます, {降|お}ります, できます, います, {着|き}ます, {足|た}ります.
+f: Tatlong tanong lang: します/{来|き}ます? e? kung hindi, i. Pagkatapos, tandaan ang mga eksepsiyon.
+e: {書|か}*き*ます → group 1 -- write, i sound
+e: {食|た}*べ*ます → group 2 -- eat, e sound
+e: *{起|お}きます* → group 2 -- get up, from the short list
+e: コピー*します* → group 3 -- copy
+q: Which group is {借|か}ります? // Group 2 / Group 1 / Group 3 // It has an i sound, but it is on the group 2 list.
+c: Which group is {待|ま}ちます? // Group 1 / Group 2 / Group 3 // ち is an i sound and it is not on the list.
+## て form ~ The most useful form in Japanese
+i: The て form joins verbs to many endings: please do, may I, I am doing. Learn it once and use it everywhere.
+t: Before ます / て form / Example
+t: 1: い ち り / って / {会|あ}います → {会|あ}って
+t: 1: み び に / んで / {飲|の}みます → {飲|の}んで
+t: 1: き / いて / {書|か}きます → {書|か}いて
+t: 1: ぎ / いで / {急|いそ}ぎます → {急|いそ}いで
+t: 1: し / して / {話|はな}します → {話|はな}して
+t: 2: drop ます / て / {食|た}べます → {食|た}べて
+t: 3 / して・きて / します → して, {来|き}ます → {来|き}て
+p: One exception: {行|い}きます becomes {行|い}って, not {行|い}いて.
+p: Sing it to any easy tune: い・ち・り って、み・び・に んで、き いて、ぎ いで、し して.
+x: {行|い}きます → {行|い}いて >> {行|い}きます → {行|い}って ~ This is the only exception in group 1.
+f: Ulitin araw-araw nang limang minuto. Lahat ng susunod na lesson ay gagamit nito.
+e: {待|ま}ちます → {待|ま}*って* -- wait
+e: {読|よ}みます → {読|よ}*んで* -- read
+e: {聞|き}きます → {聞|き}*いて* -- listen
+e: {見|み}ます → {見|み}*て* -- look, group 2
+q: The て form of {飲|の}みます is… // {飲|の}んで / {飲|の}みて / {飲|の}って // み becomes んで.
+c: The て form of {行|い}きます is… // {行|い}って / {行|い}いて / {行|い}んで // It is the one exception.
+c: The て form of {話|はな}します is… // {話|はな}して / {話|はな}って / {話|はな}いて // し becomes して.
+## V て ください ~ Please do
+i: You ask someone to do something, tell them to do it, or offer something kindly.
+b: ここに=here / {名前|なまえ}を=name / {書|か}いて=て form / ください=please -> Please write your name here.
+p: One pattern has three feelings. The situation tells you which.
+t: Feeling / Example
+t: Instruction / {立|た}ってください
+t: Request / すみませんが、{手伝|てつだ}ってください
+t: Offer / どうぞ、{食|た}べてください
+p: To ask a favor, start with すみませんが. It makes the request soft.
+f: “Pakisulat po” ay {書|か}いてください.
+e: すみませんが、{塩|しお}を{取|と}っ*てください*。 -- Excuse me, please pass the salt.
+e: ゆっくり{話|はな}し*てください*。 -- Please speak slowly.
+e: どうぞ、たくさん{食|た}べ*てください*。 -- Please eat a lot.
+e: あそこに{車|くるま}を{止|と}め*てください*。 -- Please park over there.
+q: {窓|まど}を＿＿ください。(close) // {閉|し}めて / {閉|し}めって / {閉|し}めます // {閉|し}めます is group 2, so just add て.
+c: ちょっと＿＿ください。(wait) // {待|ま}って / {待|ま}ちて / {待|ま}んで // ち becomes って.
+## V ましょうか ~ Shall I?
+i: You see someone who needs help and you offer.
+b: {荷物|にもつ}を=bags / {持|も}ちましょうか=shall I hold? -> Shall I carry your bags?
+p: Change ます to ましょうか. You will do the action for the other person.
+p: Accept: ええ、お{願|ねが}いします. Refuse politely: いいえ、けっこうです.
+p: Do not mix it with ましょう, which means “let’s do it together”.
+f: “Buhatin ko na ba?” Ikaw ang gagawa.
+e: {窓|まど}を{開|あ}け*ましょうか*。ええ、お{願|ねが}いします。 -- Shall I open the window? Yes, please.
+e: タクシーを{呼|よ}び*ましょうか*。いいえ、けっこうです。 -- Shall I call a taxi? No, thank you.
+e: {地図|ちず}をかき*ましょうか*。すみません、お{願|ねが}いします。 -- Shall I draw a map? Thank you, please.
+q: Your coworker carries many boxes. You say: ＿＿。 // {手伝|てつだ}いましょうか / {手伝|てつだ}ってください / {手伝|てつだ}いましたか // You offer your help.
+c: A：{電気|でんき}をつけましょうか。　B：＿＿。(no) // いいえ、けっこうです / いいえ、つけませんでした / はい、つけます // This is the polite refusal.
+## V て います ~ Doing it right now
+i: Someone calls and asks what you are doing.
+b: {今|いま}=now / {本|ほん}を=book / {読|よ}んで=て form / います=is in progress -> I am reading a book now.
+p: て form + います shows an action in progress. Change います for no and past: いません, いました.
+p: Without いる, {読|よ}みます means a habit or the future.
+f: “Nagbabasa ako ngayon.”
+e: {今|いま}、{何|なに}をし*ていますか*。 -- What are you doing now?
+e: レポートを{書|か}い*ています*。 -- I am writing a report.
+e: {雨|あめ}が{降|ふ}っ*ています*か。いいえ、{降|ふ}っ*ていません*。 -- Is it raining? No, it is not.
+e: アナさんは{電話|でんわ}で{話|はな}し*ています*。 -- Ana is talking on the phone.
+q: {田中|たなか}さんは{今|いま}、ごはんを＿＿います。 // {食|た}べて / {食|た}べ / {食|た}べた // Use the て form before います.
+c: A：{今|いま}、{何|なに}をしていますか。　B：{音楽|おんがく}を＿＿。 // {聞|き}いています / {聞|き}きました / {聞|き}きてください // Answer with the same form.

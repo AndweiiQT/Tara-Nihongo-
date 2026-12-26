@@ -1,0 +1,56 @@
+go: Ask for permission, understand rules, and talk about states and jobs.
+k: 先月学校何時本毎年生
+r: {先月|せんげつ}{学校|がっこう}へ{行|い}きました。 -- I went to school last month.
+r: {毎年|まいとし}{何時|なんじ}に{始|はじ}まりますか。 -- What time does it start every year?
+r: {日本|にほん}で{生|う}まれました。 -- I was born in Japan.
+## V ても いいです (か) ~ May I?
+i: You are in a new place and you are not sure if something is allowed.
+b: ここで=here / {写真|しゃしん}を=photo / {撮|と}っても=even if I take / いいですか=is it OK? -> May I take photos here?
+p: て form + も + いいです. The literal meaning is “Even if I do it, is it good?”
+p: Yes: ええ、いいですよ. No: すみません、ちょっと…. A soft, unfinished answer is the normal way to refuse.
+f: “Puwede po bang…?”
+e: トイレへ{行|い}っ*てもいいですか*。 -- May I go to the toilet?
+e: ここに{座|すわ}っ*てもいいですか*。ええ、どうぞ。 -- May I sit here? Yes, please.
+e: このパソコンを{使|つか}っ*てもいいです*。 -- You may use this computer.
+q: {窓|まど}を＿＿いいですか。 // {開|あ}けても / {開|あ}けては / {開|あ}けて // Permission is て + も.
+c: ここで{写真|しゃしん}を＿＿もいいですか。 // {撮|と}って / {撮|と}り / {撮|と}んで // り becomes って.
+## V ては いけません ~ You must not
+i: You read a sign or explain a rule.
+b: ここで=here / たばこを=tobacco / {吸|す}っては=if you smoke / いけません=not allowed -> You must not smoke here.
+p: て form + は (said wa) + いけません. It is strong: for rules, signs, and parents to children.
+p: Do not use it to answer your boss. すみません、ちょっと… or {禁煙|きんえん}ですから is softer.
+f: “Bawal” ay ～てはいけません.
+e: ここに{車|くるま}を{止|と}め*てはいけません*。 -- You must not park here.
+e: {美術館|びじゅつかん}で{写真|しゃしん}を{撮|と}っ*てはいけません*。 -- You must not take photos in the museum.
+e: {試験|しけん}で{辞書|じしょ}を{使|つか}っ*てはいけません*。 -- You must not use a dictionary in the test.
+q: {病院|びょういん}で{大|おお}きい{声|こえ}で＿＿いけません。 // {話|はな}しては / {話|はな}しても / {話|はな}して // “Must not” is ては.
+c: Which sentence is a rule that says no? // ここで{食|た}べてはいけません。 / ここで{食|た}べてもいいです。 / ここで{食|た}べています。 // てはいけません forbids.
+## V て います (state) ~ The result that stays
+i: {結婚|けっこん}しています does not mean “is getting married now”. It means “is married”. The action finished and the result stays.
+t: Verb / With ています / Meaning
+t: {結婚|けっこん}します / {結婚|けっこん}しています / is married
+t: {住|す}みます / {住|す}んでいます / lives in
+t: {知|し}ります / {知|し}っています / knows
+t: {持|も}ちます / {持|も}っています / has, owns
+p: The place where you live takes に: {東京|とうきょう}に{住|す}んでいます.
+p: The negative of {知|し}っています is {知|し}りません. This is the only odd one.
+x: いいえ、{知|し}っていません。 >> いいえ、{知|し}りません。 ~ Learn this pair by heart.
+f: “Kasal na”, “nakatira”, “kilala”: kalagayan, hindi kilos.
+e: わたしはマニラに*{住|す}んでいます*。 -- I live in Manila.
+e: {姉|あね}は*{結婚|けっこん}しています*。 -- My older sister is married.
+e: {田中|たなか}さんを*{知|し}っています*か。いいえ、*{知|し}りません*。 -- Do you know Tanaka? No, I do not.
+e: レオさんは{車|くるま}を*{持|も}っています*。 -- Leo has a car.
+q: わたしは{大阪|おおさか}＿＿{住|す}んでいます。 // に / で / を // {住|す}みます takes に.
+c: A：{市役所|しやくしょ}の{電話番号|でんわばんごう}を{知|し}っていますか。　B：いいえ、＿＿。 // {知|し}りません / {知|し}っていません / {知|し}りませんでした // The negative of {知|し}っています is {知|し}りません.
+## V て います (job, habit) ~ What you do these days
+i: You explain your work, or what a company makes and sells.
+b: あおぞら{電気|でんき}で=at the company / {働|はたら}いて=て form / います=ongoing -> I work at Aozora Electric.
+p: This is an action that repeats over a long time: jobs, study, business.
+p: Ask お{仕事|しごと}は{何|なん}ですか or {何|なに}を{勉強|べんきょう}していますか.
+f: “Nagtatrabaho ako sa…” bilang hanapbuhay.
+e: {兄|あに}は{銀行|ぎんこう}で{働|はたら}い*ています*。 -- My older brother works at a bank.
+e: あの{店|みせ}で{安|やす}いカメラを{売|う}っ*ています*。 -- They sell cheap cameras at that shop.
+e: {妹|いもうと}は{大学|だいがく}で{経済|けいざい}を{勉強|べんきょう}し*ています*。 -- My younger sister studies economics at university.
+e: この{会社|かいしゃ}はソフトを{作|つく}っ*ています*。 -- This company makes software.
+q: {父|ちち}は{大学|だいがく}で{英語|えいご}を＿＿います。 // {教|おし}えて / {教|おし}え / {教|おし}えに // A job uses て + います.
+c: コンビニで{切手|きって}を＿＿か。 // {売|う}っています / {売|う}りています / {売|う}んでいます // り becomes って.

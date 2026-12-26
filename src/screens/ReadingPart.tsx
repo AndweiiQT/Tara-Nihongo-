@@ -21,7 +21,7 @@ export function ReadingPart({ lesson }: { lesson: Lesson }) {
     void record('step.finished', key, { right: d.right, total: text.questions.length }); save({ ...d, done: true })
   }
   const steps = [{ name: 'Read', on: d.reading, go: () => save({ ...d, reading: true }) }, { name: 'True or false', on: asking, go: () => save(d.done ? { ...fresh, reading: false } : { ...d, reading: false }) }]
-  return <Frame lesson={lesson} part="reading" steps={steps} turn="r" top action={
+  return <Frame number={lesson.number} part="reading" steps={steps} turn="r" top action={
     d.done ? <><p className="note">You got {d.right} of {text.questions.length} right. {d.right === text.questions.length ? 'Ayos!' : 'Read it once more later.'}</p><div className="pair"><Big plain onClick={() => save(fresh)}>Read again</Big><Big onClick={() => go(`lesson-${lesson.number}-listening`)}>Next: listening</Big></div></>
       : d.reading ? <><Help /><Big onClick={() => save({ ...d, reading: false })}>I’ve read it</Big></>
         : <div className="ask-box" aria-live="polite"><p className="count">{d.i + 1} of {text.questions.length}</p><p><Mixed>{q.statement}</Mixed></p>

@@ -1,0 +1,76 @@
+go: Point at things, ask what they are, and say whose they are.
+k: 本日車何人
+r: これは{日本|にほん}の{車|くるま}です。 -- This is a Japanese car.
+r: それは{何|なん}の{本|ほん}ですか。 -- What is that book about?
+r: あの{人|ひと}の{本|ほん}です。 -- It is that person’s book.
+## これ・それ・あれ ~ Point at things
+i: You point at something without saying its name.
+b: これ=this thing / は=topic marker / {本|ほん}=what it is / です=polite ending -> This is a book.
+p: The word depends on who the thing is close to, you or your listener.
+t: Word / Where it is / Tagalog
+t: これ / near me / ito
+t: それ / near you / iyan
+t: あれ / far from both of us / iyon
+p: When you ask これは{何|なん}ですか and I hold it, you answer with それ, because for you it is near me.
+f: Swerte tayo: ito, iyan, iyon ay eksaktong これ, それ, あれ.
+e: *これ*は{時計|とけい}です。 -- This is a watch.
+e: *それ*はわたしの{傘|かさ}です。 -- That (near you) is my umbrella.
+e: *あれ*は{何|なん}ですか。 -- What is that over there?
+e: *あれ*はテレビです。 -- That over there is a TV.
+q: The bag is in your friend’s hand. You say: ＿＿はかばんですか。 // それ / これ / あれ // It is near the listener, so use それ.
+c: You point at a clock far from both of you. ＿＿は{時計|とけい}です。 // あれ / これ / それ // Far from both people is あれ.
+## この N・その N・あの N ~ Say “this bag”, not only “this”
+i: You want to name the thing you point at.
+b: この=this / かばん=noun / は=topic marker / {田中|たなか}さんの=Tanaka’s / です=polite ending -> This bag is Tanaka’s.
+p: これ stands alone. この must have a noun right after it.
+t: Alone / With a noun
+t: これ / この{本|ほん}
+t: それ / その{本|ほん}
+t: あれ / あの{本|ほん}
+x: これ{本|ほん}は… >> この{本|ほん}は… ~ If a noun follows, use この, その or あの.
+f: “ito” ay これ, pero “itong libro” ay この{本|ほん}.
+e: *この*{車|くるま}は{日本|にほん}の{車|くるま}です。 -- This car is a Japanese car.
+e: *その*{手帳|てちょう}はわたしのです。 -- That notebook (near you) is mine.
+e: *あの*{人|ひと}は{先生|せんせい}です。 -- That person over there is a teacher.
+q: ＿＿{傘|かさ}はリーさんのです。 // この / これ / だれ // A noun follows, so これ is not possible.
+c: あれは{車|くるま}です。＿＿{車|くるま}はアナさんのです。 // あの / あれ / これ // With a noun, あれ becomes あの.
+## {何|なん}ですか・そうです ~ Ask what it is and answer
+i: You do not know the thing, or you want to check your guess.
+b: それ=that / は=topic marker / {何|なに}=what / ですか=question -> What is that?
+p: With です, 何 is read なん.
+p: To confirm a guess about a thing, answer はい、そうです. To say no, answer いいえ、{違|ちが}います.
+p: そう repeats a noun only. It means “It is so”.
+f: “Oo, ganoon nga” ay そうです. “Hindi, mali” ay {違|ちが}います.
+e: これは*{何|なに}*ですか。{辞書|じしょ}です。 -- What is this? It is a dictionary.
+e: それは{雑誌|ざっし}ですか。はい、*そうです*。 -- Is that a magazine? Yes, it is.
+e: これは{鉛筆|えんぴつ}ですか。いいえ、*{違|ちが}います*。ボールペンです。 -- Is this a pencil? No. It is a ballpoint pen.
+q: A：これは{傘|かさ}ですか。　B：はい、＿＿。 // そうです / {違|ちが}います / {何|なん}です // はい goes with そうです.
+c: A：それは{手帳|てちょう}ですか。　B：いいえ、＿＿。{辞書|じしょ}です。 // {違|ちが}います / そうです / {何|なん}ですか // いいえ goes with {違|ちが}います.
+## A ですか、B ですか ~ Ask “A or B?”
+i: You see something and have two guesses.
+b: これは=topic / ペンですか=first guess / {鉛筆|えんぴつ}ですか=second guess -> Is this a pen or a pencil?
+p: Make two short questions one after the other. There is no word for “or”.
+p: Do not answer はい or いいえ. Say the right one.
+x: はい、ペンです。 >> ペンです。 ~ A choice question has no yes or no.
+f: “Ballpen ba o lapis?” Dalawang か, walang “o”.
+e: これはコーヒー*ですか*、お{茶|ちゃ}*ですか*。コーヒーです。 -- Is this coffee or tea? It is coffee.
+e: それは{本|ほん}*ですか*、{雑誌|ざっし}*ですか*。 -- Is that a book or a magazine?
+e: あの{人|ひと}は{学生|がくせい}*ですか*、{先生|せんせい}*ですか*。 -- Is that person a student or a teacher?
+q: A：これは{英語|えいご}ですか、{日本語|にほんご}ですか。　B：＿＿。 // {日本語|にほんご}です / はい、そうです / いいえ、{違|ちが}います // Say the right one, without yes or no.
+c: Which one asks “a key or a card?” // かぎですか、カードですか。 / かぎとカードですか。 / かぎもカードですか。 // Two short questions make a choice.
+## N1 の N2 ~ What it is about, and whose it is
+i: You want to say “a car magazine” or “my umbrella”.
+b: {車|くるま}=about cars / の=link / {雑誌|ざっし}=magazine -> a magazine about cars
+p: You know の for companies. It also shows the subject ({何|なん}の{本|ほん}, a book about what?) and the owner (だれの{本|ほん}, whose book?).
+p: When the thing is clear, drop the last noun: わたしのです, “It is mine.”
+t: Question / Answer
+t: {何|なん}の{本|ほん}ですか / {車|くるま}の{本|ほん}です
+t: だれの{本|ほん}ですか / わたしの{本|ほん}です
+t: この{本|ほん}はだれのですか / わたしのです
+f: “kay Ana” o “akin”: アナさんの, わたしの.
+e: それは*{何|なん}の*{雑誌|ざっし}ですか。カメラ*の*{雑誌|ざっし}です。 -- What magazine is that? It is a camera magazine.
+e: これは*だれの*かばんですか。{先生|せんせい}*の*かばんです。 -- Whose bag is this? It is the teacher’s bag.
+e: この{傘|かさ}はアナさん*の*ですか。 -- Is this umbrella Ana’s?
+e: いいえ、わたし*の*じゃありません。 -- No, it is not mine.
+q: A：これは＿＿ですか。　B：{田中|たなか}さんのです。 // だれの / {何|なん}の / だれ // The answer is an owner.
+c: A：それは＿＿{本|ほん}ですか。　B：コンピューターの{本|ほん}です。 // {何|なん}の / だれの / いくらの // The answer is the subject of the book.

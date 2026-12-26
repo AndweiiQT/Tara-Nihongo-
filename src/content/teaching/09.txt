@@ -1,0 +1,79 @@
+go: Talk about likes, skills, what you understand and have, and give reasons.
+k: 上下手語日本力
+r: {田中|たなか}さんは{日本語|にほんご}が{上手|じょうず}です。 -- Tanaka is good at Japanese.
+r: わたしは{歌|うた}が{下手|へた}です。 -- I am bad at singing.
+r: レオさんは{力|ちから}があります。 -- Leo is strong.
+## N が {好|す}きです・{嫌|きら}いです ~ Like and dislike
+i: English says “I like coffee”. Japanese says “As for me, coffee is likable”.
+b: わたし=who / は=topic marker / コーヒー=what / が=focus marker / {好|す}きです=is liked -> I like coffee.
+p: {好|す}き is a な adjective, not a verb. So the thing takes が, not を.
+p: No: {好|す}きじゃありません. {嫌|きら}い is strong, so be careful when you talk about people.
+x: コーヒーを{好|す}きです。 >> コーヒーが{好|す}きです。 ~ {好|す}き takes が.
+f: “Gusto ko ang kape”: ang が ay parang “ang”.
+e: わたしは{日本料理|にほんりょうり}*が{好|す}きです*。 -- I like Japanese food.
+e: スポーツ*が{好|す}きです*か。いいえ、あまり*{好|す}きじゃありません*。 -- Do you like sports? No, not very much.
+e: *どんな*{音楽|おんがく}*が{好|す}きです*か。 -- What kind of music do you like?
+q: わたしは{魚|さかな}＿＿{好|す}きです。 // が / を / に // {好|す}き takes が.
+c: A：カラオケが{好|す}きですか。　B：いいえ、あまり＿＿。 // {好|す}きじゃありません / {好|す}きです / {好|す}きくないです // あまり needs a negative, and {好|す}き is a な adjective.
+## N が {上手|じょうず}です・{下手|へた}です ~ Good and bad at
+i: You praise someone’s skill.
+b: アナさんは=who / {歌|うた}=skill / が=focus marker / {上手|じょうず}です=is skillful -> Ana is good at singing.
+p: The skill takes が. {上手|じょうず} and {下手|へた} are な adjectives.
+p: Do not call yourself {上手|じょうず}. It sounds proud. Say まだまだです when someone praises you.
+f: “Magaling sa pagkanta” ay {歌|うた}が{上手|じょうず}.
+e: {父|ちち}は{料理|りょうり}*が{上手|じょうず}です*。 -- My father is good at cooking.
+e: わたしは{絵|え}*が{下手|へた}です*。 -- I am bad at drawing.
+e: レオさんは{野球|やきゅう}*が{上手|じょうず}じゃありません*。 -- Leo is not good at baseball.
+q: {田中|たなか}さんはダンス＿＿{上手|じょうず}です。 // が / を / で // The skill takes が.
+c: Someone praises your Japanese. What fits best? // いいえ、まだまだです。 / はい、{上手|じょうず}です。 / はい、{好|す}きです。 // Be modest about your own skill.
+## N が わかります ~ Understand, and how much
+i: You say how well you understand something.
+b: わたしは=who / {漢字|かんじ}=what / が=focus marker / わかります=understand -> I understand kanji.
+p: わかります takes が too. Add a word before it to show how much.
+t: Amount / Word / Ending
+t: 100% / よく / わかります
+t: 80% / だいたい / わかります
+t: 30% / {少|すこ}し / わかります
+t: 20% / あまり / わかりません
+t: 0% / {全然|ぜんぜん} / わかりません
+f: “wala talaga” ay {全然|ぜんぜん}～ません.
+e: リーさんは{英語|えいご}*が*よく*わかります*。 -- Lee understands English well.
+e: {日本語|にほんご}*が*{少|すこ}し*わかります*。 -- I understand a little Japanese.
+e: フランス{語|ご}は{全然|ぜんぜん}*わかりません*。 -- I do not understand French at all.
+q: {漢字|かんじ}が＿＿わかりません。 // {全然|ぜんぜん} / だいたい / よく // The ending is negative.
+c: ひらがなは＿＿わかります。 // よく / あまり / {全然|ぜんぜん} // The ending is positive.
+## N が あります ~ Have things, time and plans
+i: あります here means “I have”.
+b: わたしは=who / {約束|やくそく}=what / が=focus marker / あります=have -> I have an appointment.
+p: Use it for things ({車|くるま}, お{金|かね}) and for things you cannot touch: {時間|じかん}, {用事|ようじ}, {約束|やくそく}, アルバイト.
+p: たくさん and {少|すこ}し go with yes. あまり and {全然|ぜんぜん} go with no.
+f: “May” at “wala”: あります at ありません.
+e: わたしは{車|くるま}*があります*。 -- I have a car.
+e: {今日|きょう}は{時間|じかん}*がありません*。 -- I have no time today.
+e: {金曜日|きんようび}に{友達|ともだち}と{約束|やくそく}*があります*。 -- I have plans with a friend on Friday.
+e: {細|こま}かいお{金|かね}*がありますか*。 -- Do you have small change?
+q: {日曜日|にちようび}に{用事|ようじ}＿＿あります。 // が / を / へ // あります takes が.
+c: お{金|かね}が{全然|ぜんぜん}＿＿。 // ありません / あります / わかりません // {全然|ぜんぜん} needs a negative.
+## ～から、～ ~ Because
+i: You explain why.
+b: {時間|じかん}がありません=reason / から=because / {行|い}きません=result -> I have no time, so I will not go.
+p: Reason first, then から, then the result. English often puts the reason last.
+p: You can also give only the reason as an answer: {時間|じかん}がありませんから.
+x: から{時間|じかん}がありません、{行|い}きません。 >> {時間|じかん}がありませんから、{行|い}きません。 ~ から goes at the end of the reason.
+f: “kasi” o “kaya”: dahilan + から + resulta.
+e: {用事|ようじ}があります*から*、{早|はや}く{帰|かえ}ります。 -- I have something to do, so I will go home early.
+e: {明日|あした}は{日曜日|にちようび}です*から*、{働|はたら}きません。 -- Tomorrow is Sunday, so I do not work.
+e: {日本|にほん}の{映画|えいが}が{好|す}きです*から*、よく{見|み}ます。 -- I like Japanese films, so I watch them often.
+q: Which one means “I have no money, so I will not buy it”? // お{金|かね}がありませんから、{買|か}いません。 / {買|か}いませんから、お{金|かね}がありません。 / お{金|かね}から、{買|か}いません。 // Reason + から + result.
+c: {子|こ}どもの{誕生日|たんじょうび}です＿＿、{早|はや}く{帰|かえ}ります。 // から / まで / が // It is the reason, so use から.
+## どうして ～か ~ Why
+i: Someone did something you do not understand.
+b: どうして=why / {来|き}ませんでしたか=didn’t come? -> Why didn’t you come?
+p: Answer with a sentence that ends in から.
+p: To ask “Why?” after what someone just said, say どうしてですか.
+f: “Bakit?” … “Kasi …” ay どうして … から.
+e: *どうして*{朝|あさ}{新聞|しんぶん}を{読|よ}みませんか。{時間|じかん}がありません*から*。 -- Why don’t you read the news in the morning? Because I have no time.
+e: *どうして*{車|くるま}を{買|か}いますか。{便利|べんり}です*から*。 -- Why do you buy a car? Because it is useful.
+e: {明日|あした}{休|やす}みます。*どうしてですか*。 -- I take the day off tomorrow. Why?
+q: A：＿＿{早|はや}く{帰|かえ}りますか。　B：{用事|ようじ}がありますから。 // どうして / どう / どんな // The answer ends in から, a reason.
+c: A：どうして{食|た}べませんか。　B：{好|す}きじゃありません＿＿。 // から / か / まで // A reason ends in から.

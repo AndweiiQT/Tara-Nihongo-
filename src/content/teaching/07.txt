@@ -1,0 +1,68 @@
+go: Say what tool or language you use, talk about giving and receiving, and say what you have already done.
+k: 手父母花友日本語
+r: {母|はは}に{花|はな}をあげました。 -- I gave my mother flowers.
+r: {父|ちち}に{時計|とけい}をもらいました。 -- I got a watch from my father.
+r: {手|て}で{食|た}べます。 -- I eat with my hands.
+r: {友達|ともだち}に{日本語|にほんご}を{習|なら}いました。 -- I learned Japanese from a friend.
+## {道具|どうぐ} で V ます ~ The tool you use
+i: You eat with chopsticks, cut with scissors, write with a pen.
+b: はし=tool / で=with / ごはんを=object / {食|た}べます=eat -> I eat with chopsticks.
+p: This is the same で as {電車|でんしゃ}で. It marks what you use to do the action.
+p: Ask with {何|なん}で.
+f: “gamit ang” ay で: はさみで, “gamit ang gunting”.
+e: はさみ*で*{紙|かみ}を{切|き}ります。 -- I cut paper with scissors.
+e: パソコン*で*{映画|えいが}を{見|み}ます。 -- I watch films on my computer.
+e: *{何|なん}で*ごはんを{食|た}べますか。スプーンとフォーク*で*{食|た}べます。 -- What do you eat with? With a spoon and fork.
+q: ナイフ＿＿{肉|にく}を{切|き}ります。 // で / を / に // The tool takes で.
+c: A：＿＿レポートを{書|か}きますか。　B：パソコンで{書|か}きます。 // {何|なん}で / {何|なに}を / だれに // The answer is a tool.
+## {言葉|ことば} は ～{語|ご} で {何|なん}ですか ~ Ask for a word in another language
+i: You do not know the Japanese word, so you ask.
+b: これは=topic / {日本語|にほんご}で=in Japanese / {何|なん}ですか=what is it? -> What is this in Japanese?
+p: A language is a tool too, so it takes で.
+p: This sentence is the most useful one for class. You can point at anything and learn its name.
+f: “Ano ito sa Nihongo?”
+e: これは*{日本語|にほんご}で*{何|なん}ですか。「はさみ」です。 -- What is this in Japanese? It is “hasami”.
+e: “Thank you” は*{日本語|にほんご}で*{何|なん}ですか。 -- What is “Thank you” in Japanese?
+e: *{英語|えいご}で*レポートを{書|か}きます。 -- I write reports in English.
+q: 「ありがとう」は{英語|えいご}＿＿{何|なん}ですか。 // で / を / の // A language you use takes で.
+c: {日本語|にほんご}＿＿{手紙|てがみ}を{書|か}きました。 // で / へ / に // “In Japanese” is {日本語|にほんご}で.
+## {人|ひと} に N を あげます ~ Give
+i: You give something, and it leaves you.
+b: わたしは=giver / {友達|ともだち}=receiver / に=to / {花|はな}を=thing / あげます=give -> I give a friend flowers.
+p: The receiver takes に. The thing takes を.
+p: The same shape works for {貸|か}します (lend), {教|おし}えます (teach), {送|おく}ります (send), {書|か}きます (write) and {電話|でんわ}をかけます (call).
+x: {田中|たなか}さんはわたしにペンをあげました。 >> わたしは{田中|たなか}さんにペンをもらいました。 ~ Do not use あげます when “I” receive. Use もらいます.
+f: “Binigyan ko si Ana ng bulaklak.” Ang tumanggap ay may に.
+e: {母|はは}*に*プレゼントを*あげます*。 -- I give my mother a present.
+e: アナさん*に*{本|ほん}を*{貸|か}しました*。 -- I lent Ana a book.
+e: リーさんは{学生|がくせい}*に*{英語|えいご}を*{教|おし}えます*。 -- Lee teaches students English.
+e: *だれに*{花|はな}を*あげました*か。 -- Who did you give flowers to?
+q: {彼女|かのじょ}＿＿{時計|とけい}をあげました。 // に / を / で // The receiver takes に.
+c: {友達|ともだち}に{傘|かさ}を＿＿。{今|いま}、わたしは{傘|かさ}がありません。 // {貸|か}しました / {借|か}りました / もらいました // You lent it, so it is not with you now.
+## {人|ひと} に N を もらいます ~ Receive
+i: Something comes to you.
+b: わたしは=receiver / {父|ちち}=giver / に=from / お{金|かね}を=thing / もらいます=receive -> I receive money from my father.
+p: The subject is now the receiver, and に means “from”. You can use から instead.
+p: If the giver is a company or school, use から only: {会社|かいしゃ}からパソコンをもらいました.
+t: Out from me / In to me
+t: あげます give / もらいます receive
+t: {貸|か}します lend / {借|か}ります borrow
+t: {教|おし}えます teach / {習|なら}います learn
+f: Tandaan ang pares: {貸|か}します (magpahiram) at {借|か}ります (manghiram).
+e: {友達|ともだち}*に*チョコレートを*もらいました*。 -- I got chocolate from a friend.
+e: {田中|たなか}さん*に*はさみを*{借|か}りました*。 -- I borrowed scissors from Tanaka.
+e: リー{先生|せんせい}*に*{日本語|にほんご}を*{習|なら}いました*。 -- I learned Japanese from Professor Lee.
+q: {傘|かさ}がありませんでした。{友達|ともだち}に＿＿。 // {借|か}りました / {貸|か}しました / あげました // You had none, so you borrowed one.
+c: {会社|かいしゃ}＿＿パソコンをもらいました。 // から / に / を // An organization takes から.
+## もう V ました ~ Already done
+i: Someone asks if you finished something.
+b: もう=already / {昼|ひる}ごはんを=lunch / {食|た}べましたか=ate? -> Have you eaten lunch already?
+p: もう + past means the action is finished by now.
+p: Yes: はい、もう{食|た}べました. No: いいえ、まだです.
+x: いいえ、{食|た}べませんでした。 >> いいえ、まだです。 ~ ませんでした says it never happened. まだです says “not yet”.
+f: もう ay “na”, まだ ay “hindi pa”.
+e: *もう*{荷物|にもつ}を{送|おく}り*ました*か。 -- Have you sent the package already?
+e: はい、*もう*{送|おく}り*ました*。 -- Yes, I already have.
+e: いいえ、*まだです*。これから{送|おく}ります。 -- No, not yet. I will send it now.
+q: A：もう{宿題|しゅくだい}をしましたか。　B：いいえ、＿＿。 // まだです / もうです / しましたか // “Not yet” is まだです.
+c: A：＿＿{昼|ひる}ごはんを{食|た}べましたか。　B：はい、{食|た}べました。 // もう / まだ / これから // もう asks if it is finished.

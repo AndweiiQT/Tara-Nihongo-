@@ -1,0 +1,85 @@
+go: Say please don’t, must and don’t have to, using the ない form.
+k: 車出会社火入
+r: {会社|かいしゃ}の{車|くるま}です。 -- It is a company car.
+r: ここに{入|はい}らないでください。 -- Please do not enter here.
+r: {金曜日|きんようび}までに{出|だ}します。 -- I will submit it by Friday.
+r: {火|ひ}に{気|き}をつけてください。 -- Please be careful with fire.
+## ない form ~ The short negative
+i: Three important patterns in this lesson all start from the ない form. Make it first.
+t: Group / Rule / Example
+t: 1 / i sound → a sound + ない / {書|か}きます → {書|か}かない
+t: 1 / い → わ / {会|あ}います → {会|あ}わない
+t: 2 / drop ます + ない / {食|た}べます → {食|た}べない
+t: 3 / します → しない / {勉強|べんきょう}します → {勉強|べんきょう}しない
+t: 3 / {来|き}ます → {来|こ}ない (こない) / {来|こ}ない
+p: For group 1, move up the kana column: き→か, み→ま, ち→た, り→ら, し→さ, ぎ→が, び→ば.
+p: The い verbs become わ, not あ: {買|か}います → {買|か}わない, {吸|す}います → {吸|す}わない.
+x: {会|あ}います → {会|あ}あない >> {会|あ}います → {会|あ}わない ~ い always becomes わ.
+f: Isang galaw lang sa group 1: i papuntang a.
+e: {飲|の}みます → {飲|の}*まない* -- not drink
+e: {待|ま}ちます → {待|ま}*たない* -- not wait
+e: {忘|わす}れます → {忘|わす}れ*ない* -- not forget, group 2
+e: {来|き}ます → *{来|こ}ない* -- not come
+q: The ない form of {行|い}きます is… // {行|い}かない / {行|い}きない / {行|い}けない // き moves up to か.
+c: The ない form of {買|か}います is… // {買|か}わない / {買|か}あない / {買|か}いない // い becomes わ.
+## V ないで ください ~ Please don’t
+i: You ask someone kindly not to do something.
+b: ここに=here / {入|はい}らないで=not entering / ください=please -> Please do not enter here.
+p: ない form + で + ください. It is softer than てはいけません.
+p: It can be caring too: {心配|しんぱい}しないでください, “Please don’t worry.”
+f: “Huwag po sana.”
+e: ここで{写真|しゃしん}を{撮|と}ら*ないでください*。 -- Please do not take photos here.
+e: パスポートをなくさ*ないでください*。 -- Please do not lose your passport.
+e: {大丈夫|だいじょうぶ}ですから、{心配|しんぱい}し*ないでください*。 -- It is all right, so please do not worry.
+q: ここでたばこを＿＿ください。 // {吸|す}わないで / {吸|す}いないで / {吸|す}わなくて // ない form + で.
+c: {電気|でんき}を＿＿ください。(don’t turn off) // {消|け}さないで / {消|け}しないで / {消|け}せないで // し moves to さ.
+## V なければ なりません ~ Must
+i: You have a duty: work, medicine, a deadline.
+b: {薬|くすり}を=medicine / {飲|の}まなければ=if I don’t take / なりません=it won’t do -> I must take medicine.
+p: Take ない form, change ない to なければ, add なりません. Two negatives make “must”.
+p: It is long, so say it in two parts: {飲|の}まなければ・なりません.
+x: {飲|の}まないなければなりません。 >> {飲|の}まなければなりません。 ~ なければ replaces ない.
+f: “kailangan”: hindi puwedeng hindi.
+e: {毎日|まいにち}{日本語|にほんご}を{勉強|べんきょう}し*なければなりません*。 -- I must study Japanese every day.
+e: {明日|あした}は{早|はや}く{起|お}き*なければなりません*。 -- I must get up early tomorrow.
+e: {日本|にほん}ではうちで{靴|くつ}を{脱|ぬ}が*なければなりません*。 -- In Japan you must take off your shoes at home.
+q: {本|ほん}を＿＿なりません。(return) // {返|かえ}さなければ / {返|かえ}しなければ / {返|かえ}さないければ // {返|かえ}します → {返|かえ}さない → {返|かえ}さなければ.
+c: {明日|あした}{病院|びょういん}へ＿＿。(must go) // {行|い}かなければなりません / {行|い}かなくてもいいです / {行|い}ってはいけません // “Must” is なければなりません.
+## V なくても いいです ~ Don’t have to
+i: There is no need. You are free to do it or not.
+b: {明日|あした}=tomorrow / {来|こ}なくても=even if you don’t come / いいです=it’s OK -> You do not have to come tomorrow.
+p: Change ない to なくても and add いいです.
+t: Pattern / Meaning
+t: {行|い}かなければなりません / must go
+t: {行|い}かなくてもいいです / do not have to go
+t: {行|い}ってもいいです / may go
+t: {行|い}ってはいけません / must not go
+p: This is also the answer when someone asks ～なければなりませんか and there is no need.
+f: “Hindi na kailangan.”
+e: {靴|くつ}を{脱|ぬ}が*なくてもいいです*。 -- You do not have to take off your shoes.
+e: {明日|あした}は{休|やす}みですから、{早|はや}く{起|お}き*なくてもいいです*。 -- Tomorrow is a day off, so I do not have to get up early.
+e: この{書類|しょるい}を{出|だ}さなければなりませんか。いいえ、{出|だ}さ*なくてもいいです*。 -- Must I submit this document? No, you do not have to.
+q: {熱|ねつ}がありませんから、{薬|くすり}を＿＿いいです。 // {飲|の}まなくても / {飲|の}まなければ / {飲|の}んでは // No fever, so no need.
+c: A：お{金|かね}を{払|はら}わなければなりませんか。　B：いいえ、＿＿。 // {払|はら}わなくてもいいです / {払|はら}ってはいけません / {払|はら}わないでください // “No need” is なくてもいいです.
+## までに・まで ~ By, and until
+i: One small に changes a deadline into a length of time.
+t: Word / Meaning / Verb
+t: {五時|ごじ}まで / until 5, all the time / continues: {働|はたら}きます
+t: {五時|ごじ}までに / by 5, once before that / happens once: {出|だ}します
+b: {金曜日|きんようび}までに=by Friday / レポートを=report / {出|だ}します=submit -> I will submit the report by Friday.
+f: まで ay “hanggang”. までに ay “bago o pagsapit ng”.
+e: {九時|くじ}*までに*{会社|かいしゃ}へ{行|い}かなければなりません。 -- I must get to work by nine.
+e: {毎晩|まいばん}{十一時|じゅういちじ}*まで*{勉強|べんきょう}します。 -- I study until eleven every night.
+e: {土曜日|どようび}*までに*{本|ほん}を{返|かえ}してください。 -- Please return the book by Saturday.
+q: {五時|ごじ}＿＿{帰|かえ}ります。(by 5, once) // までに / まで / から // Going home happens once.
+c: きのうは{十二時|じゅうにじ}＿＿{寝|ね}ました。(slept until 12) // まで / までに / に // Sleeping continues.
+## N は (topic at the front) ~ Move the object to the front
+i: You see {荷物|にもつ}はここに{置|お}かないでください on signs. Where did を go?
+b: {荷物|にもつ}=object, now the topic / は=replaces を / ここに=here / {置|お}かないでください=please don’t put -> As for bags, please do not put them here.
+p: When the object is what you both talk about, bring it to the front and use は in place of を.
+f: “Yung bagahe, huwag ilagay dito.”
+e: {宿題|しゅくだい}*は*{今晩|こんばん}しなければなりません。 -- The homework, I must do it tonight.
+e: {会社|かいしゃ}の{資料|しりょう}*は*うちへ{持|も}って{帰|かえ}らないでください。 -- As for company documents, please do not take them home.
+e: {昼|ひる}ごはん*は*{社員|しゃいん}{食堂|しょくどう}で{食|た}べます。 -- Lunch, I eat it at the staff canteen.
+q: {薬|くすり}＿＿{食|た}べてから{飲|の}んでください。 // は / に / で // The object moved to the front as the topic.
+c: コピー{機|き}は{使|つか}わないでください means… // Please do not use the copier. / The copier does not work. / You may use the copier. // は took the place of を.

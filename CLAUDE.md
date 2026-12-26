@@ -1,6 +1,6 @@
 # Tara, Nihongo!
 
-A private study app for one learner: Minna no Nihongo lessons 1-50 (N5 to N4). It works offline and syncs between a Samsung S25 Ultra and a laptop. **The app and Lesson 1 are finished. The work now is adding lessons 2-50 and fixing bugs.**
+A private study app for one learner: Minna no Nihongo lessons 1-50 (N5 to N4). It works offline and syncs between a Samsung S25 Ultra and a laptop. **The app, Lesson 1 and the grammar of Lessons 1-26 are finished. The work now is words and reading for lessons 2-50, grammar for 27-50, and fixing bugs.**
 
 ## How to work with me
 - I am a full-stack JavaScript developer, not an expert coder. Explain decisions in plain English.
@@ -16,6 +16,7 @@ A private study app for one learner: Minna no Nihongo lessons 1-50 (N5 to N4). I
 
 ## Where things are
 - `src/content/` lesson data and `index.ts`, which switches lessons on. `src/lib/types.ts` is the data format.
+- `src/content/teaching/NN.txt` the grammar of each lesson: teach first, examples after. `src/lib/teaching.ts` reads it.
 - `src/screens/` one file per screen. `src/ui/parts.tsx` shared pieces. `src/styles.css` all styling.
 - `src/lib/store.ts` saves to the device. `sync.ts` and `cloud.ts` do the sync. `clips.ts` imports, uploads and downloads the 3A clips, sorted by lesson from names like `L04-2.mp3`. `quiz.ts`, `review.ts`, `progress.ts`, `strokes.ts` are plain tested functions.
 - `docs/ADD_A_LESSON.md` how to add a lesson. `docs/DEPLOY.md` Vercel, phone and sync. `docs/DESIGN.md` and `design/screens/` the approved look.

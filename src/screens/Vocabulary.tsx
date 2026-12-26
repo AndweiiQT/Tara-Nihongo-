@@ -28,7 +28,7 @@ export function Vocabulary({ lesson }: { lesson: Lesson }) {
     { name: 'Word list', on: d.phase === 'list', go: () => save({ ...d, phase: 'list' }) },
     { name: 'Flashcards', on: d.phase === 'cards', go: () => save(toCards(d)) },
     { name: 'Quiz', on: d.phase === 'quiz' || d.phase === 'recall' || d.phase === 'done', go: () => { if (d.phase === 'quiz' || d.phase === 'recall') return; save(d.recall.length ? { ...d, phase: 'recall' } : toQuiz(d)) } }]
-  const frame = (turn: unknown, chat: React.ReactNode, action: React.ReactNode, top = false) => <Frame lesson={lesson} part="vocabulary" steps={steps} turn={turn} top={top} action={action}>{chat}</Frame>
+  const frame = (turn: unknown, chat: React.ReactNode, action: React.ReactNode, top = false) => <Frame number={lesson.number} part="vocabulary" steps={steps} turn={turn} top={top} action={action}>{chat}</Frame>
   const card = (w: Word, show: boolean) => <div className="card">
     <Ja className="huge">{w.text}</Ja><Speak src={src(w)} label={`Hear ${w.reading}`} />
     {show ? <p><b>{w.english}</b>{w.taglish && <span>{w.taglish}</span>}{w.spoken && <small>The sound is an example: <Ja>{w.spoken}</Ja></small>}</p> : <p>Say the meaning, then check.</p>}

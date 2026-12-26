@@ -1,0 +1,79 @@
+go: Ask where things are, shop in a department store and read prices.
+k: 百千万円上下
+r: この{時計|とけい}は{三千円|さんぜんえん}です。 -- This watch is 3,000 yen.
+r: {一万円|いちまんえん}です。 -- It is 10,000 yen.
+r: {八百円|はっぴゃくえん}です。 -- It is 800 yen.
+r: {上|うえ}と{下|した} -- top and bottom
+## ここ・そこ・あそこ は N です ~ Name the place you point at
+i: You show someone around a building.
+b: ここ=this place / は=topic marker / {食堂|しょくどう}=dining hall / です=polite ending -> This is the dining hall.
+p: Same idea as これ, それ, あれ, but for places.
+t: Word / Where / Tagalog
+t: ここ / where I am / dito
+t: そこ / where you are / diyan
+t: あそこ / far from both / doon
+f: dito, diyan, doon.
+e: *ここ*は{教室|きょうしつ}です。 -- This is the classroom.
+e: *そこ*は{受付|うけつけ}です。 -- That place is the reception.
+e: *あそこ*は{会議室|かいぎしつ}です。 -- That over there is the meeting room.
+q: You and your friend look at a hospital far away. ＿＿は{病院|びょういん}です。 // あそこ / ここ / そこ // It is far from both of you.
+c: You are standing in the lobby. ＿＿はロビーです。 // ここ / そこ / あそこ // The place where you are is ここ.
+## N は どこですか ~ Ask where something is
+i: You are lost, or you cannot find a person.
+b: トイレ=what you look for / は=topic marker / どこ=where / ですか=question -> Where is the toilet?
+p: Put the thing, place or person first, then どこですか.
+p: Answer with a place word: あそこです, 2{階|かい}です, {事務所|じむしょ}です.
+p: Start with すみません to stop someone politely.
+f: “Nasaan ang CR?” ay トイレはどこですか.
+e: すみません。エレベーターは*どこ*ですか。 -- Excuse me. Where is the elevator?
+e: *あそこ*です。 -- It is over there.
+e: {田中|たなか}さんは*どこ*ですか。{事務所|じむしょ}です。 -- Where is Tanaka? In the office.
+e: {傘|かさ}は*どこ*ですか。{受付|うけつけ}です。 -- Where is the umbrella? At the reception.
+q: A：かばん{売|う}り{場|ば}は＿＿ですか。　B：{三階|さんがい}です。 // どこ / {何|なに} / だれ // The answer is a floor, so ask where.
+c: A：リーさんは＿＿ですか。　B：{食堂|しょくどう}です。 // どこ / だれ / いくら // The answer is a place.
+## こちら・そちら・あちら・どちら ~ The polite way
+i: Shop staff and receptionists use these. You use them with customers.
+b: {会議室|かいぎしつ}=place / は=topic marker / どちら=where, politely / ですか=question -> Where is the meeting room, please?
+t: Normal / Polite
+t: ここ / こちら
+t: そこ / そちら
+t: あそこ / あちら
+t: どこ / どちら
+p: お{国|くに}はどちらですか asks your country. {会社|かいしゃ}はどちらですか asks the name of your company, not its address.
+x: {会社|かいしゃ}はどちらですか。…マカティです。 >> {会社|かいしゃ}はどちらですか。…あおぞら{電気|でんき}です。 ~ With {会社|かいしゃ} and {大学|だいがく}, the answer is the name.
+f: “Saan po” ay どちら.
+e: {受付|うけつけ}は*どちら*ですか。*こちら*です。 -- Where is the reception? It is this way.
+e: お{国|くに}は*どちら*ですか。フィリピンです。 -- Which country are you from? The Philippines.
+e: {大学|だいがく}は*どちら*ですか。さくら{大学|だいがく}です。 -- Which university do you go to? Sakura University.
+q: A：{会社|かいしゃ}はどちらですか。　B：＿＿です。 // あおぞら{電気|でんき} / あそこ / {三階|さんがい} // The question asks the company’s name.
+c: The polite form of どこ is… // どちら / こちら / どなた // どちら is polite “where”.
+## どこの N ~ Ask the maker or country
+i: You like something in a shop and ask who made it.
+b: これは=topic / どこの=from where / {時計|とけい}=watch / ですか=question -> Where is this watch from?
+p: どこの asks for the country or the maker. The answer is country or company + の + thing.
+p: Do not mix it with {何|なん}の, which asks the type or subject.
+f: “Gawa saan ito?”
+e: これは*どこの*カメラですか。*{日本|にほん}の*カメラです。 -- Where is this camera from? It is Japanese.
+e: それは*どこの*{靴|くつ}ですか。*イタリアの*{靴|くつ}です。 -- Where are those shoes from? They are Italian.
+e: これは*フランスの*ワインです。 -- This is French wine.
+q: A：これは＿＿ワインですか。　B：イタリアのワインです。 // どこの / {何|なん}の / だれの // The answer is a country.
+c: A：これは＿＿{車|くるま}ですか。　B：{日本|にほん}の{車|くるま}です。 // どこの / だれの / いくらの // The answer is where it was made.
+## いくらですか ~ Ask and say prices
+i: You are ready to buy.
+b: この{靴|くつ}=item / は=topic marker / いくら=how much / ですか=question -> How much are these shoes?
+p: Japanese counts big numbers in groups of ten thousand ({万|まん}). 10,000 is {一万|いちまん}, not “ten thousand”.
+t: Number / Reading / Careful
+t: 300 / さんびゃく / b sound
+t: 600 / ろっぴゃく / small っ, p sound
+t: 800 / はっぴゃく / small っ, p sound
+t: 3,000 / さんぜん / z sound
+t: 8,000 / はっせん / small っ
+t: 10,000 / いちまん / say いち
+p: To buy, say じゃ、これをください. To see something first, say ～を{見|み}せてください.
+f: 100,000 ay じゅうまん: sampung “man”.
+e: このネクタイは*いくら*ですか。 -- How much is this tie?
+e: *{三千八百円|さんぜんはっぴゃくえん}*です。 -- It is 3,800 yen.
+e: じゃ、これを*ください*。 -- Then I will take this one.
+e: すみません。あの{時計|とけい}を*{見|み}せてください*。 -- Excuse me. Please show me that watch.
+q: How do you say 600? // ろっぴゃく / ろくひゃく / ろくびゃく // {六|ろく} + {百|ひゃく} changes to ろっぴゃく.
+c: A：この{傘|かさ}は＿＿ですか。　B：{二千円|にせんえん}です。 // いくら / どこ / {何|なに} // The answer is a price.

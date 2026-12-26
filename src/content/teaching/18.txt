@@ -1,0 +1,73 @@
+go: Use the dictionary form to talk about abilities, hobbies and what comes before.
+k: 今年高校入学立見牛馬早古新聞
+r: {今年|ことし}{高校|こうこう}に{入学|にゅうがく}しました。 -- I entered high school this year.
+r: {立|た}って{見|み}てください。 -- Please stand and watch.
+r: {牛|うし}と{馬|うま}がいます。 -- There are cows and horses.
+r: {古|ふる}い{新聞|しんぶん}です。 -- It is an old newspaper.
+r: {今日|きょう}は{早|はや}く{帰|かえ}ります。 -- I go home early today.
+## Dictionary form ~ The plain form in the dictionary
+i: To look up a verb in a dictionary, you need this form. Many patterns use it too.
+t: Group / Rule / Example
+t: 1 / i sound → u sound / {書|か}きます → {書|か}く
+t: 2 / drop ます + る / {食|た}べます → {食|た}べる
+t: 3 / します → する / {勉強|べんきょう}する
+t: 3 / {来|き}ます → {来|く}る (くる) / {来|く}る
+p: For group 1, move down the kana column: き→く, み→む, ち→つ, り→る, し→す, い→う, ぎ→ぐ, び→ぶ.
+x: {食|た}べます → {食|た}ぶ >> {食|た}べます → {食|た}べる ~ Group 2 only adds る.
+f: Group 1: i papuntang u. Group 2: palitan ang ます ng る.
+e: {飲|の}みます → {飲|の}*む* -- drink
+e: {買|か}います → {買|か}*う* -- buy
+e: {見|み}ます → {見|み}*る* -- see, group 2
+e: {来|き}ます → *{来|く}る* -- come
+q: The dictionary form of {話|はな}します is… // {話|はな}す / {話|はな}しる / {話|はな}る // し moves to す.
+c: The dictionary form of {起|お}きます is… // {起|お}きる / {起|お}く / {起|お}きう // It is group 2, so add る.
+## N・V こと が できます ~ Can
+i: You say what you are able to do, or what is possible in a place.
+b: わたしは=who / {漢字|かんじ}を{読|よ}む=action / こと=makes it a noun / が=marker / できます=can -> I can read kanji.
+p: With a noun, use N ができます: ピアノができます.
+p: With a verb, add こと to the dictionary form. こと turns the action into a noun.
+p: It has two meanings: ability (I can swim) and possibility (You can pay by card here).
+x: {漢字|かんじ}を{読|よ}むができます。 >> {漢字|かんじ}を{読|よ}むことができます。 ~ A verb needs こと before が.
+f: “Marunong ako” at “puwede”: parehong できます.
+e: アナさんは{日本語|にほんご}*ができます*。 -- Ana can speak Japanese.
+e: わたしは{百|ひゃく}メートル{泳|およ}ぐ*ことができます*。 -- I can swim 100 meters.
+e: ここでお{金|かね}を{換|か}える*ことができます*か。 -- Can I change money here?
+e: カードで{払|はら}う*ことができません*。 -- You cannot pay by card.
+q: ピアノを＿＿できます。 // {弾|ひ}くことが / {弾|ひ}くが / {弾|ひ}きことが // Dictionary form + こと + が.
+c: リーさんは{車|くるま}の{運転|うんてん}＿＿できます。 // が / ことが / を // {運転|うんてん} is a noun, so no こと.
+## {趣味|しゅみ}は V ことです ~ My hobby is doing
+i: Someone asks {趣味|しゅみ}は{何|なん}ですか.
+b: {趣味|しゅみ}=hobby / は=topic marker / {写真|しゃしん}を{撮|と}る=action / こと=makes it a noun / です=polite ending -> My hobby is taking photos.
+p: You can answer with a noun, {趣味|しゅみ}は{音楽|おんがく}です, but the verb is clearer: listening or playing?
+x: {趣味|しゅみ}は{写真|しゃしん}を{撮|と}ります。 >> {趣味|しゅみ}は{写真|しゃしん}を{撮|と}ることです。 ~ Close the action with ことです.
+f: “Ang libangan ko ay ang pagkuha ng litrato.”
+e: {趣味|しゅみ}は{音楽|おんがく}を{聞|き}く*ことです*。 -- My hobby is listening to music.
+e: {父|ちち}の{趣味|しゅみ}は{古|ふる}い{切手|きって}を{集|あつ}める*ことです*。 -- My father’s hobby is collecting old stamps.
+e: {趣味|しゅみ}は{何|なん}ですか。{日本|にほん}のアニメを{見|み}る*ことです*。 -- What is your hobby? Watching Japanese anime.
+q: {趣味|しゅみ}は{本|ほん}を＿＿です。 // {読|よ}むこと / {読|よ}む / {読|よ}んで // Dictionary form + こと.
+c: わたしの{趣味|しゅみ}は{山|やま}に{登|のぼ}る＿＿です。 // こと / もの / から // こと turns the action into a noun.
+## V・N の・{時間|じかん} まえに ~ Before
+i: You say what you do first.
+t: Before まえに / Example
+t: Verb: dictionary form / {寝|ね}るまえに
+t: Noun: の / {食事|しょくじ}のまえに
+t: Length of time: nothing / {三年|さんねん}まえに
+b: {寝|ね}る=sleep / まえに=before / {日記|にっき}を{書|か}きます=write a diary -> I write a diary before I sleep.
+p: The verb is always in the dictionary form, even when the sentence is about the past.
+x: {日本|にほん}へ{来|き}たまえに、{勉強|べんきょう}しました。 >> {日本|にほん}へ{来|く}るまえに、{勉強|べんきょう}しました。 ~ The verb before まえに never changes to the past.
+f: ～てから ay “pagkatapos”, ～るまえに ay “bago”.
+e: {食|た}べる*まえに*、{手|て}を{洗|あら}います。 -- I wash my hands before I eat.
+e: {会議|かいぎ}*のまえに*、{資料|しりょう}をコピーします。 -- I copy the documents before the meeting.
+e: *{一時間|いちじかん}まえに*、アナさんが{来|き}ました。 -- Ana came an hour ago.
+q: {日本|にほん}へ＿＿まえに、{日本語|にほんご}を{勉強|べんきょう}しました。 // {来|く}る / {来|き}た / {来|き}て // Always the dictionary form.
+c: {食事|しょくじ}＿＿まえに、{手|て}を{洗|あら}います。 // の / に / を // A noun takes の.
+## なかなか・ぜひ ~ Two words that need the right ending
+i: These two make you sound natural, but each needs a certain ending.
+p: なかなか + negative: “not easily”, something you want does not happen.
+p: ぜひ + wish or request: “by all means, really”.
+f: なかなか～ません ay “ang hirap”, ぜひ ay “talagang gusto ko”.
+e: {日本|にほん}では*なかなか*{馬|うま}を{見|み}ることができ*ません*。 -- In Japan you cannot easily see horses.
+e: *ぜひ*{北海道|ほっかいどう}へ{行|い}き*たいです*。 -- I really want to go to Hokkaido.
+e: *ぜひ*{遊|あそ}びに{来|き}*てください*。 -- Please do come and visit.
+q: ＿＿{日本|にほん}で{働|はたら}きたいです。 // ぜひ / なかなか / {全然|ぜんぜん} // A strong wish takes ぜひ.
+c: Which word goes with a negative and means “not easily”? // なかなか / ぜひ / ずっと // なかなか + negative.

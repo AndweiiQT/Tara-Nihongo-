@@ -1,10 +1,11 @@
 import { Component, useEffect, type ReactNode } from 'react'
-import { lessonByNumber } from './content'
+import { lessonByNumber, partsOf } from './content'
 import { lessonProgress } from './lib/progress'
 import { useOffline } from './lib/offline'
 import { getSetting, setSetting, useStore } from './lib/store'
 import { Today, Route } from './screens/Home'
 import { Clips } from './screens/Clips'
+import { Landing } from './screens/Landing'
 import { KanjiBook } from './screens/KanjiBook'
 import { LessonPart } from './screens/LessonPart'
 import { ListeningPart } from './screens/ListeningPart'
@@ -16,18 +17,20 @@ import { Stamp } from './screens/Stamp'
 import { Vocabulary } from './screens/Vocabulary'
 import { useHash } from './ui/parts'
 
-const SCREENS = { vocabulary: Vocabulary, lesson: LessonPart, reading: ReadingPart, listening: ListeningPart, stamp: Stamp }
+const SCREENS = { vocabulary: Vocabulary, reading: ReadingPart, listening: ListeningPart, stamp: Stamp }
 function Page({ hash }: { hash: string }) {
-  const { events } = useStore(), m = hash.match(/^lesson-(\d+)(?:-(\w+))?$/), lesson = m && lessonByNumber(Number(m[1]))
-  useEffect(() => { if (lesson && getSetting('lastLesson', 0) !== lesson.number) void setSetting('lastLesson', lesson.number) }, [lesson])
-  if (lesson) { const S = SCREENS[(m![2] ?? lessonProgress(lesson.id, events).next ?? 'stamp') as keyof typeof SCREENS] ?? Vocabulary; return <S key={hash} lesson={lesson} /> }
-  if (m && Number(m[1]) >= 1 && Number(m[1]) <= 50) return <Soon number={Number(m[1])} />
+  const { events } = useStore(), m = hash.match(/^lesson-(\d+)(?:-(\w+))?$/), n = m ? Number(m[1]) : 0, lesson = lessonByNumber(n), open = partsOf(n).length > 0
+  useEffect(() => { if (open && getSetting('lastLesson', 0) !== n) void setSetting('lastLesson', n) }, [n, open])
+  const part = lesson && (m![2] ?? lessonProgress(lesson.id, events).next ?? 'stamp')
+  if (open && (!lesson || part === 'lesson')) return <LessonPart key={n} number={n} />
+  if (lesson) { const S = SCREENS[part as keyof typeof SCREENS] ?? Vocabulary; return <S key={hash} lesson={lesson} /> }
+  if (n >= 1 && n <= 50) return <Soon number={n} />
   if (hash === 'route') return <Route />
   if (hash === 'mistakes') return <Mistakes />
   if (hash.startsWith('kanji')) return <KanjiBook view={hash} />
-  if (/^listening(-\d+)?$/.test(hash)) return <Clips number={Number(hash.split('-')[1] ?? 0)} />
+  if (/^listening(-\d+){0,2}$/.test(hash)) { const [, n, c] = hash.split('-').map(Number); return <Clips number={n ?? 0} clip={c ?? 0} /> }
   if (hash === 'offline') return <Settings />
-  return <Today />
+  return hash === '' || hash === 'home' ? <Landing /> : <Today />
 }
 class Safe extends Component<{ children: ReactNode; at: string }, { broken: boolean }> {
   state = { broken: false }

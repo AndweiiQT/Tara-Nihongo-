@@ -1,6 +1,6 @@
 # Start here
 
-The app is built, with Lesson 1 complete.
+The app is built. Lesson 1 is complete, and the grammar of Lessons 1 to 26 is ready.
 
 ## Open it on your laptop
 1. Install Node.js 22 or newer.
@@ -14,15 +14,17 @@ Follow `docs/DEPLOY.md`. Part 1 (Vercel) is enough to study offline. Part 2 (Sup
 Start Claude Code inside this folder and paste:
 
 ```text
-Read CLAUDE.md and docs/ADD_A_LESSON.md. Prepare Lesson 2 from
-source/vocabulary/lesson-02.json and my class file in source/lessons/.
-First show me the word list, the grammar points with their examples, the
+Read CLAUDE.md and docs/ADD_A_LESSON.md. Prepare the words, reading and
+listening of Lesson 2 from source/vocabulary/lesson-02.json. Its grammar is ready
+in src/content/teaching/02.txt.
+First show me the word list, the
 passage and all questions in tables. Wait for my OK before writing files.
 Then add it, run npm test and npm run build, and tell me what to try.
 ```
 Change the numbers for later lessons.
 
 ## Add more kanji
+All 310 N5 and N4 kanji are already in. Use this for N3 and up.
 ```text
 Read CLAUDE.md and docs/ADD_A_LESSON.md. Add these kanji to the notebook:
 [kanji]. Use standard readings and common words of your own choice, not text

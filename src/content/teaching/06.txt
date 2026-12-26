@@ -1,0 +1,84 @@
+go: Talk about daily actions, invite a friend and accept an invitation.
+k: 食飲見読書買聞
+r: {本|ほん}を{読|よ}みます。 -- I read a book.
+r: パンを{買|か}いました。 -- I bought bread.
+r: {水|みず}を{飲|の}みます。 -- I drink water.
+r: {新聞|しんぶん}を{見|み}ます。{手紙|てがみ}を{書|か}きます。 -- I look at the newspaper. I write a letter.
+r: {朝|あさ}ごはんを{食|た}べます。 -- I eat breakfast.
+## N を V ます ~ Do something to something
+i: You eat rice, read a book, watch a film. The thing takes を.
+b: ごはん=thing / を=object marker / {食|た}べます=eat -> I eat rice.
+p: を marks what the action touches. It is written を and said o.
+p: Verbs like {起|お}きます, {寝|ね}ます and {行|い}きます have no object, so they take no を.
+t: With を / Without を
+t: {水|みず}を{飲|の}みます / {起|お}きます
+t: {映画|えいが}を{見|み}ます / {寝|ね}ます
+t: {音楽|おんがく}を{聞|き}きます / {終|お}わります
+p: します also takes を: サッカーをします, {宿題|しゅくだい}をします.
+f: “ng” sa “Kumakain ako ng kanin” ay を.
+e: {毎朝|まいあさ}コーヒー*を*{飲|の}みます。 -- I drink coffee every morning.
+e: きのう{映画|えいが}*を*{見|み}ました。 -- I watched a film yesterday.
+e: {日曜日|にちようび}にテニス*を*します。 -- I play tennis on Sundays.
+e: わたしは{肉|にく}*を*{食|た}べません。 -- I do not eat meat.
+q: {新聞|しんぶん}＿＿{読|よ}みます。 // を / に / へ // The thing you read takes を.
+c: Which one is right? // {六時|ろくじ}に{起|お}きます。 / {六時|ろくじ}を{起|お}きます。 / {朝|あさ}を{起|お}きます。 // {起|お}きます has no object.
+## {何|なに}を V ますか・{何|なに}も V ません ~ What, and nothing
+i: You ask about someone’s plans.
+b: {明日|あした}=when / {何|なに}=what / を=object marker / しますか=do -> What will you do tomorrow?
+p: 何 is なに before を. It is なん before です, で and の.
+p: {何|なに}も + negative means “nothing”.
+x: {何|なに}も{食|た}べました。 >> {何|なに}も{食|た}べませんでした。 ~ {何|なに}も always needs a negative verb.
+f: “Wala akong kinain” ay {何|なに}も{食|た}べませんでした.
+e: {今晩|こんばん}*{何|なに}を*{食|た}べますか。{魚|さかな}を{食|た}べます。 -- What will you eat tonight? Fish.
+e: {土曜日|どようび}*{何|なに}を*しましたか。 -- What did you do on Saturday?
+e: *{何|なに}も*し*ませんでした*。 -- I did nothing.
+q: {今朝|けさ}{何|なに}も＿＿。 // {食|た}べませんでした / {食|た}べました / {食|た}べます // {何|なに}も goes with a negative.
+c: A：＿＿を{買|か}いましたか。　B：{靴|くつ}を{買|か}いました。 // {何|なに} / だれ / どこ // The answer is a thing.
+## {場所|ばしょ} で V ます ~ Where the action happens
+i: You say where you eat, study or shop.
+b: {図書館|としょかん}=place / で=at / {本|ほん}を=object / {読|よ}みます=read -> I read books at the library.
+p: Put で after the place where you do something.
+p: へ is where you move to. で is where you act.
+t: Particle / Question it answers / Example
+t: へ / go where? / {学校|がっこう}へ{行|い}きます
+t: で / do it where? / {学校|がっこう}で{勉強|べんきょう}します
+x: {食堂|しょくどう}へ{食|た}べます。 >> {食堂|しょくどう}で{食|た}べます。 ~ Eating is an action in the place, so use で.
+f: “sa” ang dalawa sa Tagalog, kaya tingnan ang pandiwa: galaw へ, gawa で.
+e: {駅|えき}*で*{友達|ともだち}に{会|あ}いました。 -- I met a friend at the station.
+e: スーパー*で*{卵|たまご}を{買|か}います。 -- I buy eggs at the supermarket.
+e: *どこで*{日本語|にほんご}を{勉強|べんきょう}しますか。 -- Where do you study Japanese?
+q: {会社|かいしゃ}の{食堂|しょくどう}＿＿{昼|ひる}ごはんを{食|た}べます。 // で / へ / を // The action happens there.
+c: {庭|にわ}＿＿{写真|しゃしん}を{撮|と}りました。 // で / へ / に // Taking photos is an action.
+## {人|ひと} に {会|あ}います ~ Meet someone
+i: You met a friend. English has no particle here, but Japanese does.
+b: {駅|えき}で=place / {友達|ともだち}=person / に=marks who / {会|あ}います=meet -> I meet a friend at the station.
+p: {会|あ}います takes に, not を.
+x: {友達|ともだち}を{会|あ}います。 >> {友達|ともだち}に{会|あ}います。 ~ Learn the pair に{会|あ}います as one word.
+f: “Makikipagkita kay Ana” ay アナさんに{会|あ}います.
+e: {明日|あした}{田中|たなか}さん*に{会|あ}います*。 -- I will meet Tanaka tomorrow.
+e: きのうだれ*に{会|あ}いました*か。 -- Who did you meet yesterday?
+e: {大学|だいがく}で{先生|せんせい}*に{会|あ}いました*。 -- I met my teacher at the university.
+q: {五時|ごじ}に{彼|かれ}＿＿{会|あ}います。 // に / を / で // {会|あ}います takes に for the person.
+c: デパート＿＿{友達|ともだち}に{会|あ}いました。 // で / に / を // The place of the meeting takes で.
+## いっしょに V ませんか ~ Invite someone
+i: You want a friend to join you.
+b: いっしょに=together / お{茶|ちゃ}を=tea / {飲|の}みませんか=won’t you drink? -> Would you like to have tea together?
+p: It looks like a negative question, but it is a kind invitation. It leaves the choice to the other person.
+p: {飲|の}みますか only asks for information. It does not invite.
+f: “Gusto mo bang mag-tea tayo?”
+e: *いっしょに*{昼|ひる}ごはんを{食|た}べ*ませんか*。 -- Would you like to have lunch together?
+e: {日曜日|にちようび}*いっしょに*{京都|きょうと}へ{行|い}き*ませんか*。 -- Would you like to go to Kyoto together on Sunday?
+e: ええ、いいですね。 -- Yes, that sounds good.
+q: You want to invite a friend to a film. // {映画|えいが}を{見|み}ませんか。 / {映画|えいが}を{見|み}ましたか。 / {映画|えいが}を{見|み}ません。 // ませんか makes an invitation.
+c: A：いっしょにテニスをしませんか。　B：＿＿。 // ええ、いいですね / いいえ、しませんでした / はい、テニスです // Accept with いいですね.
+## V ましょう ~ Let’s do it
+i: Both of you already agree, so you move forward.
+b: いっしょに=together / {帰|かえ}りましょう=let’s go home -> Let’s go home together.
+p: Change ます to ましょう. Use it to answer an invitation or to start an action together.
+p: ませんか first, ましょう after. ましょう alone sounds a little pushy with someone who has not agreed.
+f: Ito ang “Tara!” ng Hapon: {行|い}きましょう ay “Tara na!”
+e: {行|い}き*ましょう*。 -- Let’s go. (Tara!)
+e: いっしょに{帰|かえ}りませんか。ええ、{帰|かえ}り*ましょう*。 -- Shall we go home together? Yes, let’s.
+e: {六時|ろくじ}に{駅|えき}で{会|あ}い*ましょう*。 -- Let’s meet at the station at six.
+q: A：ちょっと{休|やす}みませんか。　B：ええ、＿＿。 // {休|やす}みましょう / {休|やす}みました / {休|やす}みません // Agree with ましょう.
+c: “Tara, kain!” is… // {食|た}べましょう。 / {食|た}べました。 / {食|た}べませんでした。 // ましょう means “let’s”.

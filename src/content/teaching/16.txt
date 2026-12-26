@@ -1,0 +1,71 @@
+go: Tell a story in order, explain how to do something and describe with two points.
+k: 新車東西行毎日母食天気出
+r: {新|あたら}しい{車|くるま}を{買|か}いました。 -- I bought a new car.
+r: {毎日|まいにち}{母|はは}と{食|た}べます。 -- I eat with my mother every day.
+r: {天気|てんき}を{見|み}て、うちを{出|で}ます。 -- I check the weather and leave home.
+r: {東|ひがし}から{西|にし}へ{行|い}きます。 -- I go from east to west.
+## V て、V て、V ます ~ One action after another
+i: You describe your morning in one sentence, not five.
+b: {朝|あさ}{起|お}きて=get up / {顔|かお}を{洗|あら}って=wash my face / {出|で}かけます=go out -> I get up in the morning, wash my face and go out.
+p: Use the て form for every action but the last. The order is the order of time.
+p: The last verb shows the time for all of them: past, future or a wish.
+x: {起|お}きましたて、{食|た}べました。 >> {起|お}きて、{食|た}べました。 ~ Only the last verb is past.
+f: “Gumising, naghilamos, at umalis.” Ang huling pandiwa ang may panahon.
+e: {駅|えき}へ{行|い}っ*て*、{電車|でんしゃ}に{乗|の}ります。 -- I go to the station and get on the train.
+e: きのうは{友達|ともだち}に{会|あ}っ*て*、{映画|えいが}を{見|み}*て*、{食事|しょくじ}しました。 -- Yesterday I met a friend, watched a film and had a meal.
+e: {毎朝|まいあさ}ジョギングをし*て*、シャワーを{浴|あ}び*て*、{会社|かいしゃ}へ{行|い}きます。 -- Every morning I jog, take a shower and go to work.
+q: うちへ＿＿、{寝|ね}ました。 // {帰|かえ}って / {帰|かえ}りました / {帰|かえ}り // Use the て form in the middle.
+c: きのう{京都|きょうと}へ{行|い}って、お{寺|てら}を＿＿。 // {見|み}ました / {見|み}て / {見|み}ます // The last verb shows the past.
+## V て から、V ます ~ After doing
+i: The order is important: this first, only then that.
+b: {仕事|しごと}が{終|お}わって=work ends / から=after / {飲|の}みに{行|い}きます=go drinking -> After work ends, I go out for a drink.
+p: て、 only lists actions. てから says clearly “after I finish this”.
+p: Do not mix it with ～ますから, which means “because”.
+f: “pagkatapos kong…” ay ～てから.
+e: {手|て}を{洗|あら}っ*てから*、{食|た}べます。 -- I eat after I wash my hands.
+e: {日本|にほん}へ{来|き}*てから*、{日本語|にほんご}の{勉強|べんきょう}を{始|はじ}めました。 -- I started studying Japanese after I came to Japan.
+e: {電話|でんわ}をかけ*てから*、{行|い}きます。 -- I will go after I call.
+q: お{金|かね}を＿＿、ボタンを{押|お}してください。 // {入|い}れてから / {入|い}れますから / {入|い}れから // First the money, then the button.
+c: {食|た}べますから、{手|て}を{洗|あら}います means… // I will eat, so I wash my hands. / I eat after I wash my hands. / I wash my hands after I eat. // ますから is a reason.
+## N1 は N2 が [adj] ~ Describe one part of something
+i: You describe a person’s hair, a city’s food, a country’s weather.
+b: アナさん=whole / は=topic marker / {髪|かみ}=part / が=focus marker / {長|なが}いです=is long -> Ana has long hair.
+p: は gives the big topic. が gives the part you describe.
+p: You know this shape already from コーヒーが{好|す}きです.
+f: “Si Ana, mahaba ang buhok.”
+e: {弟|おとうと}*は*{背|せ}*が*{高|たか}いです。 -- My younger brother is tall.
+e: {東京|とうきょう}*は*{人|ひと}*が*{多|おお}いです。 -- Tokyo has many people.
+e: {北海道|ほっかいどう}*は*{食|た}べ{物|もの}*が*おいしいです。 -- The food in Hokkaido is delicious.
+e: {今日|きょう}*は*{頭|あたま}*が*{痛|いた}いです。 -- I have a headache today.
+q: {象|ぞう}は{鼻|はな}＿＿{長|なが}いです。 // が / を / に // The part takes が.
+c: “Kyoto has many temples.” // {京都|きょうと}はお{寺|てら}が{多|おお}いです。 / {京都|きょうと}がお{寺|てら}は{多|おお}いです。 / {京都|きょうと}はお{寺|てら}を{多|おお}いです。 // Whole は, part が.
+## くて・で ~ Join two descriptions
+i: Cheap and tasty. Young and healthy. Join them into one sentence.
+t: Type / Change / Example
+t: い adjective / い → くて / {安|やす}くて
+t: いい / よくて / {頭|あたま}がよくて
+t: な adjective / で / {静|しず}かで
+t: Noun / で / {学生|がくせい}で
+b: この{店|みせ}は=topic / {安|やす}くて=cheap and / おいしいです=tasty -> This shop is cheap and good.
+p: Join two good points or two bad points. For opposite points, use が: {安|やす}いですが、おいしくないです.
+x: きれくて >> きれいで ~ きれい is a な adjective.
+f: “mura at masarap”.
+e: この{部屋|へや}は{広|ひろ}*くて*、{明|あか}るいです。 -- This room is large and bright.
+e: {奈良|なら}は{静|しず}か*で*、きれいな{町|まち}です。 -- Nara is a quiet, beautiful town.
+e: リーさんは{二十八歳|にじゅうはっさい}*で*、{独身|どくしん}です。 -- Lee is 28 and single.
+q: このカメラは＿＿、{軽|かる}いです。 // {小|ちい}さくて / {小|ちい}さいで / {小|ちい}さいくて // い changes to くて.
+c: {田中|たなか}さんは＿＿、{親切|しんせつ}です。 // {元気|げんき}で / {元気|げんき}くて / {元気|げんき}なで // な adjectives take で.
+## どうやって・どの N・どれ ~ How, and which
+i: You need directions, or you choose from many things.
+p: どうやって asks for the way or the steps. Answer with て forms in order.
+p: どれ stands alone and どの needs a noun. Both are for three or more things. For two, use どちら.
+t: Alone / With a noun
+t: これ / この
+t: どれ / どの
+f: “Paano pumunta?” ay どうやって{行|い}きますか.
+e: {大学|だいがく}まで*どうやって*{行|い}きますか。 -- How do you get to the university?
+e: {駅|えき}からバスに{乗|の}っ*て*、{大学前|だいがくまえ}で{降|お}ります。 -- I take a bus from the station and get off at the university.
+e: アナさんのかばんは*どれ*ですか。あの{赤|あか}くて{大|おお}きいかばんです。 -- Which one is Ana’s bag? That big red one.
+e: *どの*{人|ひと}が{田中|たなか}さんですか。 -- Which person is Tanaka?
+q: ＿＿{傘|かさ}がリーさんのですか。 // どの / どれ / どう // A noun follows, so use どの.
+c: A：＿＿{行|い}きますか。　B：{地下鉄|ちかてつ}に{乗|の}って、{梅田|うめだ}で{降|お}ります。 // どうやって / どうして / どれ // The answer gives the steps.

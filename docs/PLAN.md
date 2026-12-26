@@ -6,7 +6,7 @@
 1. **Vocabulary cards.** Sort each word as "I know it" or "Not yet". Study "Not yet" words in groups of 10, with audio.
 2. **Vocabulary quiz.** Every word appears, including known ones. Mix three types: Japanese to meaning, meaning to Japanese, audio to meaning. A missed word returns after at least three other questions, or as late as possible when fewer remain. The quiz ends when every word has been answered correctly once. Show the first-try score.
 3. **Recall round.** For missed words only: see the meaning, say the Japanese, reveal, mark "Got it" or "Again".
-4. **Lesson.** Pattern, then examples, at most two per topic, then the summary.
+4. **Lesson.** For each point: the situation, how to build the sentence, form tables, common mistakes, then about four examples and one question. After all points: kanji, summary and ticket check.
 5. **Ticket check.** Short multiple-choice grammar check.
 6. **Reading.** Passage, then 3-4 true or false statements. After each answer, tap the sentence that proves it.
 7. **Listening.** The script stays hidden until the first answer. Play, repeat line, slower speed. True/false or multiple choice.

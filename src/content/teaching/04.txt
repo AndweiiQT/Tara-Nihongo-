@@ -1,0 +1,85 @@
+go: Tell the time, talk about your schedule, and use verbs in the present and past.
+k: 土山田七五月火水木金日
+r: {土曜日|どようび}は{休|やす}みです。 -- Saturday is a day off.
+r: {山田|やまだ}さんは{七時|しちじ}に{起|お}きます。 -- Yamada gets up at seven.
+r: {五月|ごがつ}{五日|いつか}は{木曜日|もくようび}です。 -- May 5 is a Thursday.
+r: {火曜日|かようび}と{水曜日|すいようび}と{金曜日|きんようび}に{勉強|べんきょう}します。 -- I study on Tuesday, Wednesday and Friday.
+## {今|いま} ～{時|じ} ～{分|ふん} です ~ Tell the time
+i: Someone asks you the time.
+b: {今|いま}=now / {九時|くじ}=hour / {五分|ごふん}=minutes / です=polite ending -> It is 9:05 now.
+p: Hours use {時|じ}. Three are special: 4 is よじ, 7 is しちじ, 9 is くじ.
+p: Minutes use {分|ふん}. It is ふん after 2, 5, 7 and 9, and ぷん after 1, 3, 4, 6, 8 and 10.
+t: ふん / ぷん
+t: 2 にふん / 1 いっぷん
+t: 5 ごふん / 3 さんぷん
+t: 7 ななふん / 4 よんぷん
+t: 9 きゅうふん / 6 ろっぷん
+t: / 8 はっぷん
+t: / 10 じゅっぷん
+p: {半|はん} (はん) is half past. Put {午前|ごぜん} (AM) or {午後|ごご} (PM) before the hour.
+f: AM at PM ay nauuna sa oras: {午後|ごご}{三時|さんじ}.
+e: *{今|いま}*、*{何時|なんじ}*ですか。 -- What time is it now?
+e: *{四時十分|よじじゅっぷん}*です。 -- It is 4:10.
+e: {東京|とうきょう}は{今|いま}*{午後|ごご}{七時半|しちじはん}*です。 -- It is 7:30 PM in Tokyo now.
+q: How do you read 4:00? // よじ / しじ / よんじ // {四時|よじ} is always よじ.
+c: How do you read 9:10? // くじ じゅっぷん / きゅうじ じゅうふん / くじ じゅうふん // {九時|くじ} is くじ and {十分|じゅっぷん} is じゅっぷん.
+## {何曜日|なんようび}・N は ～{曜日|ようび}です ~ Days of the week
+i: You talk about days off, tests and meetings.
+b: {休|やす}み=day off / は=topic marker / {土曜日|どようび}=Saturday / です=polite ending -> The day off is Saturday.
+t: Day / Reading / Picture
+t: {月曜日|げつようび} / げつようび / moon
+t: {火曜日|かようび} / かようび / fire
+t: {水曜日|すいようび} / すいようび / water
+t: {木曜日|もくようび} / もくようび / tree
+t: {金曜日|きんようび} / きんようび / gold
+t: {土曜日|どようび} / どようび / earth
+t: {日曜日|にちようび} / にちようび / sun
+p: Remember them as one song: げつ・か・すい・もく・きん・ど・にち.
+f: きのう (kahapon), {今日|きょう} (ngayon), {明日|あした} (bukas), おととい (noong isang araw), あさって (sa makalawa).
+e: {会議|かいぎ}は*{金曜日|きんようび}*です。 -- The meeting is on Friday.
+e: {明日|あした}は*{何曜日|なんようび}*ですか。 -- What day is tomorrow?
+e: {休|やす}みは*{土曜日|どようび}と{日曜日|にちようび}*です。 -- The days off are Saturday and Sunday.
+q: Which day is {水曜日|すいようび}? // Wednesday / Tuesday / Thursday // {水|みず} is water, すいようび.
+c: {今日|きょう}は{金曜日|きんようび}です。{明日|あした}は＿＿です。 // {土曜日|どようび} / {木曜日|もくようび} / {日曜日|にちようび} // The day after Friday is Saturday.
+## ～から ～まで ~ From when to when
+i: You ask about opening hours or your work hours.
+b: {銀行|ぎんこう}=place / は=topic marker / {九時|くじ}から=from 9 / {三時|さんじ}まで=until 3 / です=polite ending -> The bank is open from 9 to 3.
+p: から comes after the start and まで comes after the end. They follow the word, unlike “from” and “to”.
+p: You can use one alone: {会議|かいぎ}は{十時|じゅうじ}からです.
+f: “mula 9 hanggang 3” ay 9から 3まで. Nasa hulihan ang salita.
+e: デパートは{十時|じゅうじ}*から*{八時|はちじ}*まで*です。 -- The department store is open from 10 to 8.
+e: {昼休|ひるやす}みは{何時|なんじ}*から*{何時|なんじ}*まで*ですか。 -- From what time to what time is the lunch break?
+e: わたしは{月曜日|げつようび}*から*{金曜日|きんようび}*まで*{働|はたら}きます。 -- I work from Monday to Friday.
+q: {銀行|ぎんこう}は{九時|くじ}＿＿{三時|さんじ}までです。 // から / に / と // The start takes から.
+c: {会議|かいぎ}は{一時|いちじ}から{二時|にじ}＿＿です。 // まで / から / に // The end takes まで.
+## {時間|じかん} に V ます ~ Do something at a time
+i: You describe your daily routine.
+b: わたし=who / は=topic marker / {六時|ろくじ}=exact time / に=at / {起|お}きます=get up -> I get up at six.
+p: The verb is always last. ます is the polite ending for habits and for the future.
+p: に marks an exact time, the kind with a number. Do not use it with {今日|きょう}, {明日|あした}, {毎日|まいにち} or きのう.
+t: Use に / No に
+t: {七時|しちじ}に / {毎朝|まいあさ}
+t: {十時半|じゅうじはん}に / {明日|あした}
+t: {三月|さんがつ}{三日|みっか}に / {来週|らいしゅう}
+x: {明日|あした}に{働|はたら}きます。 >> {明日|あした}{働|はたら}きます。 ~ Words that change with today do not take に.
+f: “alas-6” may に, pero “bukas” at “araw-araw” wala.
+e: わたしは{毎朝|まいあさ}{五時|ごじ}*に*{起|お}きます。 -- I get up at five every morning.
+e: {十一時|じゅういちじ}*に*{寝|ね}ます。 -- I go to bed at eleven.
+e: {会議|かいぎ}は{四時|よじ}*に*{終|お}わります。 -- The meeting ends at four.
+e: {明日|あした}{勉強|べんきょう}します。 -- I will study tomorrow.
+q: わたしは{七時|しちじ}＿＿{起|お}きます。 // に / を / から // An exact time takes に.
+c: Which one is right? // {毎日|まいにち}{働|はたら}きます。 / {毎日|まいにち}に{働|はたら}きます。 / {毎日|まいにち}を{働|はたら}きます。 // {毎日|まいにち} takes no particle.
+## ます・ません・ました・ませんでした ~ Yes, no, past
+i: You say what you do, do not do, did and did not do.
+p: Keep the front of the verb. Only the ending changes, and it is the same for every verb.
+t: / Yes / No
+t: Now or future / {働|はたら}きます / {働|はたら}きません
+t: Past / {働|はたら}きました / {働|はたら}きませんでした
+p: Japanese has no separate future. {明日|あした} or {来週|らいしゅう} tells you it is the future.
+f: “Magtatrabaho” at “nagtatrabaho” ay parehong {働|はたら}きます.
+e: きのう{勉強|べんきょう}し*ました*。 -- I studied yesterday.
+e: {今日|きょう}は{働|はたら}き*ません*。 -- I do not work today.
+e: おととい{何時|なんじ}に{寝|ね}*ました*か。 -- What time did you go to bed the day before yesterday?
+e: きのうの{晩|ばん}は{勉強|べんきょう}し*ませんでした*。 -- I did not study last night.
+q: きのう＿＿。 // {働|はたら}きました / {働|はたら}きます / {働|はたら}きません // きのう needs a past ending.
+c: A：きのう{勉強|べんきょう}しましたか。　B：いいえ、＿＿。 // {勉強|べんきょう}しませんでした / {勉強|べんきょう}しません / {勉強|べんきょう}しました // A past question needs a past “no”.

@@ -1,7 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import { parseRuby } from '../lib/ruby'
 import face from '../art/tara-face.svg?url'
-import { lessonByNumber, sceneFor, stations } from '../content'
+import { partsOf, sceneFor, stations } from '../content'
 import { play } from '../lib/audio'
 import { useCloud } from '../lib/cloud'
 import { getSetting, setSetting, useStore } from '../lib/store'
@@ -36,7 +36,7 @@ export function useHash() {
   useEffect(() => { const f = () => set(location.hash.slice(1)); addEventListener('hashchange', f); return () => removeEventListener('hashchange', f) }, [])
   return h
 }
-const MENU = [['today', 'Today'], ['route', 'Route'], ['listening', 'Listening'], ['kanji', 'Kanji notebook'], ['mistakes', 'Mistakes'], ['offline', 'Offline and sync']] as const
+const MENU = [['home', 'Home'], ['today', 'Today'], ['route', 'Route'], ['listening', 'Listening'], ['kanji', 'Kanji notebook'], ['mistakes', 'Mistakes'], ['offline', 'Offline and sync']] as const
 const says = { off: '', 'signed-out': 'Not signed in. Progress is on this device.', syncing: 'Syncing…', synced: 'Synced', waiting: 'Saved on this device, waiting for internet', 'other-account': 'This device belongs to another account', refused: 'This account is not allowed yet' }
 export function Menu({ current }: { current: string }) {
   const [open, setOpen] = useState(false), cloud = useCloud(), box = useRef<HTMLDivElement>(null)
@@ -45,10 +45,10 @@ export function Menu({ current }: { current: string }) {
     const key = (e: KeyboardEvent) => { if (e.key === 'Escape') setOpen(false) }, out = (e: PointerEvent) => { if (!box.current?.contains(e.target as Node)) setOpen(false) }
     addEventListener('keydown', key); addEventListener('pointerdown', out); return () => { removeEventListener('keydown', key); removeEventListener('pointerdown', out) }
   }, [open])
-  return <div className="menu" ref={box}><a className="brand" href="#today"><img src={face} alt="" width="34" height="34" />Tara, Nihongo!</a>
+  return <div className="menu" ref={box}><a className="brand" href="#home"><img src={face} alt="" width="34" height="34" />Tara, Nihongo!</a>
     <button type="button" className="burger" aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open} onClick={() => setOpen(!open)}><Icon name={open ? 'close' : 'menu'} size={26} /></button>
     <nav aria-label="Main" className={open ? 'open' : ''}>
-      {MENU.map(([id, name]) => <a key={id} href={'#' + id} aria-current={current === id ? 'page' : undefined} onClick={() => setOpen(false)}>{name}</a>)}
+      {MENU.map(([id, name]) => <a key={id} className={id} href={'#' + id} aria-current={current === id ? 'page' : undefined} onClick={() => setOpen(false)}>{name}</a>)}
       {says[cloud] && <p>{says[cloud]}</p>}
     </nav>
   </div>
@@ -57,7 +57,7 @@ export function Menu({ current }: { current: string }) {
 export function LessonNav({ number, to }: { number: number; to: (n: number) => string }) {
   const step = (n: number, name: string, icon: string) => n >= 1 && n <= stations.length ? <a href={'#' + to(n)} aria-label={`${name}: Lesson ${n}`}><Icon name={icon} /></a> : <span className="end" aria-hidden="true"><Icon name={icon} /></span>
   return <nav className="lesson-nav" aria-label="Change lesson">{step(number - 1, 'Previous', 'back')}
-    <label><span aria-hidden="true">Lesson {number} of {stations.length}</span><select aria-label="Choose a lesson" value={number} onChange={e => go(to(Number(e.target.value)))}>{stations.map(s => <option key={s.number} value={s.number}>Lesson {s.number}, {s.kana}{lessonByNumber(s.number) ? '' : ' (clips only)'}</option>)}</select></label>
+    <label><span aria-hidden="true">Lesson {number} of {stations.length}</span><select aria-label="Choose a lesson" value={number} onChange={e => go(to(Number(e.target.value)))}>{stations.map(s => <option key={s.number} value={s.number}>Lesson {s.number}, {s.kana}{partsOf(s.number).length ? '' : ' (clips only)'}</option>)}</select></label>
     {step(number + 1, 'Next', 'next')}</nav>
 }
 /** Station sign: the name, then the station before and after in two equal halves. */

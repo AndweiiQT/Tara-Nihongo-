@@ -1,0 +1,59 @@
+go: Talk about favors: who does something kind for whom.
+k: 飲来週時間高買道行今年天気悪
+r: {来週|らいしゅう}{時間|じかん}があります。 -- I have time next week.
+r: {高|たか}いですから、{買|か}いません。 -- It is expensive, so I will not buy it.
+r: この{道|みち}を{行|い}きましょう。 -- Let’s take this road.
+r: {今年|ことし}は{天気|てんき}が{悪|わる}いです。 -- The weather is bad this year.
+r: {水|みず}を{飲|の}みます。 -- I drink water.
+## くれます ~ Someone gives to me
+i: In lesson 7 you learned あげます and もらいます. The third one is for gifts that come to you or your family, with the giver as the subject.
+b: {田中|たなか}さんは=giver / わたしに=to me / {本|ほん}を=thing / くれました=gave me -> Tanaka gave me a book.
+t: Verb / Subject / Direction
+t: あげます / giver / me → others
+t: もらいます / receiver / others → me
+t: くれます / giver / others → me or my family
+p: わたしに is usually dropped. くれます already points to “me”.
+p: Your family is inside your circle: {田中|たなか}さんは{妹|いもうと}にお{菓子|かし}をくれました.
+x: {田中|たなか}さんはわたしに{本|ほん}をあげました。 >> {田中|たなか}さんはわたしに{本|ほん}をくれました。 ~ Never あげます toward yourself.
+f: Isipin ang bilog mo: palabas ay あげます, papasok ay くれます.
+e: アナさんはチョコレートを*くれました*。 -- Ana gave me chocolate.
+e: {父|ちち}はわたしに{時計|とけい}を*くれました*。 -- My father gave me a watch.
+e: リーさんは{弟|おとうと}に{本|ほん}を*くれました*。 -- Lee gave my younger brother a book.
+e: すてきなかばんですね。ええ、{姉|あね}*が*くれました。 -- What a nice bag. Yes, my older sister gave it to me.
+q: {友達|ともだち}がわたしに{傘|かさ}を＿＿。 // くれました / あげました / もらいました // Friend is the giver, I receive.
+c: わたしは{友達|ともだち}に{傘|かさ}を＿＿。(I received it) // もらいました / くれました / {貸|か}しました // The receiver is the subject.
+## {人|ひと} に V て もらいます ~ I got someone to help me
+i: Someone did a favor for you, and you tell it from your side. It shows you are thankful.
+b: わたしは=I / {田中|たなか}さん=helper / に=by / {日本語|にほんご}を{教|おし}えて=teach / もらいました=received the favor -> Tanaka taught me Japanese.
+p: て form + もらいます. The helper takes に. You are the subject.
+f: “Nagpaturo ako kay Tanaka”: ikaw ang nakinabang.
+e: {友達|ともだち}*に*{引|ひ}っ{越|こ}しを{手伝|てつだ}っ*てもらいました*。 -- A friend helped me move.
+e: リーさん*に*{写真|しゃしん}を{撮|と}っ*てもらいました*。 -- Lee took a photo for me.
+e: *だれに*{道|みち}を{教|おし}え*てもらいました*か。 -- Who told you the way?
+q: わたしは{先生|せんせい}＿＿{作文|さくぶん}を{直|なお}してもらいました。 // に / が / を // The helper takes に.
+c: {母|はは}にセーターを＿＿もらいました。(send) // {送|おく}って / {送|おく}り / {送|おく}んで // Use the て form.
+## {人|ひと} が V て くれます ~ Someone kindly did it for me
+i: The same favor, but now the helper is the subject.
+b: {田中|たなか}さん=helper / が=subject marker / {駅|えき}まで{送|おく}って=take / くれました=kindly for me -> Tanaka kindly took me to the station.
+t: Sentence / Subject / Helper takes
+t: {田中|たなか}さんに{送|おく}ってもらいました / I / に
+t: {田中|たなか}さんが{送|おく}ってくれました / Tanaka / が
+p: Without くれました, {田中|たなか}さんが{送|おく}りました is only a fact. It sounds cold, as if you do not feel thankful.
+f: Pareho ang nangyari. Pumili kung sino ang bida.
+e: {友達|ともだち}*が*お{金|かね}を{貸|か}し*てくれました*。 -- A friend lent me money.
+e: {母|はは}*が*{料理|りょうり}を{作|つく}っ*てくれました*。 -- My mother cooked for me.
+e: *だれが*{手伝|てつだ}っ*てくれました*か。{会社|かいしゃ}の{人|ひと}*が*{手伝|てつだ}っ*てくれました*。 -- Who helped you? People from work did.
+q: アナさん＿＿{荷物|にもつ}を{持|も}ってくれました。 // が / に / を // With くれます the helper is the subject.
+c: わたしのパソコンです。{兄|あに}が{直|なお}して＿＿。 // くれました / もらいました / あげました // The helper is the subject and I receive the favor.
+## {人|ひと} に V て あげます ~ I do it for someone
+i: You do a favor for a friend or family member.
+b: わたしは=I / おばあさんに=to an old lady / {道|みち}を{教|おし}えて=tell the way / あげました=for her -> I told an old lady the way.
+p: Be careful. It can sound like “I did you a favor, so be thankful.”
+p: Do not say it to the person’s face, or to a boss or teacher. To offer help, use ましょうか from lesson 14.
+x: {先生|せんせい}、かばんを{持|も}ってあげます。 >> {先生|せんせい}、かばんを{持|も}ちましょうか。 ~ Offer with ましょうか.
+f: Parang nanunumbat kapag mali ang gamit. Ligtas ito kapag kaibigan o bata ang kinukuwento.
+e: {弟|おとうと}に{自転車|じてんしゃ}を{直|なお}し*てあげました*。 -- I fixed my younger brother’s bicycle for him.
+e: {友達|ともだち}に{京都|きょうと}を{案内|あんない}し*てあげました*。 -- I showed a friend around Kyoto.
+e: {子|こ}どもに{本|ほん}を{読|よ}ん*であげます*。 -- I read books to my child.
+q: You offer to carry your boss’s bag. // お{荷物|にもつ}を{持|も}ちましょうか。 / {荷物|にもつ}を{持|も}ってあげます。 / {荷物|にもつ}を{持|も}ってくれます。 // Offer with ましょうか to a boss.
+c: わたしは{妹|いもうと}に{英語|えいご}を{教|おし}えて＿＿。 // あげました / くれました / もらいました // The favor goes out from me.

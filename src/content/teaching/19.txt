@@ -1,0 +1,63 @@
+go: Use the た form to talk about experience, sample activities and changes.
+k: 山天気今日学大
+r: {山|やま}の{天気|てんき}です。 -- It is mountain weather.
+r: {大学|だいがく}で{学|まな}んだことがあります。 -- I have studied at a university.
+r: {今日|きょう}は{天気|てんき}がよくなりました。 -- The weather got better today.
+## た form ~ Same as the て form
+i: Good news: if you know the て form, you already know the た form. Change て to た and で to だ.
+p: The た form shows a finished action. Group 1 follows the same song you learned for the て form.
+t: ます / て form / た form
+t: {書|か}きます / {書|か}いて / {書|か}いた
+t: {飲|の}みます / {飲|の}んで / {飲|の}んだ
+t: {行|い}きます / {行|い}って / {行|い}った
+t: {食|た}べます / {食|た}べて / {食|た}べた
+t: します / して / した
+t: {来|き}ます / {来|き}て / {来|き}た (きた)
+f: Walang bagong patakaran: て → た, で → だ.
+e: {待|ま}って → {待|ま}っ*た* -- waited
+e: {読|よ}んで → {読|よ}ん*だ* -- read
+e: {泊|と}まって → {泊|と}まっ*た* -- stayed
+q: The た form of {泳|およ}ぎます is… // {泳|およ}いだ / {泳|およ}いた / {泳|およ}んだ // {泳|およ}いで → {泳|およ}いだ.
+c: The た form of {登|のぼ}ります is… // {登|のぼ}った / {登|のぼ}りた / {登|のぼ}んだ // {登|のぼ}って → {登|のぼ}った.
+## V た ことが あります ~ Have done before
+i: You talk about your life experience, not about when it happened.
+b: {日本|にほん}へ=to Japan / {行|い}った=た form / ことが=experience / あります=have -> I have been to Japan.
+p: た form + ことがあります. Say いいえ、ありません for no. {一度|いちど}もありません is “never, not once”.
+p: If you give a time like last year, use the normal past: {去年|きょねん}{日本|にほん}へ{行|い}きました.
+x: {去年|きょねん}{日本|にほん}へ{行|い}ったことがあります。 >> {去年|きょねん}{日本|にほん}へ{行|い}きました。 ~ With an exact time, use ました.
+f: “Nakapunta na ako sa Japan.” Karanasan, hindi petsa.
+e: {富士山|ふじさん}に{登|のぼ}っ*たことがあります*。 -- I have climbed Mount Fuji.
+e: {寿司|すし}を{食|た}べ*たことがあります*か。はい、*あります*。 -- Have you eaten sushi? Yes, I have.
+e: {雪|ゆき}を{見|み}*たことがありません*。 -- I have never seen snow.
+q: {馬|うま}に＿＿ことがありますか。 // {乗|の}った / {乗|の}る / {乗|の}って // Experience takes the た form.
+c: A：{相撲|すもう}を{見|み}たことがありますか。　B：いいえ、＿＿。 // {一度|いちど}もありません / {一度|いちど}あります / {見|み}ませんでしたか // “Never” is {一度|いちど}もありません.
+## V たり、V たり します ~ Things like this and that
+i: You did many things on the weekend and mention only a couple, in no special order.
+b: {掃除|そうじ}したり=clean / {洗濯|せんたく}したり=do laundry / します=do -> I do things like cleaning and laundry.
+p: た form + り for each action, then します at the end. します shows the time.
+t: Pattern / Meaning
+t: {食|た}べて、{飲|の}みました / ate, then drank (order)
+t: {食|た}べたり、{飲|の}んだりしました / ate, drank and more (examples)
+x: {本|ほん}を{読|よ}んだり、{映画|えいが}を{見|み}ました。 >> {本|ほん}を{読|よ}んだり、{映画|えいが}を{見|み}たりしました。 ~ Every action takes り, and します closes it.
+f: Parang や, pero para sa pandiwa.
+e: {日曜日|にちようび}は{本|ほん}を{読|よ}ん*だり*、{音楽|おんがく}を{聞|き}い*たりします*。 -- On Sundays I read, listen to music and so on.
+e: {京都|きょうと}でお{寺|てら}を{見|み}*たり*、{写真|しゃしん}を{撮|と}っ*たりしました*。 -- In Kyoto I saw temples, took photos and so on.
+e: {休|やす}みに{泳|およ}い*だり*、{釣|つ}りをし*たりしたいです*。 -- On my days off I want to swim, fish and so on.
+q: {週末|しゅうまつ}は{買|か}い{物|もの}したり、テレビを＿＿します。 // {見|み}たり / {見|み}て / {見|み}た // Each action takes たり.
+c: {夏休|なつやす}みは{山|やま}に{登|のぼ}ったり、{海|うみ}で{泳|およ}いだり＿＿。 // しました / です / ありました // The pattern closes with します.
+## ～く・～に なります ~ Become
+i: Something changes: colder, better at Japanese, 25 years old.
+t: Type / Change / Example
+t: い adjective / い → く + なります / {寒|さむ}くなります
+t: いい / よく + なります / よくなります
+t: な adjective / に + なります / {元気|げんき}になります
+t: Noun / に + なります / {先生|せんせい}になります
+b: {日本語|にほんご}が=Japanese / {上手|じょうず}=skillful / に=to / なりました=became -> I became good at Japanese.
+x: {寒|さむ}いになりました。 >> {寒|さむ}くなりました。 ~ い adjectives change to く.
+f: “naging” o “lumamig na”.
+e: {暗|くら}*くなりました*。 -- It got dark.
+e: もう{元気|げんき}*になりました*。 -- I am well again.
+e: {弟|おとうと}は{医者|いしゃ}*になりました*。 -- My younger brother became a doctor.
+e: {薬|くすり}を{飲|の}みましたから、*よくなりました*。 -- I took medicine, so I got better.
+q: {日本語|にほんご}が＿＿なりました。 // おもしろく / おもしろいに / おもしろ // い changes to く.
+c: {部屋|へや}が＿＿なりました。 // きれいに / きれく / きれいく // きれい is a な adjective, so に.

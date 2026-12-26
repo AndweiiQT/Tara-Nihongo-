@@ -1,0 +1,74 @@
+go: Describe a noun with a whole sentence, like “the bag I bought in Tokyo”.
+k: 母父買見読食時間
+r: {母|はは}が{買|か}った{本|ほん}です。 -- It is the book my mother bought.
+r: {本|ほん}を{読|よ}む{時間|じかん}がありません。 -- I have no time to read books.
+r: {父|ちち}が{作|つく}った{料理|りょうり}を{食|た}べます。 -- I eat the food my father made.
+r: {母|はは}が{見|み}た{映画|えいが}です。 -- It is the film my mother saw.
+## [plain sentence] + N ~ The describer always comes first
+i: English says “the bag that I bought”. Japanese says “I-bought bag”. The description comes before the noun, like an adjective.
+b: {京都|きょうと}で{買|か}った=bought in Kyoto / かばん=bag -> the bag I bought in Kyoto
+p: Take a sentence, change its end to the plain form, and put the noun right after it. There is no word for “that” or “who”.
+t: Description / Noun
+t: {新|あたら}しい / かばん
+t: {京都|きょうと}で{買|か}った / かばん
+t: {母|はは}にもらった / かばん
+t: {今|いま}{使|つか}っている / かばん
+p: Read from the noun back: what noun? かばん. Which one? The one bought in Kyoto.
+x: {買|か}いましたかばん >> {買|か}ったかばん ~ Use the plain form before the noun.
+f: Parang “binili ko sa Kyoto na bag”: puwede ring mauna ang paglalarawan.
+e: これは{母|はは}が*{作|つく}った*ケーキです。 -- This is the cake my mother made.
+e: {去年|きょねん}{京都|きょうと}で*{撮|と}った*{写真|しゃしん}です。 -- It is a photo I took in Kyoto last year.
+e: これは{子|こ}どもが*{読|よ}む*{本|ほん}です。 -- This is a book that children read.
+q: これは{友達|ともだち}に＿＿{本|ほん}です。 // {借|か}りた / {借|か}りました / {借|か}りて // Plain form before a noun.
+c: “the film I saw yesterday” // きのう{見|み}た{映画|えいが} / {映画|えいが}きのう{見|み}た / きのう{見|み}ました{映画|えいが} // Description first, in the plain form.
+## {人|ひと} with ている ~ Which person?
+i: You point out someone by what they are doing or wearing.
+b: {眼鏡|めがね}をかけている=wearing glasses / {人|ひと}=person / は=topic marker / {田中|たなか}さんです=is Tanaka -> The person wearing glasses is Tanaka.
+p: Japanese has a different “wear” for each part of the body.
+t: Where / Verb / Example
+t: Upper body / {着|き}ます / シャツを{着|き}ています
+t: Lower body, feet / はきます / {靴|くつ}をはいています
+t: Head / かぶります / {帽子|ぼうし}をかぶっています
+t: Glasses / かけます / {眼鏡|めがね}をかけています
+t: Tie / します / ネクタイをしています
+f: “’Yung naka-salamin” ay {眼鏡|めがね}をかけている{人|ひと}.
+e: あそこで*{電|でん}{話|はな}している{人|ひと}*はだれですか。 -- Who is the person talking on the phone over there?
+e: *{赤|あか}い{帽子|ぼうし}をかぶっている{人|ひと}*は{妹|いもうと}です。 -- The person wearing a red hat is my younger sister.
+e: *{背|せ}が{高|たか}くて、{髪|かみ}が{短|みじか}い{人|ひと}*はレオさんです。 -- The tall person with short hair is Leo.
+q: {黒|くろ}い{靴|くつ}を＿＿{人|ひと}はだれですか。 // はいている / {着|き}ている / かぶっている // Shoes take はきます.
+c: {白|しろ}いシャツを＿＿{人|ひと}は{兄|あに}です。 // {着|き}ている / はいている / かけている // The upper body takes {着|き}ます.
+## Subject が inside the description ~ は becomes が
+i: “The cake I made” has its own small subject. Mark it with が.
+b: わたしが{作|つく}った=I made / ケーキ=cake / は=main topic / これです=is this -> The cake I made is this one.
+p: Inside the description use が, because は belongs to the main sentence.
+x: わたしは{作|つく}ったケーキを{食|た}べてください。 >> わたしが{作|つく}ったケーキを{食|た}べてください。 ~ With は, “I” would be the main topic.
+f: Isang は lang sa buong pangungusap: para sa pangunahing paksa.
+e: *アナさんが*{住|す}んでいる{町|まち}は{静|しず}かです。 -- The town where Ana lives is quiet.
+e: *{父|ちち}が*くれた{時計|とけい}をなくしました。 -- I lost the watch my father gave me.
+e: *{田中|たなか}さんが*{生|う}まれた{所|ところ}は{北海道|ほっかいどう}です。 -- The place where Tanaka was born is Hokkaido.
+q: {妹|いもうと}＿＿かいた{絵|え}はとても{上手|じょうず}です。 // が / は / を // Inside the description, use が.
+c: わたし＿＿いつも{買|か}い{物|もの}するスーパーは{安|やす}いです。 // が / は / に // The main topic is the supermarket.
+## The noun can go anywhere ~ は, を, が, に
+i: Once the description and noun are joined, treat them as one normal noun.
+t: Role / Example
+t: Topic は / {京都|きょうと}で{買|か}ったかばんは{便利|べんり}です
+t: Object を / {京都|きょうと}で{買|か}ったかばんを{使|つか}います
+t: Wish が / {大|おお}きいポケットがあるかばんが{欲|ほ}しいです
+p: Find the main verb at the end first. Then find its noun, then the description.
+f: Basahin mula sa dulo: pandiwa muna, saka pangngalan, saka paglalarawan.
+e: {田中|たなか}さんが{書|か}いたレポート*を*{読|よ}みました。 -- I read the report Tanaka wrote.
+e: {日本語|にほんご}ができる{人|ひと}*が*{欲|ほ}しいです。 -- We want a person who can speak Japanese.
+e: {庭|にわ}があるうち*に*{住|す}みたいです。 -- I want to live in a house with a garden.
+e: ユーモアがわかる{人|ひと}*が*{好|す}きです。 -- I like people who understand humor.
+q: きのう{習|なら}った{漢字|かんじ}＿＿{忘|わす}れました。 // を / が / に // The kanji is the object of “forgot”.
+c: プールがあるうち＿＿{欲|ほ}しいです。 // が / を / に // {欲|ほ}しい takes が.
+## V る {時間|じかん}・{約束|やくそく}・{用事|ようじ} が あります ~ Time to, plans to
+i: You say you have no time to eat, or a plan to meet someone.
+b: {本|ほん}を{読|よ}む=read books / {時間|じかん}が=time / ありません=do not have -> I have no time to read books.
+p: Use the dictionary form, because the action has not happened yet.
+f: “Wala akong oras para magbasa.”
+e: {朝|あさ}ごはんを*{食|た}べる{時間|じかん}がありません*でした。 -- I had no time to eat breakfast.
+e: {今晩|こんばん}{友達|ともだち}と{映画|えいが}を*{見|み}る{約束|やくそく}があります*。 -- I have plans to see a film with a friend tonight.
+e: {市役所|しやくしょ}へ*{行|い}く{用事|ようじ}があります*。 -- I have something to do at city hall.
+q: {新聞|しんぶん}を＿＿{時間|じかん}がありません。 // {読|よ}む / {読|よ}んだ / {読|よ}んで // The action has not happened, so use the dictionary form.
+c: {土曜日|どようび}に{家族|かぞく}と{食事|しょくじ}＿＿{約束|やくそく}があります。 // する / した / しに // Dictionary form before {約束|やくそく}.

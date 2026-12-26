@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { findCheck, findKanjiWord, findWord, kanji } from '../content'
 import { play, wordAudio } from '../lib/audio'
+import { kanjiOptions, written } from '../lib/kanjiQuiz'
 import { quizOptions } from '../lib/quiz'
 import { shuffle } from '../lib/random'
 import { dueNow, reviewList } from '../lib/review'
@@ -15,7 +16,7 @@ function cardFor(id: string, seed: string): Card | null {
   const c = findCheck(id)
   if (c) return { ask: <Mixed>{c.prompt}</Mixed>, items: shuffle(c.options, seed).map(o => ({ key: o, node: <Mixed>{o}</Mixed> })), right: c.answer, stack: c.options.some(o => o.length > 16), name: <Mixed>{c.prompt}</Mixed>, why: <Mixed>{c.explanation}</Mixed> }
   const k = findKanjiWord(id)
-  if (k) { const other = shuffle(kanji.flatMap(x => x.words).filter(x => x.id !== id && reading(x.text) !== reading(k.word.text)), seed).slice(0, 3); return { ask: <><span lang="ja" className="ja large">{k.word.text.replace(/\{(.+?)\|.+?\}/g, '$1')}</span><small>How do you read it?</small></>, items: shuffle([k.word, ...other], seed + 'k').map(x => ({ key: x.id, node: <span lang="ja" className="ja">{reading(x.text)}</span> })), right: id, name: <Ja>{k.word.text}</Ja>, why: <><Ja>{k.word.text}</Ja> means “{k.word.english}”.</> } }
+  if (k) return { ask: <><span lang="ja" className="ja large">{written(k.word.text)}</span><small>How do you read it?</small></>, items: kanjiOptions(k.word, k.kanji.words, kanji.flatMap(x => x.words), seed).map(x => ({ key: x.id, node: <span lang="ja" className="ja">{reading(x.text)}</span> })), right: id, name: <Ja>{k.word.text}</Ja>, why: <><Ja>{k.word.text}</Ja> means “{k.word.english}”.</> }
   return null
 }
 export function Mistakes() {

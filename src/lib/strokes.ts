@@ -31,3 +31,12 @@ export function checkStroke(drawn: Point[], model: Point[][], index: number): St
   if (model.some((m, i) => i > index && fits(line, m))) return 'order'
   return 'shape'
 }
+
+const known = new Map<string, Point[]>()
+/** 16 points along a stroke. The browser measures the path when the file has no points. */
+export function pointsOf(stroke: { d: string; points?: Point[] }): Point[] {
+  if (stroke.points) return stroke.points
+  let p = known.get(stroke.d)
+  if (!p) { const e = document.createElementNS('http://www.w3.org/2000/svg', 'path'); e.setAttribute('d', stroke.d); const n = e.getTotalLength(); p = Array.from({ length: 16 }, (_, i) => { const q = e.getPointAtLength(n * i / 15); return [q.x, q.y] as Point }); known.set(stroke.d, p) }
+  return p
+}

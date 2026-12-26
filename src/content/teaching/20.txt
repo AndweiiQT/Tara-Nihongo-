@@ -1,0 +1,84 @@
+go: Switch between polite speech and the plain speech you use with friends.
+k: 週間七日駅前女人店花買電車
+r: {一週間|いっしゅうかん}は{七日|なのか}です。 -- A week is seven days.
+r: {駅|えき}の{前|まえ}に{女|おんな}の{人|ひと}がいます。 -- There is a woman in front of the station.
+r: {店|みせ}で{花|はな}を{買|か}います。 -- I buy flowers at the shop.
+r: {電車|でんしゃ}で{来|き}ました。 -- I came by train.
+## Polite and plain ~ Two styles of the same sentence
+i: Your friends do not say です and ます to each other. Diaries, news articles and many grammar patterns also use the plain style.
+t: Style / Use with
+t: Polite です・ます / teachers, bosses, customers, new people
+t: Plain / family, close friends, diary, inside longer sentences
+p: The meaning is the same. Only the distance between people changes.
+p: Start with the polite style. Move to plain only when the other person does, or when you are close.
+f: Parang pagkakaiba ng may “po” at walang “po”.
+e: {明日|あした}{行|い}き*ます*。 → {明日|あした}*{行|い}く*。 -- I will go tomorrow. (polite → plain)
+e: {忙|いそが}しい*です*。 → *{忙|いそが}しい*。 -- I am busy.
+e: {暇|ひま}*です*。 → {暇|ひま}*だ*。 -- I am free.
+q: You talk to a customer. Which one? // {明日|あした}{行|い}きます。 / {明日|あした}{行|い}く。 / {明日|あした}{行|い}くよ。 // Use the polite style with customers.
+c: You write in your diary. Which one fits? // きのう{映画|えいが}を{見|み}た。 / きのう{映画|えいが}を{見|み}ますか。 / {映画|えいが}を{見|み}てください。 // A diary uses the plain style.
+## Verbs in the plain style ~ You already have all four forms
+i: You learned these forms one by one in lessons 17 to 19. Now they come together.
+t: / Yes / No
+t: Polite now / {書|か}きます / {書|か}きません
+t: Plain now / {書|か}く / {書|か}かない
+t: Polite past / {書|か}きました / {書|か}きませんでした
+t: Plain past / {書|か}いた / {書|か}かなかった
+p: Now: dictionary form and ない form. Past: た form and なかった.
+p: なかった is ない changed like an い adjective: ない → なかった.
+p: One special verb: あります → ある, but the negative is just ない. {行|い}かない is right, あらない is not.
+x: お{金|かね}があらない。 >> お{金|かね}がない。 ~ ある has the negative ない.
+f: L18 + L17 + L19 = plain form.
+e: きのうどこも*{行|い}かなかった*。 -- I went nowhere yesterday.
+e: {今日|きょう}は{何|なに}も*{食|た}べない*。 -- I eat nothing today.
+e: {時間|じかん}が*ない*。 -- There is no time.
+e: {先週|せんしゅう}アナさんに*{会|あ}った*。 -- I met Ana last week.
+q: The plain form of {飲|の}みませんでした is… // {飲|の}まなかった / {飲|の}まないだった / {飲|の}んだない // ない → なかった.
+c: The plain form of ありません is… // ない / あらない / あるない // ある is special.
+## Adjectives and nouns in the plain style ~ Drop です, or use だ
+i: い adjectives only lose です. Nouns and な adjectives need だ.
+t: / い adjective / な adjective and noun
+t: Now / {暑|あつ}い / {暇|ひま}だ
+t: Now, no / {暑|あつ}くない / {暇|ひま}じゃない
+t: Past / {暑|あつ}かった / {暇|ひま}だった
+t: Past, no / {暑|あつ}くなかった / {暇|ひま}じゃなかった
+p: Nouns are the same as な adjectives: {雨|あめ}だ, {雨|あめ}じゃない, {雨|あめ}だった, {雨|あめ}じゃなかった.
+x: おいしいだ。 >> おいしい。 ~ い adjectives never take だ.
+f: い ay walang だ. な at pangngalan ay may だ.
+e: {今日|きょう}は*{寒|さむ}い*。 -- It is cold today.
+e: きのうの{試験|しけん}は*{難|むずか}しくなかった*。 -- Yesterday’s test was not difficult.
+e: {田中|たなか}さんは*{親切|しんせつ}だ*。 -- Tanaka is kind.
+e: きのうは*{休|やす}みだった*。 -- Yesterday was a day off.
+q: The plain form of {静|しず}かでした is… // {静|しず}かだった / {静|しず}かかった / {静|しず}かった // な adjectives take だった.
+c: The plain form of おもしろいです is… // おもしろい / おもしろいだ / おもしろだ // Just drop です.
+## Plain questions ~ Talk with friends
+i: Friends do not use か. They only raise the voice at the end.
+b: コーヒー=coffee / {飲|の}む？=drink? (voice up) -> Want coffee?
+p: Yes is うん and no is ううん. They sound close, so listen to the shape: うん falls, ううん dips and rises.
+p: Drop だ in questions: {暇|ひま}？ and {元気|げんき}？, not {暇|ひま}だ？
+p: Friends also drop は, を and へ: ごはん{食|た}べた？ Keep に, で, と and から.
+x: {明日|あした}{暇|ひま}だ？ >> {明日|あした}{暇|ひま}？ ~ だ disappears in a question.
+f: “Kain ka na?” ay ごはん{食|た}べた？
+e: ごはん*{食|た}べた？* -- Have you eaten?
+e: *うん*、{食|た}べた。 -- Yeah, I did.
+e: {明日|あした}*{暇|ひま}？* *ううん*、{暇|ひま}じゃない。 -- Free tomorrow? No, I am not.
+e: どこ*{行|い}く？* -- Where are you going?
+q: A：コーヒー{飲|の}む？　B：＿＿、{飲|の}む。 // うん / ううん / いいえ // B drinks, so the answer is yes.
+c: A：{元気|げんき}？　B：＿＿。(yes) // うん、{元気|げんき} / うん、{元気|げんき}か / はい、{元気|げんき}だか // Answer うん and drop です.
+## Longer endings in plain style ~ Change only the last part
+i: Patterns like てください and なければなりません also have a plain form. Only the end moves.
+t: Polite / Plain
+t: {食|た}べたいです / {食|た}べたい
+t: {飲|の}んでいます / {飲|の}んでいる
+t: {手伝|てつだ}ってください / {手伝|てつだ}って
+t: {行|い}ってもいいですか / {行|い}ってもいい？
+t: {行|い}かなければなりません / {行|い}かなければならない
+t: {食|た}べたことがあります / {食|た}べたことがある
+p: ～けど is the friendly form of ～が (but).
+f: Hanapin ang huling salita at iyon lang ang palitan.
+e: {今|いま}、{何|なに}して*いる？* -- What are you doing now?
+e: ちょっと*{手伝|てつだ}って*。 -- Help me a bit.
+e: この{料理|りょうり}、{辛|から}い*けど*、おいしい。 -- This dish is spicy, but good.
+e: {日本|にほん}へ{行|い}った*ことがある？* -- Have you been to Japan?
+q: The plain form of {待|ま}ってください is… // {待|ま}って / {待|ま}つ / {待|ま}った // Drop ください.
+c: The plain form of {働|はたら}いています is… // {働|はたら}いている / {働|はたら}く / {働|はたら}いてだ // います becomes いる.

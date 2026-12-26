@@ -10,7 +10,7 @@ export function Settings() {
   const waiting = s.events.filter(e => !e.synced).length
   const text = { off: 'Sync is not set up yet. Your progress is saved on this device only.', 'signed-out': 'Sign in to share progress between your phone and laptop.', syncing: 'Syncing…', synced: `Synced as ${cloudEmail()}.`, waiting: `${waiting} changes are saved here and will sync when you are online.`, 'other-account': 'This device has progress from another account. Sign in with that account.', refused: 'This account is not on the allowed list. Check step 4 in docs/DEPLOY.md.' }[cloud]
   return <div className="simple"><Scene number={4} menu="offline" small title={<h1>Offline and sync</h1>} /><Chat turn="s" top><div className="settings">
-    <section><h2>Offline</h2><p>{{ ready: 'Ready. The app and Lesson 1 open without internet.', saving: 'Saving the app for offline use…', off: 'Offline use starts after you host the app and open it once.' }[offline.state]}</p>
+    <section><h2>Offline</h2><p>{{ ready: 'Ready. The app and every lesson open without internet.', saving: 'Saving the app for offline use…', off: 'Offline use starts after you host the app and open it once.' }[offline.state]}</p>
       {!s.saved && <p className="warn">This browser is not saving progress. Leave private browsing, or free some storage.</p>}
       {kept === false && offline.state !== 'off' && <button type="button" onClick={async () => setKept(await navigator.storage.persist())}>Ask the browser to keep my data</button>}{kept && <p>Your browser will keep this data.</p>}</section>
     <section><h2>Sync</h2><p role="status">{text}</p>

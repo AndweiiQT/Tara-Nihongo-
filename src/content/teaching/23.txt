@@ -1,0 +1,64 @@
+go: Say “when…”, explain how machines work and give directions.
+k: 道右左聞出入見
+r: {道|みち}を{聞|き}きます。 -- I ask the way.
+r: {右|みぎ}へ{行|い}くと、{駅|えき}があります。 -- Go right, and there is a station.
+r: {左|ひだり}に{店|みせ}が{見|み}えます。 -- You can see a shop on the left.
+r: {入口|いりぐち}と{出口|でぐち} -- entrance and exit
+## ～とき、～ ~ When
+i: You connect two sentences by time.
+t: Type / Before とき / Example
+t: Verb / plain form / わからないとき
+t: い adjective / as it is / {眠|ねむ}いとき
+t: な adjective / な / {暇|ひま}なとき
+t: Noun / の / {子|こ}どものとき
+b: わからない=don’t understand / とき=when / {先生|せんせい}に{聞|き}きます=ask the teacher -> When I do not understand, I ask the teacher.
+p: The join is the same as describing a noun, because とき is a noun (“the time”).
+x: {病気|びょうき}とき >> {病気|びょうき}のとき ~ A noun needs の.
+f: “kapag” o “noong”.
+e: {道|みち}を{渡|わた}る*とき*、{車|くるま}に{気|き}をつけます。 -- When I cross the road, I watch out for cars.
+e: {眠|ねむ}い*とき*、コーヒーを{飲|の}みます。 -- When I am sleepy, I drink coffee.
+e: {暇|ひま}な*とき*、{遊|あそ}びに{来|き}てください。 -- Please come and visit when you are free.
+e: {二十歳|はたち}の*とき*、{日本|にほん}へ{行|い}きました。 -- I went to Japan when I was twenty.
+q: {子|こ}ども＿＿とき、{川|かわ}で{泳|およ}ぎました。 // の / な / だ // A noun takes の.
+c: {暇|ひま}＿＿とき、{本|ほん}を{読|よ}みます。 // な / の / だ // A な adjective takes な.
+## V る とき・V た とき ~ Before or after
+i: One small change tells the listener if the first action was finished or not.
+t: Form / Meaning / Example
+t: {行|い}くとき / not there yet / {日本|にほん}へ{行|い}くとき、かばんを{買|か}いました
+t: {行|い}ったとき / already there / {日本|にほん}へ{行|い}ったとき、かばんを{買|か}いました
+p: First sentence: I bought the bag before I arrived, for example in Manila. Second: I bought it in Japan.
+p: Look only at the action before とき. Is it finished when the second action happens? Yes: た. No: る.
+p: Greetings show it well: うちへ{帰|かえ}ったとき「ただいま」, because you are already home.
+f: Tanong: tapos na ba ang una nang mangyari ang ikalawa?
+e: *{寝|ね}るとき*、「おやすみなさい」と{言|い}います。 -- When I go to bed, I say good night. (before sleeping)
+e: {朝|あさ}*{起|お}きたとき*、「おはようございます」と{言|い}います。 -- When I get up, I say good morning. (after)
+e: {国|くに}へ*{帰|かえ}るとき*、お{土産|みやげ}を{買|か}いました。 -- I bought souvenirs when going home. (before arriving)
+q: うちへ＿＿とき、「ただいま」と{言|い}います。 // {帰|かえ}った / {帰|かえ}る / {帰|かえ}って // You are already home.
+c: うちを＿＿とき、「{行|い}ってきます」と{言|い}います。 // {出|で}る / {出|で}た / {出|で}て // You have not left yet.
+## V る と、～ ~ If you do this, it always happens
+i: You explain a machine, or something that happens every time.
+b: このボタンを{押|お}す=press this button / と=then always / お{釣|つ}りが{出|で}ます=change comes out -> Press this button, and change comes out.
+p: Dictionary form + と. The result comes naturally, every time.
+p: The second part cannot be your wish, request or invitation. For those, use たら in lesson 25.
+x: {時間|じかん}があると、{映画|えいが}を{見|み}ませんか。 >> {時間|じかん}があったら、{映画|えいが}を{見|み}ませんか。 ~ No invitation after と.
+f: “Pindutin mo ito at lalabas ang sukli.” Laging ganoon.
+e: これを{回|まわ}す*と*、{音|おと}が{大|おお}きくなります。 -- Turn this, and the sound gets louder.
+e: ここを{触|さわ}る*と*、{水|みず}が{出|で}ます。 -- Touch here, and water comes out.
+e: {春|はる}になる*と*、{桜|さくら}が{咲|さ}きます。 -- When spring comes, the cherry trees bloom.
+q: このつまみを{右|みぎ}へ＿＿と、{暗|くら}くなります。 // {回|まわ}す / {回|まわ}した / {回|まわ}して // Always the dictionary form before と.
+c: Which ending can follow ボタンを{押|お}すと、…? // {切符|きっぷ}が{出|で}ます。 / {待|ま}ってください。 / {飲|の}みませんか。 // Only a natural result can follow と.
+## {道|みち} を・{右|みぎ}へ ~ Give directions
+i: A tourist asks you the way.
+b: {信号|しんごう}を=at the light / {右|みぎ}へ=to the right / {曲|ま}がると=turn, then / {銀行|ぎんこう}があります=there is a bank -> Turn right at the light, and there is a bank.
+p: を also marks the place you move through: {道|みち}を{歩|ある}きます, {橋|はし}を{渡|わた}ります, {角|かど}を{曲|ま}がります.
+t: Say / Meaning
+t: まっすぐ{行|い}きます / go straight
+t: {橋|はし}を{渡|わた}ります / cross the bridge
+t: {二|ふた}つ{目|め}の{角|かど}を{左|ひだり}へ{曲|ま}がります / turn left at the second corner
+p: Count corners with ～{目|め}: {一|ひと}つ{目|め}, {二|ふた}つ{目|め}.
+f: “dumaan sa” ay を, “papunta sa” ay へ.
+e: この{道|みち}*を*まっすぐ{行|い}く*と*、{右|みぎ}に{駅|えき}があります。 -- Go straight along this road, and the station is on the right.
+e: {橋|はし}*を*{渡|わた}っ*て*、{少|すこ}し{歩|ある}く*と*、{左|ひだり}にあります。 -- Cross the bridge, walk a little, and it is on the left.
+e: {二|ふた}つ{目|め}の{交差点|こうさてん}*を*{左|ひだり}*へ*{曲|ま}がってください。 -- Please turn left at the second crossing.
+q: あの{橋|はし}＿＿{渡|わた}ってください。 // を / に / で // The place you pass through takes を.
+c: {信号|しんごう}を{左|ひだり}＿＿{曲|ま}がると、{病院|びょういん}があります。 // へ / を / で // The direction takes へ.

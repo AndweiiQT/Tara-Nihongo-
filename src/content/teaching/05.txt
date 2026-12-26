@@ -1,0 +1,84 @@
+go: Say where you go, how, with whom and when, and read dates.
+k: 行来月日友人車
+r: {友達|ともだち}と{日本|にほん}へ{行|い}きます。 -- I go to Japan with a friend.
+r: {三月|さんがつ}{三日|みっか}に{来|き}ました。 -- I came on March 3.
+r: {車|くるま}で{行|い}きます。 -- I go by car.
+r: {会社|かいしゃ}の{人|ひと}と{行|い}きます。 -- I go with people from work.
+## {場所|ばしょ} へ {行|い}きます ~ Go to a place
+i: You tell someone where you are going.
+b: わたしは=topic / {銀行|ぎんこう}=place / へ=to / {行|い}きます=go -> I go to the bank.
+p: へ shows direction. It is written へ but you say e.
+p: {行|い}きます is to move away from here. {来|き}ます is to move to here. {帰|かえ}ります is to return to your own place: home or country.
+x: うちへ{行|い}きます。 >> うちへ{帰|かえ}ります。 ~ To your own home, use {帰|かえ}ります.
+f: punta, dating, uwi: {行|い}きます, {来|き}ます, {帰|かえ}ります.
+e: {明日|あした}{京都|きょうと}*へ*{行|い}きます。 -- I will go to Kyoto tomorrow.
+e: {去年|きょねん}{日本|にほん}*へ*{来|き}ました。 -- I came to Japan last year.
+e: {六時|ろくじ}にうち*へ*{帰|かえ}ります。 -- I go home at six.
+e: *どこへ*{行|い}きますか。 -- Where are you going?
+q: わたしは{病院|びょういん}＿＿{行|い}きます。 // へ / を / と // The place you go to takes へ.
+c: {仕事|しごと}が{終|お}わりました。うちへ＿＿。 // {帰|かえ}ります / {行|い}きます / {来|き}ます // Going back to your own home is {帰|かえ}ります.
+## どこへも {行|い}きません ~ Go nowhere
+i: You stayed home all weekend.
+b: どこへ=where / も=even / {行|い}きません=do not go -> I do not go anywhere.
+p: Question word + も + a negative verb means “not at all”. The verb must be negative.
+p: You can drop へ and say どこも{行|い}きません. You will meet more later: {何|なに}も (nothing), だれも (nobody).
+x: どこへも{行|い}きます。 >> どこへも{行|い}きません。 ~ With も after a question word, the verb is negative here.
+f: “Wala akong pupuntahan.”
+e: きのう*どこへも*{行|い}き*ませんでした*。 -- I did not go anywhere yesterday.
+e: {日曜日|にちようび}は*どこも*{行|い}き*ません*。 -- I go nowhere on Sunday.
+q: きのうどこへも＿＿。 // {行|い}きませんでした / {行|い}きました / {行|い}きます // どこへも goes with a negative verb.
+c: {明日|あした}はどこ＿＿{行|い}きません。うちで{休|やす}みます。 // も / を / が // Question word + も + negative means “nowhere”.
+## {乗|の}り{物|もの} で ~ How you travel
+i: You say how you get to work.
+b: {電車|でんしゃ}=vehicle / で=by / {会社|かいしゃ}へ=to the office / {行|い}きます=go -> I go to the office by train.
+p: で shows the tool or way you use. Here it is the vehicle.
+p: Walking is different: use {歩|ある}いて, with no で.
+p: Ask with 何で (なんで or なにで).
+x: {歩|ある}いてで{行|い}きます。 >> {歩|ある}いて{行|い}きます。 ~ {歩|ある}いて never takes で.
+f: “sakay ng tren” ay {電車|でんしゃ}で. “Lakad lang” ay {歩|ある}いて.
+e: バス*で*{学校|がっこう}へ{行|い}きます。 -- I go to school by bus.
+e: *{歩|ある}いて*{駅|えき}へ{行|い}きます。 -- I walk to the station.
+e: *{何|なん}で*{大阪|おおさか}へ{行|い}きますか。{新幹線|しんかんせん}*で*{行|い}きます。 -- How will you go to Osaka? By Shinkansen.
+q: タクシー＿＿{病院|びょういん}へ{行|い}きました。 // で / を / と // The vehicle takes で.
+c: {駅|えき}へ＿＿{行|い}きます。 // {歩|ある}いて / {歩|ある}いてで / {歩|ある}くで // {歩|ある}いて stands alone.
+## {人|ひと} と ~ With someone
+i: You say who goes with you.
+b: {家族|かぞく}=person / と=with / {日本|にほん}へ=to Japan / {行|い}きます=go -> I go to Japan with my family.
+p: と comes after the person. Alone is {一人|ひとり}で, with no と.
+p: Ask with だれと.
+f: “kasama si Ana” ay アナさんと.
+e: {友達|ともだち}*と*デパートへ{行|い}きます。 -- I go to the department store with a friend.
+e: *{一人|ひとり}で*{東京|とうきょう}へ{来|き}ました。 -- I came to Tokyo alone.
+e: *だれと*{京都|きょうと}へ{行|い}きますか。{会社|かいしゃ}の{人|ひと}*と*{行|い}きます。 -- Who will you go to Kyoto with? With people from work.
+q: {彼女|かのじょ}＿＿{美術館|びじゅつかん}へ{行|い}きました。 // と / で / へ // The person you go with takes と.
+c: A：だれと{来|き}ましたか。　B：＿＿{来|き}ました。 // {一人|ひとり}で / {一人|ひとり}と / {一人|ひとり}へ // Alone is {一人|ひとり}で.
+## いつ・{何月何日|なんがつなんにち} ~ Say when
+i: You ask someone’s birthday or trip date.
+b: {三月|さんがつ}=month / {三日|みっか}=day / に=on / {行|い}きます=go -> I go on March 3.
+p: Months are number + {月|がつ}. Careful: 4 しがつ, 7 しちがつ, 9 くがつ.
+p: The first ten days have their own names.
+t: Date / Reading / Date / Reading
+t: 1日 / ついたち / 6日 / むいか
+t: 2日 / ふつか / 7日 / なのか
+t: 3日 / みっか / 8日 / ようか
+t: 4日 / よっか / 9日 / ここのか
+t: 5日 / いつか / 10日 / とおか
+t: 14日 / じゅうよっか / 20日 / はつか
+p: いつ (when) takes no に. A date takes に. {来週|らいしゅう} and {来月|らいげつ} do not.
+f: Kabisaduhin ang 1 hanggang 10, 14, 20 at 24. Ang iba ay numero + にち.
+e: *いつ*{日本|にほん}へ{行|い}きますか。 -- When will you go to Japan?
+e: *{一月|いちがつ}{二日|ふつか}に*{行|い}きます。 -- I go on January 2.
+e: *{来週|らいしゅう}*{行|い}きます。 -- I go next week.
+e: {誕生日|たんじょうび}は*{何月何日|なんがつなんにち}*ですか。*{九月|くがつ}{二十日|はつか}*です。 -- When is your birthday? September 20.
+q: How do you read 8日? // ようか / よっか / はちにち // 8日 is ようか and 4日 is よっか.
+c: ＿＿{国|くに}へ{帰|かえ}ります。 // {来月|らいげつ} / {来月|らいげつ}に / {来月|らいげつ}で // {来月|らいげつ} takes no particle.
+## そうですね・～ですよ ~ Small words that change the feeling
+i: You agree with someone or tell them something new.
+p: ね asks for or gives agreement, like “right?”. よ tells something the listener does not know yet.
+p: If a train announcement or a stranger helps you, そうですか with a falling voice means “I see”.
+f: ね ay “ano” o “di ba”, よ ay “ah” o “e” sa “Dito e.”
+e: {明日|あした}は{日曜日|にちようび}です*ね*。 -- Tomorrow is Sunday, isn’t it?
+e: そうです*ね*。 -- That is right.
+e: このバスは{京都|きょうと}へ{行|い}きますか。いいえ、{行|い}きません。{次|つぎ}のバスです*よ*。 -- Does this bus go to Kyoto? No. It is the next one.
+q: Your friend takes the wrong bus. You tell them: {違|ちが}います＿＿。 // よ / か / も // You give new information, so use よ.
+c: You both know it is Friday. {今日|きょう}は{金曜日|きんようび}です＿＿。 // ね / を / と // Shared information takes ね.

@@ -1,0 +1,78 @@
+go: Explain and ask for explanations with んです, make polite requests and ask for advice.
+k: 京都府住暗所白花特別太細好
+r: {京都府|きょうとふ}に{住|す}んでいます。 -- I live in Kyoto Prefecture.
+r: {暗|くら}い{所|ところ}で{読|よ}まないでください。 -- Please do not read in a dark place.
+r: {白|しろ}い{花|はな}が{好|す}きです。 -- I like white flowers.
+r: この{線|せん}は{細|ほそ}いですが、その{線|せん}は{太|ふと}いです。 -- This line is thin, but that line is thick.
+r: {今日|きょう}は{特別|とくべつ}な{日|ひ}です。 -- Today is a special day.
+## ～んですか ~ Ask about what you see
+i: You see something and want the story behind it. Your friend is holding a suitcase: “Oh, are you going on a trip?”
+b: {旅行|りょこう}に{行|い}く=plain form / んですか=is it that…? -> Oh, are you going on a trip?
+p: {行|い}きますか is a plain yes or no question. {行|い}くんですか shows you noticed something and are interested.
+t: Type / Before んです
+t: Verb / {行|い}く, {行|い}かない, {行|い}った, {行|い}かなかった
+t: い adjective / {痛|いた}い, {痛|いた}くない, {痛|いた}かった
+t: な adjective / {暇|ひま}な, {暇|ひま}じゃない, {暇|ひま}だった
+t: Noun / {病気|びょうき}な, {病気|びょうき}じゃない, {病気|びょうき}だった
+p: Only one surprise: nouns and な adjectives take な, not だ.
+x: {病気|びょうき}だんですか。 >> {病気|びょうき}なんですか。 ~ だ changes to な before んです.
+f: “Ay, magbabakasyon ka pala?” May “pala” na pakiramdam.
+e: {雨|あめ}が{降|ふ}っている*んですか*。 -- Oh, is it raining? (you see a wet umbrella)
+e: もう{帰|かえ}る*んですか*。 -- Oh, are you going home already?
+e: この{歌|うた}が{好|す}き*なんですか*。 -- Oh, you like this song?
+e: いいかばんですね。どこで{買|か}った*んですか*。 -- Nice bag. Where did you buy it?
+q: かぜ＿＿んですか。 // な / だ / の // A noun takes な before んです.
+c: おもしろい{写真|しゃしん}ですね。だれが＿＿んですか。 // {撮|と}った / {撮|と}りました / {撮|と}って // Use the plain form before んです.
+## どうしたんですか・～んです ~ Explain the reason
+i: Someone looks worried and asks what happened. You explain.
+b: {財布|さいふ}を=wallet / なくした=lost (plain) / んです=the reason is -> It’s that I lost my wallet.
+p: どうしたんですか asks “What happened?”. Answer with ～んです to give the background.
+p: どうして～んですか asks why. The answer also ends in んです, and it is softer than ～から.
+f: “Kasi nawala ko ang wallet ko, e.”
+e: *どうしたんですか*。{頭|あたま}が{痛|いた}い*んです*。 -- What’s wrong? I have a headache.
+e: *どうして*{遅|おく}れた*んですか*。バスが{来|こ}なかった*んです*。 -- Why were you late? The bus did not come.
+e: どうして{引|ひ}っ{越|こ}しする*んですか*。{今|いま}の{部屋|へや}は{狭|せま}い*んです*。 -- Why are you moving? My room now is small.
+q: A：どうしたんですか。　B：かぎを＿＿んです。 // なくした / なくしました / なくして // Plain form + んです.
+c: A：どうして{食|た}べないんですか。　B：おなかが＿＿んです。 // {痛|いた}い / {痛|いた}いだ / {痛|いた}いな // い adjectives stay as they are.
+## ～ません。～んです。 ~ Refuse with a soft reason
+i: You say no, then give the reason so you do not sound cold.
+b: {行|い}きません=I won’t go / {用事|ようじ}が=something to do / あるんです=is the reason -> I am not going. I have something to do.
+p: ～んです only explains. Do not use it to state a simple fact with no question behind it.
+x: わたしはアナなんです。 (first meeting) >> わたしはアナです。 ~ Nobody asked for a reason, so use です.
+f: “Hindi ako iinom. Nagmamaneho kasi ako.”
+e: お{酒|さけ}は{飲|の}みません。{車|くるま}で{来|き}た*んです*。 -- I will not drink. I came by car.
+e: {今日|きょう}は{早|はや}く{帰|かえ}ります。{妻|つま}の{誕生日|たんじょうび}*なんです*。 -- I will go home early today. It is my wife’s birthday.
+e: {会議|かいぎ}に{出|で}ません。{出張|しゅっちょう}*なんです*。 -- I will not attend the meeting. I have a business trip.
+q: {明日|あした}は{行|い}きません。{約束|やくそく}が＿＿。 // あるんです / あるだんです / ありんです // Plain form + んです.
+c: {今日|きょう}は{休|やす}みます。{熱|ねつ}が＿＿。 // あるんです / あったです / ありますんです // The plain form of あります is ある.
+## ～んですが、V て いただけませんか ~ A very polite request
+i: You ask your boss or teacher for a favor. First give the situation, then ask.
+b: {日本語|にほんご}で{手紙|てがみ}を{書|か}いたんですが=I wrote a letter in Japanese, and… / {見|み}て=look / いただけませんか=could you please? -> I wrote a letter in Japanese. Could you please look at it?
+p: んですが opens the topic softly. The が here is not “but”. It is a bridge.
+t: How polite / Request
+t: Friends / {見|み}て
+t: Normal / {見|み}てください
+t: Very polite / {見|み}ていただけませんか
+x: {見|み}ていただきませんか。 >> {見|み}ていただけませんか。 ~ It is いただけ, not いただき.
+f: “Kung puwede po sana…”
+e: パソコンの{使|つか}い{方|かた}がわからない*んですが*、{教|おし}え*ていただけませんか*。 -- I do not know how to use the computer. Could you please teach me?
+e: {京都|きょうと}へ{行|い}く*んですが*、いいホテルを{紹介|しょうかい}し*ていただけませんか*。 -- I am going to Kyoto. Could you recommend a good hotel?
+e: すみませんが、{写真|しゃしん}を{撮|と}っ*ていただけませんか*。 -- Excuse me, could you please take a photo?
+q: この{漢字|かんじ}の{読|よ}み{方|かた}がわからないんですが、＿＿いただけませんか。 // {教|おし}えて / {教|おし}え / {教|おし}えた // て form + いただけませんか.
+c: Which one is best for your teacher? // {作文|さくぶん}を{見|み}ていただけませんか。 / {作文|さくぶん}を{見|み}て。 / {作文|さくぶん}を{見|み}る？ // いただけませんか is the most polite.
+## ～んですが、～たら いいですか ~ Ask for advice
+i: You explain your problem, then ask what to do.
+b: {切符|きっぷ}をなくしたんですが=I lost my ticket / どうしたら=what if I do / いいですか=is good? -> I lost my ticket. What should I do?
+p: Situation + んですが + question word + たらいいですか.
+t: Question word / Example
+t: どう / どうしたらいいですか
+t: どこで / どこで{買|か}ったらいいですか
+t: いつ / いつ{行|い}ったらいいですか
+t: だれに / だれに{聞|き}いたらいいですか
+p: To give advice, answer ～たらいいですよ.
+f: “Ano po ba ang magandang gawin?”
+e: {日本語|にほんご}が{上手|じょうず}になりたい*んですが*、どうし*たらいいですか*。 -- I want to be good at Japanese. What should I do?
+e: {毎日|まいにち}{日本語|にほんご}で{話|はな}し*たらいいですよ*。 -- You should speak Japanese every day.
+e: {市役所|しやくしょ}へ{行|い}きたい*んですが*、どのバスに{乗|の}っ*たらいいですか*。 -- I want to go to city hall. Which bus should I take?
+q: {電話番号|でんわばんごう}がわからないんですが、どうやって＿＿いいですか。 // {調|しら}べたら / {調|しら}べるなら / {調|しら}べても // Advice is たらいいですか.
+c: A：いつ{花|はな}を{見|み}に{行|い}ったらいいですか。　B：{四月|しがつ}に＿＿いいですよ。 // {行|い}ったら / {行|い}くと / {行|い}っても // Give advice with たらいいですよ.

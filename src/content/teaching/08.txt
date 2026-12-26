@@ -1,0 +1,93 @@
+go: Describe people, places and things, and say how something is.
+k: 大小高安新古八万円上半分
+r: この{車|くるま}は{新|あたら}しいです。 -- This car is new.
+r: {高|たか}い{山|やま}です。 -- It is a high mountain.
+r: {八万円|はちまんえん}は{高|たか}いです。 -- 80,000 yen is expensive.
+r: {大|おお}きい{町|まち}です。{小|ちい}さい{町|まち}です。 -- It is a big town. It is a small town.
+r: {古|ふる}い{本|ほん}は{安|やす}いです。 -- Old books are cheap.
+r: {山|やま}の{上|うえ} -- the top of the mountain
+r: {半分|はんぶん}ください。 -- Half, please.
+## い adjectives and な adjectives ~ Two families
+i: Before you describe anything, you need to know which family the word is in. This decides every form.
+p: い adjectives end in い: {大|おお}きい, {高|たか}い, おいしい.
+p: な adjectives need な before a noun: {静|しず}かな, {元気|げんき}な, {便利|べんり}な.
+t: い adjective / な adjective
+t: {大|おお}きい big / {静|しず}か quiet
+t: {新|あたら}しい new / {元気|げんき} healthy
+t: おいしい tasty / {便利|べんり} useful
+t: {忙|いそが}しい busy / {親切|しんせつ} kind
+p: きれい and {有名|ゆうめい} look like い adjectives, but they are な adjectives. Remember these two.
+x: きれい{花|はな} >> きれいな{花|はな} ~ きれい ends in い, but it is a な adjective.
+f: Walang ganitong dalawang grupo sa Tagalog, kaya isaulo ang な kasama ng salita: “kirei-na”.
+e: *{大|おお}きい*{町|まち}です。 -- It is a big town.
+e: *{静|しず}かな*{町|まち}です。 -- It is a quiet town.
+e: *きれいな*{花|はな}です。 -- It is a pretty flower.
+q: Which one is a な adjective? // きれい / おいしい / {新|あたら}しい // きれい is a な adjective even though it ends in い.
+c: Which one is an い adjective? // {忙|いそが}しい / {有名|ゆうめい} / {便利|べんり} // {忙|いそが}しい ends in a real い.
+## N は [adj] です ~ Say how it is
+i: You describe a thing after its name.
+b: この{本|ほん}=thing / は=topic marker / おもしろい=how it is / です=polite ending -> This book is interesting.
+p: Before です, い adjectives keep い. な adjectives drop な.
+x: {町|まち}は{静|しず}かなです。 >> {町|まち}は{静|しず}かです。 ~ な disappears before です.
+f: “Maganda ang bayan” ay {町|まち}はきれいです.
+e: {富士山|ふじさん}は*{高|たか}いです*。 -- Mount Fuji is high.
+e: {田中|たなか}さんは*{親切|しんせつ}です*。 -- Tanaka is kind.
+e: この{辞書|じしょ}は*{便利|べんり}です*。 -- This dictionary is useful.
+e: {今日|きょう}は*{寒|さむ}いです*ね。 -- It is cold today, isn’t it?
+q: リーさんは＿＿です。 // {元気|げんき} / {元気|げんき}な / {元気|げんき}い // な drops before です.
+c: {仕事|しごと}は＿＿です。 // {忙|いそが}しい / {忙|いそが}しいな / {忙|いそが}しく // An い adjective keeps い before です.
+## くないです・じゃありません ~ Say it is not
+i: You want to say “not expensive” or “not quiet”. Each family has its own way.
+t: Family / Yes / No
+t: い / {高|たか}いです / {高|たか}くないです
+t: い / おいしいです / おいしくないです
+t: Special / いいです / よくないです
+t: な / {静|しず}かです / {静|しず}かじゃありません
+p: い adjectives: change the last い to くない, then です.
+p: な adjectives: same as nouns, じゃありません.
+p: いい is special. Every form comes from よい.
+x: いくないです。 >> よくないです。 ~ いい changes to よくない.
+f: Ang い ang nagbabago, hindi ang です.
+e: この{靴|くつ}は*{高|たか}くないです*。 -- These shoes are not expensive.
+e: {今日|きょう}は*{忙|いそが}しくないです*。 -- I am not busy today.
+e: この{町|まち}は*にぎやかじゃありません*。 -- This town is not lively.
+e: {天気|てんき}は*よくないです*。 -- The weather is not good.
+q: このカレーは＿＿。 // おいしくないです / おいしいじゃありません / おいしいくないです // い changes to くない.
+c: この{部屋|へや}は＿＿。 // きれいじゃありません / きれくないです / きれいくないです // きれい is a な adjective.
+## [adj] N です ~ Put the adjective before the noun
+i: You say “a high mountain” or “a famous person” in one phrase.
+b: {富士山|ふじさん}は=topic / {高|たか}い=adjective / {山|やま}=noun / です=polite ending -> Mount Fuji is a high mountain.
+p: い adjectives go straight before the noun. な adjectives need な.
+x: {有名|ゆうめい}{町|まち}です。 >> {有名|ゆうめい}な{町|まち}です。 ~ Put な between a な adjective and the noun.
+f: Parang “mataas na bundok”: ang な ay parang “na”, pero para lang sa な group.
+e: きのう*おもしろい*{映画|えいが}を{見|み}ました。 -- I watched an interesting film yesterday.
+e: {京都|きょうと}は*{有名|ゆうめい}な*{町|まち}です。 -- Kyoto is a famous city.
+e: *{新|あたら}しい*カメラを{買|か}いました。 -- I bought a new camera.
+e: あの*{親切|しんせつ}な*{人|ひと}はだれですか。 -- Who is that kind person?
+q: さくら{大学|だいがく}は＿＿{大学|だいがく}です。 // {有名|ゆうめい}な / {有名|ゆうめい} / {有名|ゆうめい}の // な goes before the noun.
+c: ＿＿{靴|くつ}を{買|か}いました。 // {黒|くろ}い / {黒|くろ}いな / {黒|くろ}な // An い adjective goes straight before the noun.
+## とても・あまり ~ Very, and not very
+i: You want to say how much.
+p: とても goes with a positive ending. あまり goes with a negative ending.
+t: Word / Ending / Meaning
+t: とても / {高|たか}いです / very expensive
+t: あまり / {高|たか}くないです / not very expensive
+x: あまり{高|たか}いです。 >> あまり{高|たか}くないです。 ~ あまり needs a negative ending.
+f: あまり ay “hindi masyado”: laging may “hindi” sa dulo.
+e: {日本|にほん}の{夏|なつ}は*とても*{暑|あつ}いです。 -- Summer in Japan is very hot.
+e: この{本|ほん}は*あまり*おもしろく*ない*です。 -- This book is not very interesting.
+e: わたしの{町|まち}は*あまり*{静|しず}か*じゃありません*。 -- My town is not very quiet.
+q: この{辞書|じしょ}は＿＿よくないです。 // あまり / とても / そして // The ending is negative.
+c: {富士山|ふじさん}は＿＿きれいです。 // とても / あまり / まだ // The ending is positive.
+## どうですか・どんな N ですか ~ Ask for an opinion or a description
+i: A teacher asks how life in Japan is, or what kind of town you live in.
+b: {日本|にほん}の{生活|せいかつ}=thing / は=topic marker / どう=how / ですか=question -> How is life in Japan?
+p: どうですか asks for your impression. どんな + noun asks what kind.
+p: Join two points with そして if both are good or both are bad. Use が (“but”) if they are opposite.
+f: “Kumusta ang trabaho?” ay {仕事|しごと}はどうですか.
+e: {日本語|にほんご}の{勉強|べんきょう}は*どうですか*。 -- How are your Japanese studies?
+e: {難|むずか}しいです*が*、おもしろいです。 -- They are difficult, but interesting.
+e: {奈良|なら}は*どんな*{町|まち}ですか。 -- What kind of town is Nara?
+e: {古|ふる}い{町|まち}です。*そして*、とても{静|しず}かです。 -- It is an old town. And it is very quiet.
+q: A：＿＿ところですか。　B：にぎやかなところです。 // どんな / どう / どこ // A noun follows, so use どんな.
+c: {仕事|しごと}は{忙|いそが}しいです＿＿、{楽|たの}しいです。 // が / そして / と // Busy and fun are opposite points, so use が.

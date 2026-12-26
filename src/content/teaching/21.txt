@@ -1,0 +1,76 @@
+go: Say what you think, report what someone said and check that others agree.
+k: 日本語話言人
+r: {日本語|にほんご}は{話|はな}すことができます。 -- I can speak Japanese.
+r: {先生|せんせい}は{何|なん}と{言|い}いましたか。 -- What did the teacher say?
+r: いい{人|ひと}だと{思|おも}います。 -- I think that is a good person.
+## [plain] と {思|おも}います (guess) ~ I think it will
+i: You are not sure, so you give a guess.
+b: {明日|あした}=tomorrow / {雨|あめ}が{降|ふ}る=plain sentence / と=quote marker / {思|おも}います=I think -> I think it will rain tomorrow.
+p: Put a whole plain sentence before と. This is why you learned lesson 20.
+t: Type / Before と{思|おも}います
+t: Verb / {来|く}る, {来|こ}ない, {来|き}た
+t: い adjective / {高|たか}い, {高|たか}くない
+t: な adjective / {便利|べんり}だ
+t: Noun / {休|やす}みだ
+p: For “I don’t think it will rain”, make the inside negative: {降|ふ}らないと{思|おも}います.
+p: たぶん is “maybe” and きっと is “surely”. They match your guess.
+x: {便利|べんり}と{思|おも}います。 >> {便利|べんり}だと{思|おも}います。 ~ Nouns and な adjectives need だ.
+f: “Sa tingin ko…” ay nasa dulo: …と{思|おも}います.
+e: {田中|たなか}さんはもう{帰|かえ}った*と{思|おも}います*。 -- I think Tanaka has already gone home.
+e: たぶんアナさんは{来|こ}ない*と{思|おも}います*。 -- I think maybe Ana will not come.
+e: きっとフィリピンが{勝|か}つ*と{思|おも}います*。 -- I am sure the Philippines will win.
+e: あの{人|ひと}は{先生|せんせい}*だと{思|おも}います*。 -- I think that person is a teacher.
+q: {明日|あした}は{休|やす}み＿＿{思|おも}います。 // だと / と / で // A noun needs だ before と.
+c: リーさんはたぶん＿＿と{思|おも}います。(won’t come) // {来|こ}ない / {来|き}ません / {来|こ}なくて // Use the plain form before と.
+## [plain] と {思|おも}います (opinion) ~ Give and ask an opinion
+i: Someone asks what you think about a topic.
+b: {日本|にほん}のアニメについて=about anime / どう=how / {思|おも}いますか=think? -> What do you think about Japanese anime?
+p: Ask with ～についてどう{思|おも}いますか. There is no と after どう.
+p: Agree: わたしもそう{思|おも}います. Disagree: わたしはそう{思|おも}いません.
+x: どうと{思|おも}いますか。 >> どう{思|おも}いますか。 ~ どう goes straight to {思|おも}います.
+f: “Ano ang tingin mo sa…?”
+e: {日本|にほん}の{交通|こうつう}*についてどう{思|おも}いますか*。 -- What do you think about transport in Japan?
+e: {便利|べんり}です*が*、{高|たか}い*と{思|おも}います*。 -- I think it is useful, but expensive.
+e: *わたしもそう{思|おも}います*。 -- I think so too.
+e: {漢字|かんじ}は{難|むずか}しいですが、おもしろい*と{思|おも}います*。 -- I think kanji are difficult, but interesting.
+q: {新|あたら}しい{空港|くうこう}＿＿どう{思|おも}いますか。 // について / にとって / を // “About” is について.
+c: A：{物価|ぶっか}が{高|たか}いと{思|おも}います。　B：わたしも＿＿。 // そう{思|おも}います / そうと{思|おも}います / どう{思|おも}います // “I think so too” has no と.
+## 「～」と・[plain] と {言|い}いました ~ Report what someone said
+i: You pass on a message or explain what people say in a situation.
+t: Way / Example
+t: Exact words 「 」 / 「{明日|あした}{休|やす}みます」と{言|い}いました
+t: Content, plain form / {明日|あした}{休|やす}むと{言|い}いました
+b: {田中|たなか}さんは=speaker / {明日|あした}{休|やす}む=plain content / と=quote marker / {言|い}いました=said -> Tanaka said he will be off tomorrow.
+p: The time inside does not move. Say what the person said then: {行|い}くと{言|い}いました is “said he would go”.
+p: Greetings use the exact words: {寝|ね}るまえに「おやすみなさい」と{言|い}います.
+f: “Sabi niya…” ay …と{言|い}いました.
+e: {食|た}べるまえに「いただきます」*と{言|い}います*。 -- Before eating we say “itadakimasu”.
+e: アナさんは{来週|らいしゅう}{国|くに}へ{帰|かえ}る*と{言|い}いました*。 -- Ana said she would go home next week.
+e: {部長|ぶちょう}は{会議|かいぎ}で{何|なん}*と{言|い}いましたか*。 -- What did the manager say at the meeting?
+q: リーさんは{頭|あたま}が{痛|いた}い＿＿{言|い}いました。 // と / を / が // と marks what was said.
+c: {先生|せんせい}は{試験|しけん}は＿＿と{言|い}いました。 // {簡単|かんたん}だ / {簡単|かんたん}な / {簡単|かんたん}で // Inside the quote, な adjectives take だ.
+## ～でしょう？ ~ Right?
+i: You believe it is true and want the listener to agree.
+b: {疲|つか}れた=plain form / でしょう？=right? (voice up) -> You are tired, right?
+p: Plain form + でしょう？. Nouns and な adjectives go on directly, with no だ.
+p: It sounds friendly. Do not use it to your boss about something they know better.
+x: {明日|あした}は{休|やす}みだでしょう？ >> {明日|あした}は{休|やす}みでしょう？ ~ No だ before でしょう.
+f: “di ba?” o “’no?”
+e: {日本|にほん}の{夏|なつ}は{暑|あつ}い*でしょう？* -- Summer in Japan is hot, right?
+e: {明日|あした}パーティーに{行|い}く*でしょう？* -- You are going to the party tomorrow, right?
+e: このケーキ、おいしかった*でしょう？*ええ、とても。 -- This cake was good, right? Yes, very.
+q: {京都|きょうと}はきれい＿＿？ // でしょう / だでしょう / なでしょう // No だ or な before でしょう.
+c: きのう{忙|いそが}し＿＿でしょう？ // かった / いでした / いだった // Use the plain past.
+## {場所|ばしょ} で N が あります ~ Events happen with で
+i: A festival, meeting, game or concert “is” in a place. This あります means “takes place”.
+b: {京都|きょうと}=place / で=at / お{祭|まつ}りが=event / あります=takes place -> There is a festival in Kyoto.
+t: Kind / Particle / Example
+t: Thing exists / に / {駅|えき}に{銀行|ぎんこう}があります
+t: Event happens / で / {駅|えき}でコンサートがあります
+p: For an occasion, also use で: {会議|かいぎ}で, “at the meeting”. ～でも means “… or something”: コーヒーでも{飲|の}みませんか.
+f: Bagay ay に, pangyayari ay で.
+e: {大阪|おおさか}*で*サッカーの{試合|しあい}*があります*。 -- There is a soccer game in Osaka.
+e: {三階|さんがい}*で*{会議|かいぎ}*がありました*。 -- There was a meeting on the third floor.
+e: ちょっとビール*でも*{飲|の}みませんか。 -- Shall we have a beer or something?
+q: {明日|あした}あおぞら{電気|でんき}＿＿パーティーがあります。 // で / に / へ // An event takes で.
+c: {会議室|かいぎしつ}＿＿{新|あたら}しいテレビがあります。 // に / で / を // A thing takes に.

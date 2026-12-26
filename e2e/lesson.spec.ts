@@ -22,7 +22,7 @@ async function quizAnswer(p: Page, wrong: boolean) {
 
 for (const [width, height] of [[360, 740], [412, 915], [1280, 900]] as const) test(`Lesson 1 from first word to stamp at ${width}x${height}`, async ({ page: p }) => {
   const errors: string[] = []; p.on('pageerror', e => errors.push(String(e))); p.on('console', m => { if (m.type() === 'error') errors.push(m.text()) })
-  await p.setViewportSize({ width, height }); await p.goto('/'); await expect(p.getByRole('heading', { level: 1 })).toContainText('Lesson 1'); await fits(p); await shot(p, '01-today')
+  await p.setViewportSize({ width, height }); await p.goto('/#today'); await expect(p.getByRole('heading', { level: 1 })).toContainText('Lesson 1'); await fits(p); await shot(p, '01-today')
   if (width < 800) { await button(p, 'Open menu').click(); await shot(p, '02-menu'); await p.keyboard.press('Escape') }
   await button(p, /Start Lesson 1/).click(); await expect(p.locator('.word-list li')).toHaveCount(40); await shot(p, '03-list'); await fits(p); await button(p, 'Start flashcards').click()
   for (let i = 0; i < 43; i++) { await button(p, 'Show meaning').click(); if (!i) { await shot(p, '04-card'); await fits(p) } await button(p, i < 3 ? 'Not yet' : 'I know it').click() }
@@ -35,7 +35,9 @@ for (const [width, height] of [[360, 740], [412, 915], [1280, 900]] as const) te
   expect(n).toBeGreaterThanOrEqual(42)
   while (await button(p, 'Show the answer').count()) { await button(p, 'Show the answer').click(); await shot(p, '07-recall'); await button(p, 'I said it').click() }
   await shot(p, '08-vocab-done'); await button(p, 'Next: lesson').click()
-  for (let i = 0; i < 6; i++) { await shot(p, `09-point${i + 1}`); await fits(p); await button(p, i < 5 ? 'Next point' : 'Summary').last().click() }
+  await expect(p.locator('.point-list li')).toHaveCount(6); await shot(p, '09-start'); await button(p, 'Start with point 1').click()
+  for (let i = 0; i < 6; i++) { await shot(p, `09-point${i + 1}`); await fits(p); await button(p, 'See examples').click(); await expect(p.locator('.examples li').first()).toBeVisible(); await p.locator('.try .options button').first().click(); await expect(p.locator('.try .tara')).toBeVisible(); await fits(p); await shot(p, `09-point${i + 1}-ex`); await button(p, i < 5 ? 'Next point' : 'Kanji').last().click() }
+  await expect(p.locator('.reads li')).toHaveCount(3); await p.locator('.kanji-row button').first().click(); await p.locator('.reads button').first().click(); await shot(p, '09-kanji'); await fits(p); await button(p, 'Summary').last().click()
   await shot(p, '10-summary'); await button(p, 'Start the ticket check').click()
   for (let i = 0, wrong = true; await p.locator('.options').count(); i++) {
     const ask = (await noRuby(p.locator('.them').last()))[0], q = lesson.lesson.ticketCheck.find(q => plain(q.prompt) === ask)!, all = p.locator('.options button'), at = (await noRuby(all)).indexOf(plain(q.answer))
@@ -53,12 +55,12 @@ for (const [width, height] of [[360, 740], [412, 915], [1280, 900]] as const) te
     await all.nth((await noRuby(all)).indexOf(right)).click(); if (!i) await shot(p, '16-listen'); await button(p, i + 1 < lesson.listening[0].questions.length ? 'Next question' : 'Finish this clip').click()
   }
   await button(p, 'Get your stamp').click(); await expect(p.getByRole('img', { name: 'Lesson stamp' })).toBeVisible(); await p.waitForTimeout(400); await shot(p, '17-stamp'); await fits(p)
-  for (const h of ['today', 'route', 'mistakes', 'listening', 'listening-4', 'kanji', 'kanji-quiz', 'offline']) { await p.goto('/#' + h); await p.waitForTimeout(150); await fits(p); await shot(p, '20-' + h.replace('/', '-')) }
+  for (const h of ['home', 'today', 'route', 'mistakes', 'listening', 'listening-4', 'listening-4-2', 'kanji', 'kanji-set-5', 'kanji-quiz', 'kanji-290', 'kanji-290-write', 'offline']) { await p.goto('/#' + h); await p.waitForTimeout(150); await fits(p); await shot(p, '20-' + h.replace('/', '-')) }
   expect(errors).toEqual([])
 })
 
 test('Works offline after one visit and keeps progress', async ({ page: p, context }) => {
-  await p.goto('/'); await p.evaluate(() => navigator.serviceWorker.ready); await p.waitForTimeout(1500); await p.reload()
+  await p.goto('/#today'); await p.evaluate(() => navigator.serviceWorker.ready); await p.waitForTimeout(1500); await p.reload()
   await button(p, /Start Lesson 1/).click(); await button(p, 'Start flashcards').click(); await button(p, 'Show meaning').click(); await button(p, 'I know it').click(); await context.setOffline(true); await p.reload()
   await expect(p.getByText('1 of 40 known')).toBeVisible()
   const sound = await p.evaluate(async f => { const a = new Audio(f); return new Promise(r => { a.oncanplaythrough = () => r('ok'); a.onerror = () => r('failed'); a.load() }) }, `/audio/lesson-01/${lesson.vocabulary[3].audio}`); expect(sound).toBe('ok')
@@ -82,10 +84,25 @@ test('Keeps the last answer even if the app closes right after a tap', async ({ 
 test('Moves between lessons in any order', async ({ page: p }) => {
   for (const [w, h] of [[360, 740], [1280, 800]] as const) {
     await p.setViewportSize({ width: w, height: h }); await p.goto('/#lesson-1-reading'); await fits(p); await expect(p.getByLabel('Previous: Lesson 0')).toHaveCount(0)
-    await p.getByRole('link', { name: 'Next: Lesson 2' }).click(); await expect(p.getByRole('heading', { level: 1 })).toHaveText('Lesson 2'); await fits(p); await shot(p, '50-lesson2')
+    await p.getByRole('link', { name: 'Next: Lesson 2' }).click(); await expect(p.getByRole('heading', { level: 1 })).toContainText('Lesson 2:'); await fits(p); await shot(p, '50-lesson2')
     await p.getByLabel('Choose a lesson').selectOption('37'); await expect(p.getByRole('heading', { level: 1 })).toHaveText('Lesson 37')
-    await button(p, 'Listening clips').click(); await expect(p.getByRole('heading', { level: 1 })).toHaveText('Lesson 37 listening'); await fits(p); await shot(p, '51-listening37'); await p.getByLabel('Choose a lesson').selectOption('50'); await expect(p.getByRole('link', { name: /^Next: Lesson/ })).toHaveCount(0)
-    await p.goto('/#route'); await p.getByText('Kansai').click(); await fits(p); await shot(p, '53-route'); await p.getByRole('link', { name: /Lesson 12,/ }).click(); await expect(p.getByRole('heading', { level: 1 })).toHaveText('Lesson 12')
+    await button(p, 'Practice listening').click(); await expect(p.getByRole('heading', { level: 1 })).toHaveText('Lesson 37 listening'); await fits(p); await shot(p, '51-listening37'); await p.getByLabel('Choose a lesson').selectOption('50'); await expect(p.getByRole('link', { name: /^Next: Lesson/ })).toHaveCount(0)
+    await p.goto('/#route'); await p.getByText('Kansai').click(); await fits(p); await shot(p, '53-route'); await p.getByRole('link', { name: /Lesson 12,/ }).click(); await expect(p.getByRole('heading', { level: 1 })).toContainText('Lesson 12:')
     await p.getByLabel('Choose a lesson').selectOption('1'); await expect(p.locator('.stops')).toBeVisible(); await shot(p, '52-lesson1')
   }
+})
+
+test('The landing page starts the first lesson', async ({ page: p }) => {
+  for (const [w, h] of [[360, 740], [1366, 768]] as const) {
+    await p.setViewportSize({ width: w, height: h }); await p.goto('/#home'); await p.goto('/'); await expect(p.getByRole('heading', { level: 1 })).toContainText('one station at a time'); await fits(p)
+    await button(p, 'Ask').click(); await expect(p.getByText('Is Ana a student?')).toBeVisible(); await p.getByRole('link', { name: 'Start with Lesson 1' }).first().click(); await expect(p.locator('.word-list li')).toHaveCount(40)
+  }
+})
+test('Every lesson from 2 to 26 can be read, and a finished one opens the next', async ({ page: p }) => {
+  test.setTimeout(240_000); const errors: string[] = []; p.on('pageerror', e => errors.push(String(e)))
+  for (const [w, h] of [[360, 740], [1366, 768]] as const) { await p.setViewportSize({ width: w, height: h })
+    for (let n = 2; n <= 26; n++) { await p.goto(`/#lesson-${n}`); if (w > 800) await p.locator('.steps button').first().click(); await button(p, 'Start with point 1').click(); for (;;) { await fits(p); expect(await p.locator('.forms').evaluateAll(es => es.filter(e => e.scrollWidth > e.clientWidth + 1).length), `table in lesson ${n}`).toBe(0); if (await button(p, 'See examples').count()) { await button(p, 'See examples').click(); await fits(p) } else if (await button(p, 'Next point').count()) await button(p, 'Next point').click(); else break } await button(p, 'Kanji').last().click(); await fits(p) } }
+  await p.goto('/#lesson-2'); await button(p, 'Check').click()
+  for (let i = 0; await p.locator('.options').count(); i++) { await p.locator('.options button').first().click(); await button(p, 'Next').click(); expect(i).toBeLessThan(60) }
+  await button(p, 'Next: Lesson 3').click(); await expect(p.getByRole('heading', { level: 1 })).toContainText('Lesson 3:'); await p.goto('/#route'); await expect(p.getByRole('link', { name: /Lesson 2,.*Done/ })).toBeVisible(); expect(errors).toEqual([])
 })

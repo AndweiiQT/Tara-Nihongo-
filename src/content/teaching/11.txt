@@ -1,0 +1,101 @@
+go: Count things, people and time, and say how often you do something.
+k: 一二三四五六七八九十人
+r: {子|こ}どもが{二人|ふたり}います。 -- I have two children.
+r: りんごを{三|みっ}つ{買|か}いました。 -- I bought three apples.
+r: {四人|よにん}います。 -- There are four people.
+r: {一|ひと}つ、{五|いつ}つ、{六|むっ}つ、{七|なな}つ -- one, five, six, seven
+r: {八|やっ}つ、{九|ここの}つ、{十|とお} -- eight, nine, ten
+## {一|ひと}つ・{二|ふた}つ・{三|みっ}つ ~ The all-purpose counter
+i: Japanese does not say “three apples” with a bare number. It adds a counter. This one works for most things.
+t: Number / Reading / Number / Reading
+t: 1 / ひとつ / 6 / むっつ
+t: 2 / ふたつ / 7 / ななつ
+t: 3 / みっつ / 8 / やっつ
+t: 4 / よっつ / 9 / ここのつ
+t: 5 / いつつ / 10 / とお
+b: りんご=thing / が=marker / {三|みっ}つ=how many / あります=there are -> There are three apples.
+p: The number goes just before the verb, after が or を. It takes no particle.
+p: Ask with いくつ.
+x: {三|みっ}つをりんごを{食|た}べました。 >> りんごを{三|みっ}つ{食|た}べました。 ~ The counter goes right before the verb.
+f: “tatlong mansanas” ay “mansanas を tatlo”: ang bilang ay malapit sa pandiwa.
+e: みかんを*{四|よっ}つ*{食|た}べました。 -- I ate four mandarins.
+e: いすが*いくつ*ありますか。*{五|いつ}つ*あります。 -- How many chairs are there? Five.
+e: サンドイッチを*{二|ふた}つ*ください。 -- Two sandwiches, please.
+q: {卵|たまご}を＿＿{買|か}いました。(3) // {三|みっ}つ / {三人|さんにん} / {三台|さんだい} // General things take つ.
+c: How do you read {八|やっ}つ? // やっつ / よっつ / はっつ // 8 is やっつ and 4 is よっつ.
+## {台|だい}・{枚|まい}・{回|かい} ~ Counters by shape and kind
+i: Other things have their own counter. Think of “sheets of paper” in English.
+t: Counter / For / Examples
+t: ～{台|だい} だい / machines, vehicles / {車|くるま}, テレビ
+t: ～{枚|まい} まい / thin, flat things / {紙|かみ}, シャツ, {切手|きって}
+t: ～{回|かい} かい / times / {一回|いっかい}, {二回|にかい}
+p: {台|だい} and {枚|まい} never change the number: いちだい, にだい, いちまい, にまい.
+p: Ask with {何台|なんだい}, {何枚|なんまい}, {何回|なんかい}.
+f: “tatlong pirasong papel” ay {紙|かみ}を{三枚|さんまい}.
+e: {切手|きって}を*{五枚|ごまい}*ください。 -- Five stamps, please.
+e: うちに{車|くるま}が*{二台|にだい}*あります。 -- There are two cars at home.
+e: {写真|しゃしん}を*{何枚|なんまい}*{撮|と}りましたか。 -- How many photos did you take?
+q: シャツを＿＿{買|か}いました。 // {二枚|にまい} / {二台|にだい} / {二人|ふたり} // Shirts are flat, so {枚|まい}.
+c: コンピューターが＿＿あります。 // {三台|さんだい} / {三枚|さんまい} / {三人|さんにん} // Machines take {台|だい}.
+## {一人|ひとり}・{二人|ふたり}・{三人|さんにん} ~ Count people
+i: You talk about your family.
+t: Number / Reading
+t: 1 / ひとり
+t: 2 / ふたり
+t: 3 / さんにん
+t: 4 / よにん
+t: 5 / ごにん
+t: ? / なんにん
+b: {弟|おとうと}=who / が=marker / {二人|ふたり}=two people / います=have -> I have two younger brothers.
+p: Only one and two are special. From three, add にん. Four is よにん.
+p: Use います for family: {子|こ}どもがいます, “I have a child”.
+f: “May dalawa akong kapatid” ay {兄弟|きょうだい}が{二人|ふたり}います.
+e: {家族|かぞく}は*{何人|なんにん}*ですか。*{五人|ごにん}*です。 -- How many people are in your family? Five.
+e: {姉|あね}が*{一人|ひとり}*います。 -- I have one older sister.
+e: クラスに{学生|がくせい}が*{二十人|にじゅうにん}*います。 -- There are twenty students in the class.
+q: How do you read {二人|ふたり}? // ふたり / ににん / ふたつ // Two people is ふたり.
+c: {子|こ}どもが{四人|よにん}います。How do you read {四人|よにん}? // よにん / よんにん / しにん // {四人|よにん} is よにん.
+## {時間|じかん} (に) ～{回|かい} ~ How often
+i: You say how many times a week you do something.
+b: {一週間|いっしゅうかん}=period / に=per / {二回|にかい}=twice / {泳|およ}ぎます=swim -> I swim twice a week.
+p: Period + に + number of times. に means “per” here.
+t: Period / Reading
+t: {一日|いちにち} / いちにち
+t: {一週間|いっしゅうかん} / いっしゅうかん
+t: {一|いっ}か{月|げつ} / いっかげつ
+t: {一年|いちねん} / いちねん
+f: “dalawang beses sa isang linggo”.
+e: *{一週間|いっしゅうかん}に{三回|さんかい}*{日本語|にほんご}を{勉強|べんきょう}します。 -- I study Japanese three times a week.
+e: *{一年|いちねん}に{一回|いっかい}*{国|くに}へ{帰|かえ}ります。 -- I go home once a year.
+e: *{一|いっ}か{月|げつ}に{何回|なんかい}*{映画|えいが}を{見|み}ますか。 -- How many times a month do you watch films?
+q: {一日|いちにち}＿＿{二回|にかい}コーヒーを{飲|の}みます。 // に / を / で // “Per day” is {一日|いちにち}に.
+c: {一|いっ}か{月|げつ}に＿＿{国|くに}へ{電話|でんわ}をかけます。 // {四回|よんかい} / {四台|よんだい} / {四|よっ}つ // Times take {回|かい}.
+## どのくらい・～ぐらい ~ How long
+i: You ask how long a trip or a stay is.
+b: うちから{会社|かいしゃ}まで=from home to work / {一時間|いちじかん}=one hour / ぐらい=about / かかります=takes -> It takes about an hour from home to work.
+p: The length of time takes no particle: {二年|にねん}{勉強|べんきょう}しました.
+p: ぐらい means “about”. かかります is for time and money.
+t: Length / Example
+t: ～{分|ふん} / {十分|じゅっぷん}
+t: ～{時間|じかん} / {二時間|にじかん}
+t: ～日 / {三日|みっか}
+t: ～{週間|しゅうかん} / {二週間|にしゅうかん}
+t: ～か{月|げつ} / {三|さん}か{月|げつ}
+t: ～{年|ねん} / {四年|よねん}
+x: {二時間|にじかん}に{勉強|べんきょう}しました。 >> {二時間|にじかん}{勉強|べんきょう}しました。 ~ A length of time takes no に.
+f: {二時|にじ} ay oras (alas-2). {二時間|にじかん} ay haba (dalawang oras).
+e: *どのくらい*{日本語|にほんご}を{勉強|べんきょう}しましたか。*{三|さん}か{月|げつ}*{勉強|べんきょう}しました。 -- How long did you study Japanese? Three months.
+e: {東京|とうきょう}から{大阪|おおさか}まで{新幹線|しんかんせん}で*{二時間半|にじかんはん}ぐらい*かかります。 -- From Tokyo to Osaka takes about two and a half hours by Shinkansen.
+e: {毎晩|まいばん}*{一時間|いちじかん}*{本|ほん}を{読|よ}みます。 -- I read for an hour every night.
+q: きのう{三|さん}＿＿{働|はたら}きました。(for three hours) // {時間|じかん} / {時|じ} / {回|かい} // A length is {時間|じかん}.
+c: A：＿＿かかりますか。　B：{三十分|さんじゅっぷん}ぐらいかかります。 // どのくらい / いくつ / {何枚|なんまい} // It asks how long.
+## ～だけ ~ Only
+i: You want to say there is nothing more than this.
+b: {休|やす}み=day off / は=topic marker / {日曜日|にちようび}だけ=only Sunday / です=polite ending -> The only day off is Sunday.
+p: Put だけ right after the word or the number. The verb stays positive.
+f: “lang” ay だけ.
+e: うちの{会社|かいしゃ}に{外国人|がいこくじん}の{社員|しゃいん}が*{一人|ひとり}だけ*います。 -- There is only one foreign employee at my company.
+e: {休|やす}みは*{日曜日|にちようび}だけ*です。 -- Only Sunday is a day off.
+e: りんごを*{一|ひと}つだけ*{食|た}べました。 -- I ate only one apple.
+q: {一回|いっかい}＿＿{行|い}きました。(only once) // だけ / に / も // だけ means only.
+c: “I have only 100 yen.” // {百円|ひゃくえん}だけあります。 / {百円|ひゃくえん}もあります。 / {百円|ひゃくえん}にあります。 // だけ goes right after the amount.

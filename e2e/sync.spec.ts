@@ -14,7 +14,7 @@ test('Phone and laptop share progress, including work done offline', async ({ br
     await a.goto('/#mistakes'); const missed = await a.locator('.mistake-list li').count(); expect(missed).toBeGreaterThan(0)
     await A.setOffline(false); await a.waitForTimeout(4500)
     await b.getByRole('button', { name: 'Sync now' }).click(); await b.waitForTimeout(800); await b.goto('/#mistakes'); await expect(b.locator('.mistake-list li')).toHaveCount(missed)
-    await b.goto('/#lesson-1-lesson'); await b.getByRole('button', { name: 'Hide furigana' }).click(); await b.waitForTimeout(4500)
+    await b.goto('/#lesson-1-lesson'); await b.getByRole('button', { name: 'Start with point 1' }).click(); await b.getByRole('button', { name: 'Hide furigana' }).click(); await b.waitForTimeout(4500)
     await a.goto('/#offline'); await a.getByRole('button', { name: 'Sync now' }).click(); await expect(a.locator('.app.no-furigana')).toBeAttached()
   } finally { server.kill() }
 })
@@ -28,6 +28,6 @@ test('Clips added on the laptop appear on the phone by themselves', async ({ bro
     await signIn(a); await a.waitForTimeout(2500); await signIn(b)
     await b.goto('/#lesson-1-listening'); await expect(b.locator('.rows button:enabled')).toHaveCount(5); await expect(b.locator('input[type=file]')).toHaveCount(0)
     await b.goto('/#listening'); await expect(b.getByText('4 of 204 clips are on this device.')).toBeVisible()
-    await b.goto('/#listening-30'); await expect(b.locator('.rows button:enabled')).toHaveCount(1); await b.locator('.rows button:enabled').click(); await expect(b.getByRole('button', { name: 'Pause' })).toBeVisible()
+    await b.goto('/#listening-30'); await b.locator('.clip-list a').first().click(); await b.getByRole('button', { name: 'Play the clip' }).click(); await expect(b.getByRole('button', { name: 'Pause' })).toBeVisible()
   } finally { server.kill() }
 })

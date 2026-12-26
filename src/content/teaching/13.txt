@@ -1,0 +1,65 @@
+go: Say what you want, what you want to do, and what you go somewhere for.
+k: 川行見買食外国
+r: {川|かわ}へ{行|い}きたいです。 -- I want to go to the river.
+r: {外国|がいこく}を{見|み}たいです。 -- I want to see foreign countries.
+r: {何|なに}か{食|た}べましょう。 -- Let’s eat something.
+r: {本|ほん}を{買|か}いに{行|い}きます。 -- I go to buy a book.
+## N が {欲|ほ}しいです ~ Want a thing
+i: You want an object: a car, money, time, a friend.
+b: わたしは=who / {新|あたら}しいパソコン=thing / が=marker / {欲|ほ}しいです=want -> I want a new computer.
+p: {欲|ほ}しい is an い adjective, so the thing takes が and the negative is {欲|ほ}しくないです.
+p: It is only about your own wish, or a question to a friend. Do not ask a customer or boss {欲|ほ}しいですか. Use いかがですか.
+f: “Gusto ko ng bagong PC.”
+e: わたしは{時間|じかん}*が{欲|ほ}しいです*。 -- I want time.
+e: {今|いま}、{何|なに}*がいちばん{欲|ほ}しいです*か。 -- What do you want most now?
+e: {車|くるま}は*{欲|ほ}しくないです*。 -- I do not want a car.
+q: {新|あたら}しいケータイ＿＿{欲|ほ}しいです。 // が / を / に // {欲|ほ}しい takes が.
+c: {子|こ}どもは＿＿。 // {欲|ほ}しくないです / {欲|ほ}しいじゃありません / {欲|ほ}しいくないです // {欲|ほ}しい changes like an い adjective.
+## V たいです ~ Want to do
+i: You want to do an action, not to have a thing.
+b: {寿司|すし}を=object / {食|た}べ=verb front / たいです=want to -> I want to eat sushi.
+p: Drop ます and add たい. It works for every verb.
+t: ます form / Want / Do not want
+t: {食|た}べます / {食|た}べたい / {食|た}べたくない
+t: {行|い}きます / {行|い}きたい / {行|い}きたくない
+t: します / したい / したくない
+p: たい changes like an い adjective: {食|た}べたかったです is “I wanted to eat”.
+p: を can become が: {水|みず}を{飲|の}みたい or {水|みず}が{飲|の}みたい.
+x: {日本|にほん}へ{行|い}きますたいです。 >> {日本|にほん}へ{行|い}きたいです。 ~ Take ます off first.
+f: {欲|ほ}しい ay para sa bagay, ～たい ay para sa kilos.
+e: {日本|にほん}で{働|はたら}き*たいです*。 -- I want to work in Japan.
+e: {今日|きょう}は{何|なに}も{食|た}べ*たくないです*。 -- I do not want to eat anything today.
+e: {週末|しゅうまつ}*{何|なに}を*し*たいです*か。 -- What do you want to do this weekend?
+e: {疲|つか}れましたから、{早|はや}く{寝|ね}*たいです*。 -- I am tired, so I want to sleep early.
+q: {冷|つめ}たい{水|みず}を＿＿です。 // {飲|の}みたい / {飲|の}みますたい / {飲|の}む{欲|ほ}しい // Drop ます, add たい.
+c: {今日|きょう}は{寒|さむ}いですから、どこも＿＿。 // {行|い}きたくないです / {行|い}きたいです / {行|い}きたくありますか // どこも needs a negative.
+## {場所|ばしょ} へ V (ます) に {行|い}きます ~ Go to do something
+i: You say your reason for going, in one sentence.
+b: {図書館|としょかん}へ=to where / {本|ほん}を{借|か}り=purpose / に=for / {行|い}きます=go -> I go to the library to borrow books.
+p: Drop ます, add に, then {行|い}きます, {来|き}ます or {帰|かえ}ります.
+p: If the purpose is a noun like {買|か}い{物|もの}, {食事|しょくじ}, {旅行|りょこう} or {勉強|べんきょう}, put に right after it.
+t: Verb / Noun
+t: {見|み}ます → {見|み}に{行|い}きます / {買|か}い{物|もの}に{行|い}きます
+t: {食|た}べます → {食|た}べに{行|い}きます / {食事|しょくじ}に{行|い}きます
+x: {映画|えいが}を{見|み}ますに{行|い}きます。 >> {映画|えいが}を{見|み}に{行|い}きます。 ~ Take ます off before に.
+f: “Pupunta ako sa mall para manood ng sine.”
+e: デパートへ{靴|くつ}を*{買|か}いに{行|い}きます*。 -- I go to the department store to buy shoes.
+e: {日本|にほん}へ{経済|けいざい}の*{勉強|べんきょう}に{来|き}ました*。 -- I came to Japan to study economics.
+e: {京都|きょうと}へ*{何|なに}をしに{行|い}きます*か。 -- What will you go to Kyoto to do?
+e: うちへ{昼|ひる}ごはんを*{食|た}べに{帰|かえ}ります*。 -- I go home to eat lunch.
+q: {海|うみ}へ＿＿{行|い}きます。 // {泳|およ}ぎに / {泳|およ}ぎますに / {泳|およ}ぐに // Drop ます and add に.
+c: スーパーへ＿＿に{行|い}きます。 // {買|か}い{物|もの} / {買|か}い{物|もの}し / {買|か}います // A noun takes に directly.
+## どこか・{何|なに}か ~ Somewhere, something
+i: You do not have an exact place or thing in mind.
+b: {何|なに}か=something / {飲|の}みましょう=let’s drink -> Let’s drink something.
+p: Question word + か means “some-”. You can drop を and へ after it.
+t: Question / Some / None (negative)
+t: {何|なに} / {何|なに}か / {何|なに}も
+t: どこ / どこか / どこも
+t: だれ / だれか / だれも
+f: {何|なに}か ay “kahit ano o may kung ano”; {何|なに}も ay “wala”.
+e: のどがかわきました。*{何|なに}か*{飲|の}みたいです。 -- I am thirsty. I want to drink something.
+e: {日曜日|にちようび}*どこか*{行|い}きましたか。 -- Did you go somewhere on Sunday?
+e: いいえ、*どこも*{行|い}きませんでした。 -- No, I did not go anywhere.
+q: おなかがすきました。＿＿{食|た}べましょう。 // {何|なに}か / {何|なに}も / {何|なに}が // “Something” is {何|なに}か.
+c: {冬休|ふゆやす}みに＿＿{行|い}きましたか。…はい、{京都|きょうと}へ{行|い}きました。 // どこか / どこも / どこで // “Somewhere” is どこか.

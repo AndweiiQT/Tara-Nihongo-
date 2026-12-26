@@ -1,0 +1,82 @@
+go: Describe the past and compare two or more things.
+k: 名前分木何父大学先生手足
+r: {木|き}の{前|まえ}に{何|なに}がありますか。 -- What is in front of the tree?
+r: {父|ちち}は{大学|だいがく}の{先生|せんせい}でした。 -- My father was a university teacher.
+r: {手|て}と{足|あし} -- hands and feet
+r: {名前|なまえ}が{分|わ}かりません。 -- I do not know the name.
+## でした・じゃありませんでした ~ Past of nouns and な adjectives
+i: Yesterday was a holiday. The town was quiet. The end of the sentence moves to the past.
+t: / Yes / No
+t: Now / {雨|あめ}です / {雨|あめ}じゃありません
+t: Past / {雨|あめ}でした / {雨|あめ}じゃありませんでした
+t: Now / {静|しず}かです / {静|しず}かじゃありません
+t: Past / {静|しず}かでした / {静|しず}かじゃありませんでした
+p: Nouns and な adjectives change in the same way.
+f: Ang です ang nagbabago: です naging でした.
+e: きのうは{雨|あめ}*でした*。 -- It was rainy yesterday.
+e: {祭|まつ}りはにぎやか*でした*。 -- The festival was lively.
+e: {試験|しけん}は{簡単|かんたん}*じゃありませんでした*。 -- The test was not easy.
+e: おとといは{休|やす}み*じゃありませんでした*。 -- The day before yesterday was not a day off.
+q: {先週|せんしゅう}は{暇|ひま}＿＿。 // でした / かったです / です // {暇|ひま} is a な adjective, and last week is past.
+c: きのうは{雨|あめ}＿＿。いい{天気|てんき}でした。 // じゃありませんでした / でした / くなかったです // It was not rain, and it was yesterday.
+## かったです・くなかったです ~ Past of い adjectives
+i: The ramen was delicious. Here です does not change. The adjective does.
+t: / Yes / No
+t: Now / {暑|あつ}いです / {暑|あつ}くないです
+t: Past / {暑|あつ}かったです / {暑|あつ}くなかったです
+t: Now / いいです / よくないです
+t: Past / よかったです / よくなかったです
+p: Drop い and add かった for yes, くなかった for no.
+x: おいしいでした。 >> おいしかったです。 ~ い adjectives never take でした.
+f: Dito ang pang-uri mismo ang nagbabago ng panahon.
+e: きのうは{寒|さむ}*かったです*。 -- It was cold yesterday.
+e: {旅行|りょこう}は{楽|たの}し*かったです*。 -- The trip was fun.
+e: {映画|えいが}はあまりおもしろ*くなかったです*。 -- The film was not very interesting.
+e: {天気|てんき}は*よかったです*。 -- The weather was good.
+q: パーティーは＿＿。 // {楽|たの}しかったです / {楽|たの}しいでした / {楽|たの}しでした // い changes to かった.
+c: {天気|てんき}はあまり＿＿。 // よくなかったです / いくなかったです / よくないでした // いい uses よ in every other form.
+## N は どうでしたか ~ Ask how it was
+i: Your friend comes back from a trip.
+b: {旅行|りょこう}=thing / は=topic marker / どうでしたか=how was it? -> How was the trip?
+p: This is the past of どうですか. Answer with a past adjective.
+f: “Kumusta ang biyahe?”
+e: {京都|きょうと}は*どうでしたか*。とてもきれいでした。 -- How was Kyoto? It was very beautiful.
+e: {試験|しけん}は*どうでしたか*。{難|むずか}しかったです。 -- How was the test? It was difficult.
+q: A：お{祭|まつ}りは＿＿。　B：{楽|たの}しかったです。 // どうでしたか / どうですか / どんなですか // The answer is past.
+c: A：ホテルはどうでしたか。　B：＿＿。 // きれいでした / きれいかったです / きれいです // きれい is a な adjective, so でした.
+## N1 は N2 より [adj] ~ More than
+i: You compare two things.
+b: {東京|とうきょう}=A / は=topic marker / {大阪|おおさか}=B / より=than / {大|おお}きいです=is big -> Tokyo is bigger than Osaka.
+p: The adjective does not change. より alone does the work of “-er than”.
+p: より comes after the thing that loses.
+p: ずっと makes the gap big: ずっと{大|おお}きい, “much bigger”.
+f: “Mas malaki ang Tokyo kaysa Osaka”: より ay “kaysa”.
+e: {電車|でんしゃ}はバス*より*{速|はや}いです。 -- The train is faster than the bus.
+e: {今年|ことし}は{去年|きょねん}*より*{暑|あつ}いです。 -- This year is hotter than last year.
+e: {飛行機|ひこうき}は{新幹線|しんかんせん}*よりずっと*{速|はや}いです。 -- A plane is much faster than the Shinkansen.
+q: {夏|なつ}は{春|はる}＿＿{暑|あつ}いです。 // より / が / と // より means “than”.
+c: “Meat is more expensive than fish.” // {肉|にく}は{魚|さかな}より{高|たか}いです。 / {魚|さかな}は{肉|にく}より{高|たか}いです。 / {肉|にく}より{魚|さかな}は{高|たか}いです。 // The winner is the topic, the other takes より.
+## N1 と N2 と どちらが ～か ~ Which of two
+i: You ask someone to choose between two.
+b: {海|うみ}と=A / {山|やま}と=B / どちらが=which / {好|す}きですか=do you like? -> Which do you like, the sea or the mountains?
+p: Always use どちら for two, even for people and places.
+p: Answer: N のほうが + adjective. If both, say どちらも.
+f: “Alin ang mas gusto mo, dagat o bundok?”
+e: コーヒー*と*お{茶|ちゃ}*とどちらが*{好|す}きですか。 -- Which do you like better, coffee or tea?
+e: お{茶|ちゃ}*のほうが*{好|す}きです。 -- I like tea better.
+e: *どちらも*{好|す}きです。 -- I like both.
+q: A：{春|はる}と{秋|あき}とどちらが{好|す}きですか。　B：{秋|あき}＿＿{好|す}きです。 // のほうが / より / でどちらが // Answer with のほうが.
+c: サッカーと{野球|やきゅう}と＿＿がおもしろいですか。 // どちら / {何|なに} / だれ // For two choices, always どちら.
+## N の{中|なか}で ～がいちばん [adj] ~ The most
+i: You choose the best from three or more.
+b: {果物|くだもの}の{中|なか}で=among fruit / {何|なに}が=what / いちばん=number one / {好|す}きですか=do you like? -> Which fruit do you like the most?
+p: Group + で, then the winner + が, then いちばん + adjective.
+p: Choose the question word by type.
+t: Thing / Place / Person / Time
+t: {何|なに} / どこ / だれ / いつ
+f: “sa lahat ng prutas” ay {果物|くだもの}の{中|なか}で, “pinaka” ay いちばん.
+e: スポーツの{中|なか}で*{何|なに}がいちばん*おもしろいですか。サッカーが*いちばん*おもしろいです。 -- Which sport is the most interesting? Soccer is.
+e: {一年|いちねん}*で*{八月|はちがつ}が*いちばん*{暑|あつ}いです。 -- August is the hottest in the year.
+e: {家族|かぞく}の{中|なか}で*だれがいちばん*{背|せ}が{高|たか}いですか。 -- Who is the tallest in your family?
+q: {日本|にほん}で＿＿がいちばんきれいですか。…{京都|きょうと}です。 // どこ / どちら / だれ // The answer is a place, from many.
+c: {一年|いちねん}でいつが＿＿{寒|さむ}いですか。 // いちばん / より / ずっと // “The most” is いちばん.

@@ -1,0 +1,82 @@
+go: Introduce yourself, say where you are from and what you do, and ask others the same.
+k: 人先生学大日本
+r: あの{人|ひと}は{日本人|にほんじん}です。 -- That person is Japanese.
+r: {学生|がくせい}は{二十人|にじゅうにん}です。 -- There are twenty students.
+r: {大学|だいがく}の{先生|せんせい}です。 -- I am a university teacher.
+## A は B です ~ Say what someone or something is
+i: You meet someone new and want to say your name, your country or your job. One pattern does all three.
+b: わたし=who we talk about / は=topic marker / {学生|がくせい}=what they are / です=polite ending -> I am a student.
+p: は shows the topic: “As for me…”. It is written は but you say wa.
+p: です closes the sentence politely. It works like “am, is, are”, and it never changes for I, you or they.
+p: Add {人|じん} to a country to say nationality: フィリピン{人|じん}, {日本人|にほんじん}.
+x: わたしはアナさんです。 >> わたしはアナです。 ~ さん is for other people. Never put it on your own name.
+f: Parang “Ako ay estudyante.” Ang は ay parang “ay”, at ang です ay parang “po” sa dulo.
+e: わたし*は*アナ*です*。 -- I am Ana.
+e: わたし*は*フィリピン{人|じん}*です*。 -- I am Filipino.
+e: リーさん*は*{先生|せんせい}*です*。 -- Mr. Lee is a teacher.
+e: {田中|たなか}さん*は*{会社員|かいしゃいん}*です*。 -- Ms. Tanaka is a company employee.
+q: リーさん＿＿{医者|いしゃ}です。 // は / か / の // は marks who the sentence is about.
+## A は B じゃありません ~ Say what someone is not
+i: Someone guesses your job wrong, and you want to correct them politely.
+b: わたし=topic / は=topic marker / {先生|せんせい}=not this / じゃありません=is not -> I am not a teacher.
+p: Only the end changes. Take off です and put じゃありません.
+p: ではありません is the same meaning. You see it in writing and formal speech.
+t: Yes / No
+t: {学生|がくせい}です / {学生|がくせい}じゃありません
+t: {日本人|にほんじん}です / {日本人|にほんじん}じゃありません
+f: “Hindi ako guro.” Sa Hapon, nasa dulo ang “hindi”, kaya pakinggan hanggang dulo.
+e: わたしは{学生|がくせい}*じゃありません*。 -- I am not a student.
+e: レオさんは{医者|いしゃ}*じゃありません*。 -- Leo is not a doctor.
+e: アナさんは{日本人|にほんじん}*じゃありません*。フィリピン{人|じん}です。 -- Ana is not Japanese. She is Filipino.
+e: {田中|たなか}さんは{銀行員|ぎんこういん}*じゃありません*。 -- Tanaka is not a bank employee.
+q: わたしは{学生|がくせい}＿＿。{会社員|かいしゃいん}です。 // じゃありません / です / ですか // The next sentence says company employee, so the first one is “not”.
+## A は B ですか ~ Ask a yes or no question
+i: You are not sure, so you ask.
+b: マリオさん=topic / は=topic marker / {学生|がくせい}=guess / ですか=polite question -> Is Mario a student?
+p: Add か at the end and raise your voice a little. The word order does not move, unlike English.
+p: Answer はい、～です or いいえ、～じゃありません. You can drop the topic, because both of you know it.
+p: そうです means “That’s right”.
+f: Ang か ay parang “ba”: “Estudyante ba si Mario?”
+e: マリオさんは{会社員|かいしゃいん}です*か*。 -- Is Mario a company employee?
+e: はい、{会社員|かいしゃいん}です。 -- Yes, he is.
+e: アナさんは{先生|せんせい}です*か*。 -- Is Ana a teacher?
+e: いいえ、{先生|せんせい}じゃありません。{学生|がくせい}です。 -- No, she is not. She is a student.
+q: A：リーさんは{中国人|ちゅうごくじん}です＿＿。　B：はい、{中国人|ちゅうごくじん}です。 // か / も / の // B answers yes, so A asked a question.
+## A も B です ~ Say “too”
+i: The same thing is true for a second person.
+b: リーさん=second person / も=too / {先生|せんせい}=same thing / です=polite ending -> Lee is a teacher too.
+p: も takes the place of は. Never say はも.
+p: Use it only when the same information repeats. If the answer is different, go back to は.
+x: レオさんはも{医者|いしゃ}です。 >> レオさんも{医者|いしゃ}です。 ~ も replaces は. Do not use both.
+f: Ang も ay “rin” o “din”.
+e: {田中|たなか}さんは{銀行員|ぎんこういん}です。アナさん*も*{銀行員|ぎんこういん}です。 -- Tanaka is a bank employee. Ana is one too.
+e: レオさん*も*{学生|がくせい}ですか。 -- Is Leo a student too?
+e: はい、レオさん*も*{学生|がくせい}です。 -- Yes, Leo is a student too.
+e: いいえ、レオさん*は*{学生|がくせい}じゃありません。 -- No, Leo is not a student.
+q: アナさんは{学生|がくせい}です。レオさん＿＿{学生|がくせい}です。 // も / は / か // The same thing is true again, so use も.
+## N1 の N2 ~ Link a person to a company or school
+i: You want to say which company or school someone belongs to.
+b: あおぞら{電気|でんき}=company / の=link / {社員|しゃいん}=employee / です=polite ending -> an employee of Aozora Electric
+p: の joins two nouns. The big group comes first and the main word comes last.
+p: English says “employee of the company”. Japanese says “company の employee”.
+p: Use {社員|しゃいん} with a company name. Use {会社員|かいしゃいん} alone, for “I work in a company”.
+x: {社員|しゃいん}のあおぞら{電気|でんき} >> あおぞら{電気|でんき}の{社員|しゃいん} ~ The main noun is always last.
+f: Baligtad sa Tagalog: “empleyado ng kumpanya” ay “kumpanya の empleyado”.
+e: わたしはあおぞら{電気|でんき}*の*{社員|しゃいん}です。 -- I am an employee of Aozora Electric.
+e: リーさんはさくら{大学|だいがく}*の*{先生|せんせい}です。 -- Mr. Lee is a teacher at Sakura University.
+e: アナさんはさくら{大学|だいがく}*の*{学生|がくせい}です。 -- Ana is a student at Sakura University.
+q: リーさんはさくら{大学|だいがく}＿＿{先生|せんせい}です。 // の / は / も // の links the university and the teacher.
+## だれ・なんさい ~ Ask who, and how old
+i: You see someone you do not know, or you want to ask an age.
+b: あの{人|ひと}=that person / は=topic marker / だれ=who / ですか=question -> Who is that person?
+p: Put the question word where the answer will be. Nothing else moves.
+p: Each question has a more polite partner. Use it with customers, bosses and people you just met.
+t: Normal / More polite / Meaning
+t: あの{人|ひと} / あの{方|かた} / that person
+t: だれ / どなた / who
+t: {何歳|なんさい} / おいくつ / how old
+f: Ang magalang na anyo ay parang “Sino po siya?”
+e: あの{人|ひと}は*だれ*ですか。{田中|たなか}さんです。 -- Who is that? It is Tanaka.
+e: あの{方|かた}は*どなた*ですか。リー{先生|せんせい}です。 -- Who is that, please? It is Professor Lee.
+e: ミラちゃんは*{何歳|なんさい}*ですか。{八歳|はっさい}です。 -- How old is Mira? She is eight.
+q: A：＿＿ですか。　B：{二十四歳|にじゅうよんさい}です。 // {何歳|なんさい} / だれ / どなた // The answer is an age.

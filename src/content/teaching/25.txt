@@ -1,0 +1,64 @@
+go: Say “if” and “even if”.
+k: 雨行車買会社一二
+r: {雨|あめ}が{降|ふ}ったら、{行|い}きません。 -- If it rains, I will not go.
+r: {会社|かいしゃ}の{車|くるま}を{買|か}います。 -- I will buy a company car.
+r: {十二時|じゅうにじ}に{会社|かいしゃ}へ{行|い}きます。 -- I go to the office at twelve.
+r: {一人|ひとり}でも{行|い}きます。 -- I will go even if I am alone.
+## ～たら、～ (if) ~ If this happens
+i: You make a plan that depends on something.
+b: {雨|あめ}が{降|ふ}ったら=if it rains / うちにいます=I stay home -> If it rains, I will stay home.
+p: Take the plain past and add ら.
+t: Type / Yes / No
+t: Verb / {行|い}ったら / {行|い}かなかったら
+t: い adjective / {安|やす}かったら / {安|やす}くなかったら
+t: な adjective / {暇|ひま}だったら / {暇|ひま}じゃなかったら
+t: Noun / {雨|あめ}だったら / {雨|あめ}じゃなかったら
+p: もし at the start warns the listener that an “if” is coming. It is optional.
+p: Unlike と, a request, wish or invitation can follow.
+f: “kung” o “kapag”.
+e: お{金|かね}があっ*たら*、{旅行|りょこう}したいです。 -- If I had money, I would like to travel.
+e: {安|やす}かっ*たら*、{買|か}います。 -- If it is cheap, I will buy it.
+e: {暇|ひま}だっ*たら*、{手伝|てつだ}ってください。 -- If you are free, please help me.
+e: もしバスが{来|こ}なかっ*たら*、タクシーで{行|い}きます。 -- If the bus does not come, I will go by taxi.
+q: {時間|じかん}が＿＿、テレビを{見|み}ません。 // なかったら / ないたら / ありませんたら // ない → なかった + ら.
+c: いい{天気|てんき}＿＿、{散歩|さんぽ}しませんか。 // だったら / かったら / たら // A noun takes だったら.
+## V たら、～ (when, after) ~ Once this is done
+i: The first action will surely happen. You say what comes next.
+b: {十時|じゅうじ}になったら=when it’s ten / {出|で}かけます=go out -> When it is ten o’clock, we will go out.
+p: Same form, but the meaning is “when” or “after”, because there is no doubt.
+p: You cannot use もし here.
+f: “pagdating ng alas-10” o “pagkatapos”.
+e: うちへ{帰|かえ}っ*たら*、すぐシャワーを{浴|あ}びます。 -- When I get home, I take a shower right away.
+e: {仕事|しごと}が{終|お}わっ*たら*、{飲|の}みに{行|い}きませんか。 -- After work, shall we go for a drink?
+e: {日本|にほん}に{着|つ}い*たら*、{電|でん}{話|はな}してください。 -- Please call me when you arrive in Japan.
+q: {駅|えき}に＿＿、{電|でん}{話|はな}してください。 // {着|つ}いたら / {着|つ}くと / {着|つ}いても // A request follows, so と is not possible.
+c: {二十歳|はたち}に＿＿、お{酒|さけ}を{飲|の}むことができます。 // なったら / なっても / なるたら // “When you become twenty.”
+## ～ても、～ ~ Even if
+i: You do it anyway. The result is the opposite of what people expect.
+b: {雨|あめ}が{降|ふ}っても=even if it rains / {行|い}きます=I will go -> Even if it rains, I will go.
+t: Type / Yes / No
+t: Verb / {飲|の}んでも / {飲|の}まなくても
+t: い adjective / {高|たか}くても / {高|たか}くなくても
+t: な adjective / {便利|べんり}でも / {便利|べんり}じゃなくても
+t: Noun / {日曜日|にちようび}でも / {日曜日|にちようび}じゃなくても
+p: It is て form + も. Compare the two “ifs” in one situation.
+t2: たら: expected / ても: not expected
+t2: {雨|あめ}が{降|ふ}ったら、{行|い}きません / {雨|あめ}が{降|ふ}っても、{行|い}きます
+p: いくら at the start makes it strong: いくら{考|かんが}えても, “No matter how much I think”.
+f: “kahit” ay ～ても.
+e: {薬|くすり}を{飲|の}ん*でも*、{元気|げんき}になりません。 -- Even if I take medicine, I do not get well.
+e: {高|たか}*くても*、このうちを{買|か}いたいです。 -- Even if it is expensive, I want to buy this house.
+e: {日曜日|にちようび}*でも*、{働|はたら}きます。 -- I work even on Sundays.
+e: *いくら*{考|かんが}え*ても*、わかりません。 -- No matter how much I think, I do not understand.
+q: ＿＿、{会社|かいしゃ}へ{行|い}かなければなりません。 // {眠|ねむ}くても / {眠|ねむ}かったら / {眠|ねむ}いでも // “Even if I am sleepy”: い → くても.
+c: お{金|かね}が＿＿、{楽|たの}しいです。(even without money) // なくても / なかったら / あったら // “Even if there is no” is なくても.
+c: {雨|あめ}が{降|ふ}っ＿＿、{試合|しあい}があります。(anyway) // ても / たら / たり // The game happens anyway.
+## ～たら いいですか ~ What should I do?
+i: You need advice.
+b: どう=how / したら=if I do / いいですか=is it good? -> What should I do?
+p: Question word + たらいいですか asks for advice. You will use it again in lesson 26.
+f: “Ano po ang dapat kong gawin?”
+e: どこで{切符|きっぷ}を{買|か}っ*たらいいですか*。 -- Where should I buy the ticket?
+e: どう*したらいいですか*。 -- What should I do?
+q: {何時|なんじ}に＿＿いいですか。(should I come) // {来|き}たら / {来|き}ても / {来|く}ると // Advice is たらいいですか.
+c: だれに＿＿いいですか。(should I ask) // {聞|き}いたら / {聞|き}いて / {聞|き}くと // Question word + たらいいですか.

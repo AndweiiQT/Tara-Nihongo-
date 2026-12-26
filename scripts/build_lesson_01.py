@@ -70,14 +70,7 @@ E_=lambda t,e:dict(text=t,english=e)
 part=lambda a,b:dict(replay=dict(start=a,end=b))
 D=dict(schemaVersion=2,id='lesson-01',number=1,level='N5',contentVersion=1,status='draft',title='Names, countries and jobs',scene='scene-01-kagoshima',
 vocabulary=vocab,
-lesson=dict(topics=[
- dict(id='t1',pattern='A は B です',key='です',point='Say what someone is. As a particle, は is read わ.',taglish='Parang “Si A ay B.”',examples=[E_('{私|わたし}はアナです。','I am Ana.'),E_('リーさんは{先生|せんせい}です。','Mr. Lee is a teacher.')]),
- dict(id='t2',pattern='A は B じゃありません',point='Say what someone is not. ではありません means the same and sounds more formal.',taglish='Parang “Hindi B si A.”',examples=[E_('{私|わたし}は{学生|がくせい}じゃありません。','I am not a student.'),E_('レオさんは{医者|いしゃ}じゃありません。','Leo is not a doctor.')]),
- dict(id='t3',pattern='A は B ですか',point='Put か at the end to ask. The word order stays the same. Answer with はい or いいえ.',taglish='Parang “Si A po ba ay B?”',examples=[E_('マリオさんは{会社員|かいしゃいん}ですか。','Is Mario a company employee?'),E_('はい、{会社員|かいしゃいん}です。','Yes, he is.')]),
- dict(id='t4',pattern='A も B です',point='Use も in place of は when the same thing is true again.',taglish='Parang “Si A rin ay B.”',examples=[E_('{田中|たなか}さんは{銀行員|ぎんこういん}です。','Tanaka is a bank employee.'),E_('アナさんも{銀行員|ぎんこういん}です。','Ana is a bank employee too.')]),
- dict(id='t5',pattern='N1 の N2',point='の links two nouns. In this lesson, N1 is the company or school that N2 belongs to.',taglish='Parang “N2 ng N1.”',examples=[E_('あおぞら{電気|でんき}の{社員|しゃいん}です。','I am an employee of Aozora Electric.'),E_('さくら{大学|だいがく}の{先生|せんせい}です。','I am a teacher at Sakura University.')]),
- dict(id='t6',pattern='～さん',point='Add さん to other people’s names to be polite. Never add it to your own name.',taglish='Huwag gamitin sa sarili mong pangalan.',examples=[E_('あの{方|かた}は{田中|たなか}さんです。','That person is Mr. Tanaka.'),E_('{私|わたし}は{田中|たなか}です。','I am Tanaka.')])],
- summary=['は marks the topic, and です ends a polite sentence.','じゃありません makes it negative.','か at the end makes it a question.','も means “too” and replaces は.','の links two nouns: company の employee.','さん is for other people, never for yourself.'],
+lesson=dict(  # the grammar points are in src/content/teaching/01.txt
  ticketCheck=[
  ch('l01-c1','リーさん＿＿{先生|せんせい}です。',['は','か','の'],'は','は marks who you are talking about.'),
  ch('l01-c2','{私|わたし}は{学生|がくせい}＿＿。{会社員|かいしゃいん}です。',['です','じゃありません','ですか'],'じゃありません','The second sentence says 会社員です, so the first one is negative.'),

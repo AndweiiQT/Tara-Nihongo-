@@ -1,0 +1,84 @@
+go: Say where people and things are, and describe a room or a town.
+k: 上下中外前後左右男女
+r: {男|おとこ}の{人|ひと}と{女|おんな}の{人|ひと}がいます。 -- There are a man and a woman.
+r: {店|みせ}の{前|まえ}に{車|くるま}があります。 -- There is a car in front of the shop.
+r: {右|みぎ}に{駅|えき}があります。 -- The station is on the right.
+r: {机|つくえ}の{上|うえ}と{下|した} -- on the desk and under the desk
+r: {左|ひだり}に{店|みせ}があります。 -- There is a shop on the left.
+r: {中|なか}と{外|そと}、{前|まえ}と{後|うし}ろ -- inside and outside, front and back
+## N が あります・います ~ There is
+i: English has one “there is”. Japanese has two, and you choose by asking: can it move by itself?
+t: Verb / For / Examples
+t: あります / things, plants, places / {本|ほん}, {木|き}, {銀行|ぎんこう}
+t: います / people and animals / {人|ひと}, {猫|ねこ}, {犬|いぬ}
+b: {猫|ねこ}=animal / が=marker / います=there is -> There is a cat.
+p: A bus with a driver can take います, but for now use あります for all things.
+x: {犬|いぬ}があります。 >> {犬|いぬ}がいます。 ~ People and animals take います.
+f: Iisa lang ang “may” sa atin, dito dalawa: buhay at gumagalaw ay います.
+e: コンビニ*があります*。 -- There is a convenience store.
+e: {男|おとこ}の{子|こ}*がいます*。 -- There is a boy.
+e: {桜|さくら}の{木|き}*があります*。 -- There is a cherry tree.
+q: あそこに{犬|いぬ}が＿＿。 // います / あります / です // A dog moves by itself.
+c: {庭|にわ}に{木|き}が＿＿。 // あります / います / {来|き}ます // Plants take あります.
+## {場所|ばしょ} に N が あります・います ~ What is in this place
+i: You describe a room or a street: first the place, then what is there.
+b: {部屋|へや}=place / に=in / テレビ=thing / が=marker / あります=there is -> There is a TV in the room.
+p: に marks where something exists. It is not で, because nothing is happening.
+t: Particle / Use / Example
+t: に / exist / {公園|こうえん}に{人|ひと}がいます
+t: で / act / {公園|こうえん}で{遊|あそ}びます
+p: Ask {何|なに}がありますか for things and だれがいますか for people.
+x: {部屋|へや}で{机|つくえ}があります。 >> {部屋|へや}に{机|つくえ}があります。 ~ Existing takes に.
+f: “May TV sa kuwarto” ay {部屋|へや}にテレビがあります.
+e: {公園|こうえん}*に*{子|こ}ども*が*います。 -- There are children in the park.
+e: {冷蔵庫|れいぞうこ}*に*{何|なに}*が*ありますか。 -- What is in the refrigerator?
+e: {事務所|じむしょ}*に*だれ*が*いますか。だれ*も*いません。 -- Who is in the office? Nobody.
+q: {机|つくえ}の{上|うえ}＿＿{本|ほん}があります。 // に / で / を // Existing takes に.
+c: {部屋|へや}に＿＿いません。 // だれも / だれが / {何|なに}が // Negative + だれも means nobody.
+## N は {場所|ばしょ} に あります・います ~ Where is this one
+i: Now you already know the thing, and you want its place.
+b: はさみ=known thing / は=topic marker / {箱|はこ}の{中|なか}=place / に=in / あります=is -> The scissors are in the box.
+p: Compare the two sentences. New thing: {場所|ばしょ}に N が. Known thing: N は {場所|ばしょ}に.
+t: Question / Pattern
+t: What is in the box? / {箱|はこ}に{何|なに}がありますか
+t: Where are the scissors? / はさみはどこにありますか
+p: どこにありますか and どこですか mean nearly the same.
+f: “Nasa kahon ang gunting” ay はさみは{箱|はこ}にあります.
+e: {田中|たなか}さん*は*{会議室|かいぎしつ}*に*います。 -- Tanaka is in the meeting room.
+e: {銀行|ぎんこう}*は*どこ*に*ありますか。 -- Where is the bank?
+e: {駅|えき}の{前|まえ}*に*あります。 -- It is in front of the station.
+q: アナさん＿＿{食堂|しょくどう}にいます。 // は / が / を // You talk about a known person’s place.
+c: A：かぎは＿＿ありますか。　B：かばんの{中|なか}にあります。 // どこに / {何|なに}が / どこで // The answer is where it is.
+## N の {上|うえ}・{中|なか}・{前|まえ}… ~ Exact position
+i: “On the table”, “behind the door”: Japanese uses a noun for the position.
+b: テーブル=reference / の=link / {上|うえ}=top / に=on -> on the table
+t: Word / Reading / Meaning
+t: {上|うえ} / うえ / on, above
+t: {下|した} / した / under
+t: {前|まえ} / まえ / in front
+t: {後|うし}ろ / うしろ / behind
+t: {右|みぎ} / みぎ / right
+t: {左|ひだり} / ひだり / left
+t: {中|なか} / なか / inside
+t: {外|そと} / そと / outside
+t: {隣|となり} / となり / next door
+t: {近|ちか}く / ちかく / near
+t: {間|あいだ} / あいだ / between
+p: “Between A and B” is A と B の{間|あいだ}.
+x: {上|うえ}のテーブル >> テーブルの{上|うえ} ~ The big thing comes first, the position last.
+f: “ibabaw ng mesa” ay baligtad: “mesa の ibabaw”.
+e: {本|ほん}*の{下|した}に*{写真|しゃしん}があります。 -- There is a photo under the book.
+e: スーパーは{駅|えき}*の{近|ちか}くに*あります。 -- The supermarket is near the station.
+e: {本屋|ほんや}は{花|はな}{屋|や}とスーパー*の{間|あいだ}に*あります。 -- The bookshop is between the flower shop and the supermarket.
+q: “In front of the station” is… // {駅|えき}の{前|まえ} / {前|まえ}の{駅|えき} / {駅|えき}と{前|まえ} // Reference の position.
+c: {銀行|ぎんこう}はコンビニとスーパー＿＿{間|あいだ}にあります。 // の / に / が // A と B の{間|あいだ}.
+## N1 や N2 (など) ~ And so on
+i: There are many things, and you name only a few.
+b: {箱|はこ}の{中|なか}に=in the box / {手紙|てがみ}=example 1 / や=and / {写真|しゃしん}=example 2 / などが=and so on / あります=there are -> There are letters, photos and so on in the box.
+p: と lists everything. や gives examples and tells the listener there is more.
+f: と ay kumpleto ang listahan. や ay “tulad ng … at iba pa”.
+e: {机|つくえ}の{上|うえ}に{本|ほん}*や*ペンがあります。 -- There are books, pens and other things on the desk.
+e: {駅|えき}の{近|ちか}くに{銀行|ぎんこう}*や*スーパー*など*があります。 -- There are banks, supermarkets and so on near the station.
+e: {箱|はこ}の{中|なか}に{手紙|てがみ}*と*{写真|しゃしん}があります。 -- There are a letter and a photo in the box. (only these)
+q: You name only some of the things in your bag. {手帳|てちょう}＿＿ペンがあります。 // や / と / も // や means there is more.
+c: The box has exactly two things. りんご＿＿みかんがあります。 // と / や / など // と is the full list.

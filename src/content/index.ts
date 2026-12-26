@@ -1,17 +1,32 @@
-import type { Kanji, Lesson, Word } from '../lib/types'
+import type { Kanji, Lesson, Part, Question, Teaching, Word } from '../lib/types'
+import { PARTS } from '../lib/types'
+import { parseTeaching } from '../lib/teaching'
 import one from './lesson-01.json'
+import clipQuestions from './clip-questions.json'
 import kanjiOne from './kanji-01.json'
+import kanjiMore from './kanji-n5-n4.json'
 import scene1 from '../art/scene-01-kagoshima.svg?url'
 import scene4 from '../art/scene-04-shimonoseki.svg?url'
 import scene15 from '../art/scene-15-kyoto.svg?url'
 
 /** Add each new lesson here. */
 export const lessons: Lesson[] = [one as unknown as Lesson]
-export const kanji: Kanji[] = kanjiOne.kanji as unknown as Kanji[]
+/** Kanji keep their place in this list, because links use it. Add new ones at the end. */
+export const kanji: Kanji[] = [...(kanjiOne.kanji as unknown as Kanji[]).map(k => ({ ...k, set: 'n5-01' })), ...kanjiMore.kanji as unknown as Kanji[]]
+export interface KanjiSet { id: string; level: string; number: number; title: string; kanji: Kanji[] }
+/** The class order: N5 lessons 1 to 11, then N4 lessons 1 to 20. */
+export const kanjiSets: KanjiSet[] = kanjiMore.sets.map(s => ({ ...s, kanji: kanji.filter(k => k.set === s.id) }))
+/** The grammar of each lesson, one text file per lesson. A new file is picked up by itself. */
+const texts = import.meta.glob<string>('./teaching/*.txt', { query: '?raw', import: 'default', eager: true })
+export const teaching: Teaching[] = Object.keys(texts).sort().map(f => parseTeaching(Number(f.match(/(\d+)\.txt/)![1]), texts[f]))
+export const teachingByNumber = (n: number) => teaching.find(t => t.number === n)
+/** The parts a lesson has now. Only a full lesson file has words and reading. */
+export const partsOf = (n: number): Part[] => lessonByNumber(n) ? PARTS : teachingByNumber(n) ? ['lesson', 'listening'] : []
+export const partLink = (n: number, p: Part) => p === 'listening' && !lessonByNumber(n) ? `listening-${n}` : `lesson-${n}-${p}`
 export const lessonByNumber = (n: number) => lessons.find(l => l.number === n)
 const words = new Map(lessons.flatMap(l => l.vocabulary.map(w => [w.id, { word: w, lesson: l }] as const)))
 export const findWord = (id: string): { word: Word; lesson: Lesson } | undefined => words.get(id)
-const checks = new Map(lessons.flatMap(l => l.lesson.ticketCheck.map(q => [q.id, q] as const)))
+const checks = new Map([...lessons.flatMap(l => l.lesson.ticketCheck), ...teaching.flatMap(t => t.checks)].map(q => [q.id, q] as const))
 export const findCheck = (id: string) => checks.get(id)
 export const findKanjiWord = (id: string) => { const k = kanji.find(k => k.words.some(w => w.id === id)); return k && { kanji: k, word: k.words.find(w => w.id === id)! } }
 
@@ -68,4 +83,12 @@ const S = `かごしま|鹿児島|Names, countries and jobs
 export interface Station { number: number; kana: string; kanji: string; topic: string }
 export const stations: Station[] = S.split('\n').map((l, i) => { const [kana, k, topic] = l.split('|'); return { number: i + 1, kana, kanji: k, topic } })
 const scenes: Record<number, string> = { 1: scene1, 4: scene4, 15: scene15 }
+export const lessonTitle = (n: number) => lessonByNumber(n)?.title ?? stations[n - 1].topic
 export const sceneFor = (n: number) => scenes[n] ?? [scene15, scene1, scene4][n % 3]
+
+export interface ClipPractice { task: string; length?: number; questions: Question[] }
+/** Questions for a 3A clip such as L04-2.mp3: from the finished lesson, or from clip-questions.json. */
+export function practiceFor(file: string): ClipPractice {
+  const own = lessons.flatMap(l => l.listening).find(c => c.file === file)
+  return own ? { task: own.title, length: own.length, questions: own.questions } : (clipQuestions as unknown as Record<string, ClipPractice>)[file.replace('.mp3', '')]
+}
