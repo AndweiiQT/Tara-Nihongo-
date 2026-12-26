@@ -35,11 +35,11 @@ export function usePages(id: string, make: (rows: number) => Section[], two = 10
   const ready = made?.key === key
   useLayoutEffect(() => {
     if (ready || !box.current) return
-    const limit = box.current.clientHeight, parts = [...box.current.querySelectorAll<HTMLElement>('.measure')]
-    if (rows > 3 && limit > 0 && parts.some((el, s) => [...el.children].some((c, i) => sections[s].blocks[i].table && c.getBoundingClientRect().height > limit))) { setFit({ id: key, rows: rows - 1 }); return }
+    const tall = box.current.getBoundingClientRect().height, limit = box.current.offsetHeight, zoom = tall / (limit || 1) || 1, parts = [...box.current.querySelectorAll<HTMLElement>('.measure')]
+    if (rows > 3 && limit > 0 && parts.some((el, s) => [...el.children].some((c, i) => sections[s].blocks[i].table && c.getBoundingClientRect().height > tall))) { setFit({ id: key, rows: rows - 1 }); return }
     const cols = wide(two) ? 2 : 1, pages: Fit[] = []; let height = 0
     parts.forEach((el, s) => {
-      const h = [...el.children].map(c => c.getBoundingClientRect().height), tables = sections[s].blocks.map(b => !!b.table)
+      const h = [...el.children].map(c => c.getBoundingClientRect().height / zoom), tables = sections[s].blocks.map(b => !!b.table)
       let all = balance(h, sections[s].blocks.map(b => !!b.alone && cols === 2), limit, cols)
       if (cols === 2 && tables.some((t, i) => t && h[i] > limit * .5)) { const split = lanes(h, tables, limit); if (Math.ceil(split.length / 2) <= Math.ceil(all.length / 2)) all = split }
       for (let i = 0; i < all.length; i += cols) pages.push({ section: s, cols: all.slice(i, i + cols) })

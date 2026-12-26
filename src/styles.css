@@ -557,3 +557,20 @@ rt { font-size: .5em; color: var(--furigana) }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important } }
 @media (min-width: 760px) and (max-width: 1099px) { .stations { grid-template-columns: repeat(4, minmax(0, 1fr)) } .stations a { padding-inline: 12px } }
 @media (min-width: 760px) and (max-width: 819px) { .play .top { gap: 6px } .play .top .steps button { padding-inline: 7px } }
+/* Monitors: larger lesson text, and short pages sit in the middle of the screen instead of at the top. */
+@media (min-width: 1200px) and (min-height: 820px) {
+  .play:is(.on-lesson, .on-reading, .on-vocabulary) { --z: 1.2; zoom: var(--z); height: calc(100dvh / var(--z)) }
+  .on-lesson .sheet::before { content: ''; flex: 1 1 0 } .on-lesson .sheet::after { content: ''; flex: 1.5 1 0 }
+  .on-lesson .sheet:has(.measuring)::before, .on-lesson .sheet:has(.measuring)::after { flex: 0 0 0 }
+  .on-lesson .sheet > .fit:not(:has(.measuring)) { flex: none }
+  .on-lesson .sheet { gap: 16px } .on-lesson .point-list { gap: 18px; margin-top: 8px } .on-lesson .point-list button { min-height: 104px }
+}
+@media (min-width: 1500px) and (min-height: 900px) { .play:is(.on-lesson, .on-reading, .on-vocabulary) { --z: 1.35 } }
+@media (min-width: 2200px) and (min-height: 1100px) { .play:is(.on-lesson, .on-reading, .on-vocabulary) { --z: 1.6 } }
+@media (min-width: 760px) { .play .sheet + .foot > div { width: min(1240px, 100%) } }
+@media (min-width: 1200px) and (min-height: 820px) {
+  .on-reading .sheet::before { content: ''; flex: 1 1 0 } .on-reading .sheet::after { content: ''; flex: 1.5 1 0 }
+  .on-lesson .recap { min-height: 92px; padding: 14px 22px } .on-lesson .recap > .ja, .on-lesson .recap .marked, .on-lesson .recap > :not(b) { font-size: 22px } .on-lesson .recap b, .on-lesson .recap b .ja { font-size: 18px }
+  .on-lesson .pages .try .options button { padding-inline: 8px } .on-lesson .pages .try .options button .ja { overflow-wrap: normal; white-space: nowrap; font-size: 18px } .on-lesson .pages .try .options.stack button .ja { white-space: normal }
+  .on-lesson .pages .try .options:not(.stack) { display: flex; flex-wrap: wrap } .on-lesson .pages .try .options:not(.stack) button { flex: 1 1 auto; width: auto; min-width: 100px }
+}

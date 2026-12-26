@@ -13,7 +13,7 @@ async function fits(p: Page) {
 async function noScroll(p: Page, where: string) {
   await p.evaluate(() => { document.getAnimations().forEach(a => { try { a.finish() } catch { /* endless ones keep running */ } }) })
   await fits(p); expect(await p.evaluate(() => { const r = (q: string) => document.querySelector(q)?.getBoundingClientRect(), a = r('.steps button:last-child'), b = r('.top .lesson-nav'); return !!a && !!b && a.right > b.left + 1 && a.left < b.right && a.bottom > b.top + 1 && a.top < b.bottom }), `${where} tabs under the lesson switcher`).toBe(false)
-  expect(await p.evaluate(() => ({ page: document.documentElement.scrollHeight - innerHeight > 1, cut: [...document.querySelectorAll('.col, .forms, .sheet, .play')].filter(e => e.scrollHeight > e.clientHeight + 2 || e.scrollWidth > e.clientWidth + 1).map(e => e.className) })), where).toEqual({ page: false, cut: [] })
+  expect(await p.evaluate(() => ({ page: document.documentElement.scrollHeight - innerHeight > 1, cut: [...document.querySelectorAll('.col, .forms, .sheet, .play, .try button')].filter(e => e.scrollHeight > e.clientHeight + 2 || e.scrollWidth > e.clientWidth + 1).map(e => e.className) })), where).toEqual({ page: false, cut: [] })
 }
 const button = (p: Page, name: string | RegExp) => p.getByRole('button', { name, exact: typeof name === 'string' })
 /** Turns through the word list and starts the flashcards. All 40 words must come by. */
@@ -122,7 +122,7 @@ test('The front page shows the trip, a board and a writing pad on every screen',
 })
 test('Every lesson from 1 to 26 fits the screen without scrolling, and a finished one opens the next', async ({ page: p }) => {
   test.setTimeout(600_000); const errors: string[] = []; p.on('pageerror', e => errors.push(String(e)))
-  for (const [w, h] of [[360, 740], [412, 780], [800, 1180], [820, 1180], [1000, 700], [1366, 630], [1536, 730]] as const) { await p.setViewportSize({ width: w, height: h })
+  for (const [w, h] of [[360, 740], [412, 780], [800, 1180], [820, 1180], [1000, 700], [1366, 630], [1280, 900], [1536, 730], [1920, 950]] as const) { await p.setViewportSize({ width: w, height: h })
     for (let n = 1; n <= 26; n++) { await p.goto(`/#lesson-${n}-lesson`); if (w > 360) await p.locator('.steps button').first().click(); await button(p, 'Start with point 1').click(); for (let turns = 0; ; turns++) { await noScroll(p, `lesson ${n} page ${turns}`); if (await button(p, 'Start the quiz').count()) break; await p.locator('.foot .big-button').last().click(); expect(turns).toBeLessThan(80) } } }
   await p.goto('/#lesson-2-lesson'); await button(p, 'Quiz').click()
   for (let i = 0; await p.locator('.options').count(); i++) { await choose(p, p.locator('.options button').first()); await button(p, 'Continue').click(); expect(i).toBeLessThan(60) }
