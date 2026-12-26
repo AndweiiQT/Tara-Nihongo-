@@ -14,7 +14,7 @@ test('Phone and laptop share progress, including work done offline', async ({ br
     await a.goto('/#mistakes'); const missed = await a.locator('.mistake-list li').count(); expect(missed).toBeGreaterThan(0)
     await A.setOffline(false); await a.waitForTimeout(4500)
     await b.getByRole('button', { name: 'Sync now' }).click(); await b.waitForTimeout(800); await b.goto('/#mistakes'); await expect(b.locator('.mistake-list li')).toHaveCount(missed)
-    await b.goto('/#lesson-1-lesson'); await b.getByRole('button', { name: 'Start with point 1' }).click(); await b.getByRole('button', { name: 'Hide furigana' }).click(); await b.waitForTimeout(4500)
+    await b.goto('/#lesson-1-lesson'); await b.getByRole('button', { name: 'Start with point 1' }).click(); await b.getByLabel('Text options').click(); await b.getByRole('button', { name: 'Hide furigana' }).click(); await b.waitForTimeout(4500)
     await a.goto('/#offline'); await a.getByRole('button', { name: 'Sync now' }).click(); await expect(a.locator('.app.no-furigana')).toBeAttached()
   } finally { server.kill() }
 })

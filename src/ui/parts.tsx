@@ -80,6 +80,12 @@ export function Help() {
     <button type="button" onClick={() => void setSetting('big', !b)}>{b ? 'Smaller text' : 'Larger text'}</button>
   </div>
 }
+/** The same reading help behind one small button. */
+export function TextMenu() {
+  const box = useRef<HTMLDetailsElement>(null)
+  useEffect(() => { const out = (e: PointerEvent) => { if (box.current?.open && !box.current.contains(e.target as Node)) box.current.open = false }; addEventListener('pointerdown', out); return () => removeEventListener('pointerdown', out) }, [])
+  return <details className="text-menu" ref={box}><summary aria-label="Text options">Aa</summary><Help /></details>
+}
 /** The chat area scrolls to the newest message. */
 export function Chat({ children, turn, top }: { children: ReactNode; turn: unknown; top?: boolean }) {
   const ref = useRef<HTMLElement>(null)

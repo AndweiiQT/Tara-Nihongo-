@@ -15,7 +15,8 @@ export function ListeningPart({ lesson }: { lesson: Lesson }) {
   useEffect(() => needClips(lesson.listening.flatMap(c => c.file ?? [])), [lesson.id])
   const save = (n: Draft) => { setD(n); setDraft(key, n); setPicked(null) }
   const have = (c: Clip) => c.source === 'computer' || files.includes(c.file!)
-  const ready = lesson.listening.filter(have), clip = lesson.listening.find(c => c.id === d.clip), q = clip?.questions[d.i], started = useRef(false)
+  const order = [...lesson.listening].sort((a, b) => Number(a.source === 'computer') - Number(b.source === 'computer'))   // real speakers first
+  const ready = order.filter(have), clip = lesson.listening.find(c => c.id === d.clip), q = clip?.questions[d.i], started = useRef(false)
   useEffect(() => {
     if (!clip) return; let live = true; started.current = false; setHeard(false); setNow({ t: 0, d: 0, on: false })
     void (clip.source === 'computer' ? Promise.resolve(wordAudio(lesson.id, clip.audio!)) : fileUrl(clip.file!)).then(u => { if (live) setSrc(u) })
@@ -30,7 +31,7 @@ export function ListeningPart({ lesson }: { lesson: Lesson }) {
     const finish = () => { const done = ready.filter(c => d.finished.includes(c.id)).flatMap(c => c.questions); void record('step.finished', key, { right, total: done.length }); void record('lesson.stamped', lesson.id); go(`lesson-${lesson.number}-stamp`) }
     return <Frame number={lesson.number} part="listening" steps={steps} turn="clips" top action={next ? <><Big onClick={() => save({ ...d, clip: next.id, i: 0 })}>{d.finished.length ? 'Next clip' : 'Start listening'}</Big>{!!d.finished.length && <button type="button" className="link" onClick={finish}>Finish with {d.finished.length} of {ready.length} clips</button>}</> : <Big onClick={finish}>Get your stamp</Big>}>
       <Tara>{next ? 'Listen once before you answer. The script opens after your first answer.' : `All clips done. You got ${right} of ${total.length} right.`}</Tara>
-      <div className="rows">{lesson.listening.map(c => <button key={c.id} type="button" disabled={!have(c)} onClick={() => save({ ...d, clip: c.id, i: 0 })}><span>{c.title}<small>{c.source === 'computer' ? 'Practice clip, computer voice' : have(c) ? c.file : online.has(c.file!) ? 'Downloading, or waiting for internet' : `${c.file} is not added yet`}</small></span>{d.finished.includes(c.id) && <Icon name="check" size={20} />}</button>)}</div>
+      <div className="rows">{order.map(c => <button key={c.id} type="button" disabled={!have(c)} onClick={() => save({ ...d, clip: c.id, i: 0 })}><span>{c.title}<small>{c.source === 'computer' ? 'Extra practice, computer voice (AI)' : have(c) ? `Real speakers, ${c.file}` : online.has(c.file!) ? 'Downloading, or waiting for internet' : `${c.file} is not added yet`}</small></span>{d.finished.includes(c.id) && <Icon name="check" size={20} />}</button>)}</div>
       {missing > 0 && <ImportClips />}
     </Frame>
   }

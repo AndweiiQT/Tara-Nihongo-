@@ -1,3 +1,4 @@
+import { balance, fill, lanes } from '../src/ui/pages'
 import { describe, expect, it } from 'vitest'
 import lesson from '../src/content/lesson-01.json'
 import kanji from '../src/content/kanji-01.json'
@@ -130,4 +131,10 @@ describe('automatic sync', () => {
     a.set = [{ key: 'furigana', value: false, updatedAt: '2026-12-22T11:00:00Z' }]; b.set = [{ key: 'furigana', value: true, updatedAt: '2026-12-22T10:00:00Z' }]
     await syncOnce(a, s); await syncOnce(b, s); expect(b.set[0].value).toBe(false); await syncOnce(a, s); expect(a.set[0].value).toBe(false)
   })
+})
+
+describe('lesson pages', () => {
+  it('fills columns in order and starts a new one where asked', () => { expect(fill([100, 100, 100], [false, false, false], 220)).toEqual([[0, 1], [2]]); expect(fill([50, 50], [false, true], 220)).toEqual([[0], [1]]) })
+  it('makes even columns without adding a page', () => expect(balance([100, 100, 100, 100], [false, false, false, false], 400, 2)).toEqual([[0, 1], [2, 3]]))
+  it('puts tables on the right and loses nothing', () => { const l = lanes([80, 300, 60, 60], [false, true, false, false], 320); expect(l[0]).toEqual([0, 2, 3]); expect(l[1]).toEqual([1]); expect(l.flat().sort()).toEqual([0, 1, 2, 3]) })
 })
