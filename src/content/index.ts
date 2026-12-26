@@ -5,9 +5,6 @@ import one from './lesson-01.json'
 import clipQuestions from './clip-questions.json'
 import kanjiOne from './kanji-01.json'
 import kanjiMore from './kanji-n5-n4.json'
-import scene1 from '../art/scene-01-kagoshima.svg?url'
-import scene4 from '../art/scene-04-shimonoseki.svg?url'
-import scene15 from '../art/scene-15-kyoto.svg?url'
 
 /** Add each new lesson here. */
 export const lessons: Lesson[] = [one as unknown as Lesson]
@@ -82,9 +79,7 @@ const S = `かごしま|鹿児島|Names, countries and jobs
 わっかない|稚内|Humble language`
 export interface Station { number: number; kana: string; kanji: string; topic: string }
 export const stations: Station[] = S.split('\n').map((l, i) => { const [kana, k, topic] = l.split('|'); return { number: i + 1, kana, kanji: k, topic } })
-const scenes: Record<number, string> = { 1: scene1, 4: scene4, 15: scene15 }
 export const lessonTitle = (n: number) => lessonByNumber(n)?.title ?? stations[n - 1].topic
-export const sceneFor = (n: number) => scenes[n] ?? [scene15, scene1, scene4][n % 3]
 
 export interface ClipPractice { task: string; length?: number; questions: Question[] }
 /** Questions for a 3A clip such as L04-2.mp3: from the finished lesson, or from clip-questions.json. */

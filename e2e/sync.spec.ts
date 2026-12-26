@@ -10,7 +10,7 @@ test('Phone and laptop share progress, including work done offline', async ({ br
     const A = await browser.newContext({ viewport: { width: 412, height: 915 } }), B = await browser.newContext(), a = await A.newPage(), b = await B.newPage()
     await signIn(a); await signIn(b); await a.evaluate(() => navigator.serviceWorker.ready); await a.waitForTimeout(1200)
     await A.setOffline(true); await a.goto('/#kanji-quiz')
-    for (let i = 0; i < 10; i++) { await a.locator('.options button').first().click(); await a.getByRole('button', { name: 'Next', exact: true }).click() }
+    for (let i = 0; i < 10; i++) { await a.locator('.options button').first().click(); await a.getByRole('button', { name: 'Check' }).click(); await a.getByRole('button', { name: 'Continue' }).click() }
     await a.goto('/#mistakes'); const missed = await a.locator('.mistake-list li').count(); expect(missed).toBeGreaterThan(0)
     await A.setOffline(false); await a.waitForTimeout(4500)
     await b.getByRole('button', { name: 'Sync now' }).click(); await b.waitForTimeout(800); await b.goto('/#mistakes'); await expect(b.locator('.mistake-list li')).toHaveCount(missed)

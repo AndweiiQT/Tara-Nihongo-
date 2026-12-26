@@ -5,7 +5,7 @@ import { answerQuiz, firstTryRight, quizFinished, startQuiz, type QuizState } fr
 import { shuffle } from '../lib/random'
 import { getDraft, newId, record, setDraft } from '../lib/store'
 import type { Choice, Example, Topic } from '../lib/types'
-import { Big, En, go, Ja, Me, Mixed, Options, Tara, Them } from '../ui/parts'
+import { Big, En, End, go, Ja, Line, Mixed, Options, Question, Tara } from '../ui/parts'
 import { usePages, type Block, type Section } from '../ui/pages'
 import { Builder, Marked } from '../ui/teach'
 import { Frame } from './Frame'
@@ -51,8 +51,8 @@ interface Draft { phase: 'start' | 'points' | 'kanji' | 'summary' | 'check' | 'd
 /** The lesson proper: overview, then each point (learn, then examples), kanji, summary and ticket check. Points turn like slides. */
 export function LessonPart({ number }: { number: number }) {
   const key = lessonId(number) + '/lesson', full = lessonByNumber(number), { topics, goal, reads, ...T } = teachingByNumber(number)!, checks = full?.lesson.ticketCheck ?? T.checks
-  const [d, setD] = useState<Draft>(() => { const s = getDraft<Draft>(key); return s ? { ...s, i: Math.min(s.i, topics.length - 1) } : { phase: 'start', i: 0 } }), [picked, setPicked] = useState<string | null>(null)
-  const save = (n: Draft) => { setD(n); setDraft(key, n); setPicked(null) }
+  const [d, setD] = useState<Draft>(() => { const s = getDraft<Draft>(key); return s ? { ...s, i: Math.min(s.i, topics.length - 1) } : { phase: 'start', i: 0 } })
+  const save = (n: Draft) => { setD(n); setDraft(key, n) }
   const at = (i: number, page = 0) => save({ ...d, phase: 'points', i, page })
   const check = (): Draft => ({ ...d, phase: 'check', quiz: d.quiz && !quizFinished(d.quiz) ? d.quiz : startQuiz(checks.map(q => q.id), newId()) })
   const last = d.i + 1 === topics.length, t = topics[d.i]
@@ -67,39 +67,37 @@ export function LessonPart({ number }: { number: number }) {
     { name: `Point ${d.i + 1}/${topics.length}`, on: d.phase === 'points', go: () => at(d.i) },
     { name: 'Kanji', on: d.phase === 'kanji', go: () => save({ ...d, phase: 'kanji', page: 0 }) },
     { name: 'Summary', on: d.phase === 'summary', go: () => save({ ...d, phase: 'summary', page: 0 }) },
-    { name: 'Check', on: d.phase === 'check' || d.phase === 'done', go: () => save(check()) }]
+    { name: 'Quiz', on: d.phase === 'check' || d.phase === 'done', go: () => save(check()) }]
   const frame = { number, part: 'lesson' as const, steps }
-  if (d.phase === 'start') return <Frame {...frame} turn="start" top action={<Big onClick={() => at(0)}>Start with point 1</Big>}>
+  if (d.phase === 'start') return <Frame {...frame} action={<Big onClick={() => at(0)}>Start with point 1</Big>}><main className="sheet scroll">
     <Tara><b>After this lesson you can:</b> {goal[0].toLowerCase() + goal.slice(1)}</Tara>
-    <ol className="point-list">{topics.map((x, i) => <li key={x.id}><button type="button" onClick={() => at(i)}><b>{i + 1}</b><span><Mixed>{x.pattern}</Mixed><small>{x.title}</small></span></button></li>)}</ol></Frame>
+    <ol className="point-list">{topics.map((x, i) => <li key={x.id}><button type="button" onClick={() => at(i)}><b>{i + 1}</b><span><Mixed>{x.pattern}</Mixed><small>{x.title}</small></span></button></li>)}</ol></main></Frame>
   if (paged.sections.length) {
     const points = d.phase === 'points', kanjiStep = d.phase === 'kanji'
     const back = () => page ? turn(page - 1) : points ? d.i ? at(d.i - 1, 99) : save({ ...d, phase: 'start' }) : kanjiStep ? at(topics.length - 1, 99) : save({ ...d, phase: 'kanji', page: 99 })
     const next = () => after ? turn(page + 1) : points ? last ? save({ ...d, phase: 'kanji', page: 0 }) : at(d.i + 1) : kanjiStep ? save({ ...d, phase: 'summary', page: 0 }) : save(check())
-    const label = after ? points && after.section !== here?.section ? 'See examples' : 'Next' : points ? last ? 'Kanji' : 'Next point' : kanjiStep ? 'Summary' : 'Start the ticket check'
-    return <Frame {...frame} focus="paged" turn={page} action={<><Big plain onClick={back}>Back</Big>{dots || <span />}<Big onClick={next}>{label}</Big></>}>
+    const label = after ? points && after.section !== here?.section ? 'See examples' : 'Next' : points ? last ? 'Kanji' : 'Next point' : kanjiStep ? 'Summary' : 'Start the quiz'
+    return <Frame {...frame} className="paged" action={<div className="turner"><Big plain onClick={back}>Back</Big>{dots || <span />}<Big onClick={next}>{label}</Big></div>}><main className="sheet">
       {points ? <header className="point-head"><h2><Mixed>{t.pattern}</Mixed></h2><p>{here?.section ? 'Examples' : t.title}</p></header> : <header className="point-head"><h2>{kanjiStep ? 'Kanji check' : 'Summary'}</h2><p>{kanjiStep ? 'Read without furigana, then check.' : 'Can you make your own sentence for each?'}</p></header>}
-      <div className="teach fit">{paged.view(page)}</div></Frame>
+      <div className="teach fit">{paged.view(page)}</div></main></Frame>
   }
   const q = d.quiz?.queue[0] && checks.find(c => c.id === d.quiz!.queue[0].id)
   if (d.phase === 'check' && d.quiz && q) {
-    const right = picked === q.answer, opts = shuffle(q.options, d.quiz.seed + d.quiz.turn)
-    const pick = (o: string) => { setPicked(o); void record('check.answered', q.id, { correct: o === q.answer, choice: o, firstTry: !d.quiz!.missed.includes(q.id) }) }
-    const next = () => {
+    const opts = shuffle(q.options, d.quiz.seed + d.quiz.turn)
+    const pick = (o: string, correct: boolean) => { void record('check.answered', q.id, { correct, choice: o, firstTry: !d.quiz!.missed.includes(q.id) }) }
+    const next = (right: boolean) => {
       const quiz = answerQuiz(d.quiz!, right)
       if (!quizFinished(quiz)) return save({ ...d, quiz })
       const score: [number, number] = [firstTryRight(quiz), quiz.total]
       void record('step.finished', key, { right: score[0], total: score[1] }); save({ ...d, quiz, phase: 'done', score })
     }
-    return <Frame {...frame} focus="talk" turn={`${d.quiz.turn}${picked}`} action={picked ? <Big onClick={next}>Next</Big> : <Options stack={q.options.some(o => plain(o).length > 9)} items={opts.map(o => ({ key: o, node: <Mixed>{o}</Mixed> }))} picked={picked} right={q.answer} onPick={pick} />}>
-      <p className="count">{d.quiz.done.length} of {d.quiz.total} done</p><Tara>Ticket check! Choose the best answer.</Tara><Them><Mixed>{q.prompt}</Mixed></Them>
-      {picked && <><Me><Mixed>{picked}</Mixed></Me><Tara live>{right ? 'Ayos! ' : 'Sayang! '}{!right && <>The answer is <Mixed>{q.answer}</Mixed>. </>}<Mixed>{q.explanation}</Mixed></Tara></>}
-    </Frame>
+    return <Frame {...frame} line={<Line done={d.quiz.done.length} of={d.quiz.total} />}><Question key={d.quiz.turn} label="Choose the best answer" prompt={<span className="ask"><Mixed>{q.prompt}</Mixed></span>} stack={q.options.some(o => plain(o).length > 9)} items={opts.map(o => ({ key: o, node: <Mixed>{o}</Mixed> }))} right={q.answer} onAnswer={pick} onNext={next} why={() => <Mixed>{q.explanation}</Mixed>} /></Frame>
   }
   const more = !full && teachingByNumber(number + 1)
-  return <Frame {...frame} focus="talk" turn="done" action={full
-    ? <div className="pair"><Big plain onClick={() => save({ ...d, phase: 'check', quiz: startQuiz(checks.map(x => x.id), newId()) })}>Check again</Big><Big onClick={() => go(`lesson-${number}-reading`)}>Next: reading</Big></div>
+  const again = () => save({ ...d, phase: 'check', quiz: startQuiz(checks.map(x => x.id), newId()) })
+  return <Frame {...frame} action={full
+    ? <div className="pair"><Big plain onClick={again}>Quiz again</Big><Big onClick={() => go(`lesson-${number}-reading`)}>Next: reading</Big></div>
     : <div className="pair"><Big plain onClick={() => go(`listening-${number}`)}>Listening clips</Big><Big onClick={() => go(more ? `lesson-${number + 1}-lesson` : 'route')}>{more ? `Next: Lesson ${number + 1}` : 'See the route'}</Big></div>}>
-    <Tara>Your ticket is valid! {d.score && <>You got {d.score[0]} of {d.score[1]} right on the first try.</>} {full ? 'Now let’s read.' : <>Next station: <Ja>{stations[number]?.kana ?? ''}</Ja>.</>}</Tara>
-    {!full && <button type="button" className="again" onClick={() => save({ ...d, phase: 'check', quiz: startQuiz(checks.map(x => x.id), newId()) })}>Take the ticket check again</button>}</Frame>
+    <End title={`Lesson ${number} grammar complete`} stats={d.score && [[`${d.score[0]} of ${d.score[1]}`, 'right first time'], [d.score[1] - d.score[0], 'to review']]} note={full ? 'Your ticket is valid. Now let’s read.' : <>Your ticket is valid. Next station: <Ja>{stations[number]?.kana ?? ''}</Ja>.</>}>
+      {!full && <button type="button" className="link" onClick={again}>Take the quiz again</button>}</End></Frame>
 }

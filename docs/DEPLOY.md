@@ -24,7 +24,7 @@ Then on the S25 Ultra:
 7. **Redeploy.** The new values only work after a new deployment.
 8. On the phone, accept "A new version is ready", then sign in under **Offline and sync**. Do the same on the laptop.
 
-Test it: miss a word in airplane mode on the phone, go back online, then open **Mistakes** on the laptop.
+Test it: miss a word in airplane mode on the phone, go back online, then open **Review** on the laptop.
 
 Anything you studied before signing in is kept and uploaded to your account. Supabase pauses free projects after one week without use. Studying still works, and sync continues after you restore the project.
 

@@ -6,10 +6,9 @@ import { dueNow, reviewList } from '../lib/review'
 import { getSetting, useStore } from '../lib/store'
 import { checkStroke, pointsOf, type Point } from '../lib/strokes'
 import type { Kanji } from '../lib/types'
-import { Icon, Ja, Menu } from '../ui/parts'
-import { REGIONS } from './Home'
-import { Trip } from './Trip'
-import taraArt from '../art/tara.svg?url'
+import { Figure, Icon, Ja } from '../ui/parts'
+import { Clouds, PLACES, REGIONS, regionOf } from './Home'
+import face from '../art/tara-face.svg?url'
 
 const WHO = [{ ja: 'わたし', en: 'I', tl: 'ako' }, { ja: 'アナさん', en: 'Ana', tl: 'si Ana' }, { ja: 'リーさん', en: 'Mr. Lee', tl: 'si Lee' }, { ja: 'あの{人|ひと}', en: 'that person', tl: 'ang taong iyon' }]
 const WHAT = [{ ja: '{学生|がくせい}', en: 'a student', tl: 'estudyante' }, { ja: '{先生|せんせい}', en: 'a teacher', tl: 'guro' }, { ja: '{医者|いしゃ}', en: 'a doctor', tl: 'doktor' }, { ja: 'フィリピン{人|じん}', en: 'Filipino', tl: 'Pilipino' }]
@@ -54,16 +53,25 @@ function Write() {
       <a className="more" href="#kanji">All {kanji.length} kanji for N5 and N4 <Icon name="next" size={18} /></a></div></div></section>
 }
 
-/** The front page: ride through Japan, build a sentence, write a kanji, then get on. */
+/** How wide each landmark is, and what its lessons are about. */
+const WIDE = [1.25, .8, .9, 1.45, 1.15, 1.2, 1.15], ABOUT = ['Names, prices and getting around.', 'Tell the time and talk about your day.', 'Describe things and ask politely.', 'Join sentences and share what you have done.', 'Say “if”, and explain your reasons.', 'Plans, advice and conditions.', 'Reasons, reports and polite speech.']
+function Japan({ start, children }: { start: number; children: React.ReactNode }) {
+  const [at, setAt] = useState(start), total = WIDE.reduce((a, b) => a + b, 0), x = 1.5 + (WIDE.slice(0, at).reduce((a, b) => a + b, 0) + WIDE[at] / 2) / total * 97, [name, from, to] = REGIONS[at]
+  return <header className="front" style={{ '--m': `calc(50vw - ${at * 150 + 75}px)` } as React.CSSProperties}><Clouds /><section className="hi"><h1>Learn Japanese,<br />one station at a time</h1><p key={at} aria-live="polite"><a href={`#learn-${from}`}>{name}, lessons {from} to {to}</a> {ABOUT[at]}</p>{children}</section>
+    <section className="japan" role="group" aria-label="Regions of the trip">{REGIONS.map(([n], i) => <button key={n} type="button" aria-pressed={i === at} aria-label={n} onClick={() => setAt(i)}><img src={PLACES[i]} alt="" /></button>)}</section>
+    <section className="tracks"><div aria-hidden="true"><svg style={{ left: `${x}%` }} viewBox="0 0 560 96"><path d="M0 14Q0 2 12 2H400C470 4 524 38 552 74Q560 88 544 88H0Z" fill="#fff" /><path d="M0 54H534L546 68H0Z" fill="#23407a" /><path d="M0 78H552Q554 88 544 88H0Z" fill="#dbe5ec" /><path d="M424 18Q466 28 494 48H440Q424 48 422 34Z" fill="#17303a" /><path d="M24 18h34v22H24zM74 18h34v22H74zM124 18h34v22h-34zM174 18h34v22h-34zM224 18h34v22h-34z" fill="#4e8ca8" /><rect x="288" y="8" width="104" height="62" rx="16" fill="#fff0b8" stroke="#23407a" strokeWidth="5" /><svg x="291" y="11" width="98" height="56" viewBox="-49 -148 98 56"><image href={face} x="-46" y="-148" width="92" height="92" /></svg></svg></div>
+      <ol>{REGIONS.map(([n, a, b], i) => <li key={n}><b>{n}</b><span>{i ? '' : 'Lessons '}{a} to {b}</span></li>)}</ol></section></header>
+}
+
+/** The front page: see the trip, build a sentence, write a kanji, then get on. */
 export function Landing() {
-  const { events } = useStore(), j = journey(events, getSetting('lastLesson', 0)), n = j.current || j.open[j.open.length - 1], due = dueNow(reviewList(events)).length, region = Math.max(0, REGIONS.findIndex(([, a, b]) => n >= a && n <= b))
+  const { events } = useStore(), j = journey(events, getSetting('lastLesson', 0)), n = j.current || j.open[j.open.length - 1], due = dueNow(reviewList(events)).length
   const start = '#' + (j.current ? partLink(n, nextPart(n, events) ?? 'lesson') : 'route'), label = `${events.length ? 'Continue' : 'Start'} Lesson ${n}`
   const tickets = [
     { href: '#route', stub: teaching.length, name: 'Grammar', text: `Lessons 1 to ${teaching.length}, explained first` }, { href: '#kanji', stub: kanji.length, name: 'Kanji', text: 'Read, write and quiz' },
     { href: '#listening', stub: ALL_CLIPS.length, name: 'Listening', text: 'Real speakers, with questions' }, { href: '#mistakes', stub: due, name: 'Review', text: due ? 'Waiting for you now' : 'Nothing due now' }]
-  return <div className="landing"><Menu current="home" />
-    <Trip start={region}><h1>Learn Japanese, one station at a time</h1><p>Your Minna no Nihongo class, as a train trip from Kagoshima to Wakkanai.</p><a className="big-button" href={start}>{label}</a></Trip>
+  return <div className="landing"><Japan start={regionOf(n)}><div className="acts"><a className="big-button" href={start}>{label}</a><a className="big-button plain" href="#today">Open the menu</a></div></Japan>
     <main><Board /><Write />
-      <section className="board-train"><div className="wrap"><div className="go-text"><h2>Tara na! The train is waiting.</h2><p>{j.done.size ? `${j.done.size} of ${stations.length} lessons done. ` : ''}It works offline, and your phone and laptop stay in sync.</p><a className="big-button" href={start}>{label}</a></div><img src={taraArt} alt="Tara, the tarsier conductor, waving" />
-        <ul className="passes">{tickets.map(t => <li key={t.name}><a href={t.href}><b>{t.stub}</b><span><strong>{t.name}</strong><small>{t.text}</small></span></a></li>)}</ul></div></section></main></div>
+      <section className="board-train"><div className="wrap"><Figure mood="wave" alt="Tara, the tarsier conductor" /><div className="go-text"><h2>The train is waiting</h2><p>{j.done.size ? `${j.done.size} of ${stations.length} lessons done. ` : ''}It works offline, and your phone and laptop stay in sync.</p><a className="big-button" href={start}>{label}</a></div>
+        <ul className="tickets">{tickets.map(t => <li key={t.name}><a href={t.href}><b className="num">{t.stub}</b><span><strong>{t.name}</strong><small>{t.text}</small></span></a></li>)}</ul></div></section></main></div>
 }
