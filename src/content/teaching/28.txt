@@ -1,0 +1,57 @@
+go: Say two actions at the same time, talk about habits, and give several reasons.
+k: 音楽勉強朝運動味特英
+r: {音楽|おんがく}を{聞|き}きながら{勉強|べんきょう}します。 -- I study while listening to music.
+r: {毎朝|まいあさ}{運動|うんどう}しています。 -- I exercise every morning.
+r: この{店|みせ}は{安|やす}いし、{味|あじ}もいいです。 -- This restaurant is cheap, and it tastes good too.
+r: {特|とく}に{英語|えいご}が{好|す}きです。 -- I especially like English.
+## ～ながら ~ While doing
+i: One person does two things at the same time.
+b: {音楽|おんがく}を=music / {聞|き}きながら=while listening / {勉強|べんきょう}します=study -> I study while listening to music.
+p: Take the ます form without ます and add ながら. The action at the end is the main one.
+p: It also works over a long time: work and study in the same years.
+x: {父|ちち}が{料理|りょうり}しながら、{母|はは}が{掃除|そうじ}します。 >> {父|ちち}が{料理|りょうり}して、{母|はは}が{掃除|そうじ}します。 ~ Both actions need the same person.
+f: “Habang nakikinig ng musika, nag-aaral ako.”
+e: コーヒーを{飲|の}み*ながら*{話|はな}しましょう。 -- Let’s talk over a coffee.
+e: {歩|ある}き*ながら*{電話|でんわ}しないでください。 -- Please do not use the phone while walking.
+e: {働|はたら}き*ながら*{大学|だいがく}に{通|かよ}っています。 -- I go to university while working.
+q: {写真|しゃしん}を＿＿ながら{説明|せつめい}します。 // {見|み}せ / {見|み}せて / {見|み}せる // ます form without ます.
+c: テレビを＿＿ながらご{飯|はん}を{食|た}べます。 // {見|み} / {見|み}て / {見|み}る // {見|み}ます → {見|み}ながら.
+## V ています ({習慣|しゅうかん}) ~ A habit
+i: You talk about something you do again and again.
+b: {毎朝|まいあさ}=every morning / {走|はし}っています=I run (as a habit) -> I run every morning.
+p: ています is not only for now. With words like {毎日|まいにち} or いつも it shows a habit.
+p: A past habit is ていました.
+t: Now / Habit
+t: {今|いま}{走|はし}っています / {毎朝|まいあさ}{走|はし}っています
+e: {休|やす}みの{日|ひ}はいつも{子|こ}どもと{遊|あそ}ん*でいます*。 -- On days off I always play with my child.
+e: {健康|けんこう}のために{野菜|やさい}をたくさん{食|た}べ*ています*。 -- For my health I eat a lot of vegetables.
+e: {子|こ}どものとき、{毎晩|まいばん}{日記|にっき}を{書|か}い*ていました*。 -- As a child I wrote a diary every night.
+q: {毎日|まいにち}2{時間|じかん}{日本語|にほんご}を{勉強|べんきょう}＿＿。(habit) // しています / してあります / しました // A repeated action: ています.
+c: {学生|がくせい}のとき、{週末|しゅうまつ}はパン{屋|や}で＿＿。 // {働|はたら}いていました / {働|はたら}いています / {働|はたら}きます // A habit in the past.
+## ～し、～し ~ And what’s more
+i: You have more than one reason, or more than one good point.
+b: {安|やす}いし=it’s cheap, and / {近|ちか}いし=it’s near, and / いいです=good -> It is cheap, near, and good.
+p: Use the plain form before し. も often appears: {味|あじ}もいいし.
+t: Type / Before し
+t: Verb / {行|い}くし, {行|い}かないし
+t: い adjective / {安|やす}いし
+t: な adjective, noun / {静|しず}かだし, {学生|がくせい}だし
+f: “Mura na, malapit pa.”
+e: {田中|たなか}さんは{親切|しんせつ}だ*し*、{仕事|しごと}もできます。 -- Mr. Tanaka is kind, and he is good at his job too.
+e: {雨|あめ}だ*し*、{寒|さむ}い*し*、きょうは{出|で}かけません。 -- It is raining and cold, so I am not going out today.
+e: この{町|まち}は{静|しず}かだ*し*、{緑|みどり}も{多|おお}い*し*、{住|す}みやすいです。 -- This town is quiet and green, so it is easy to live in.
+q: この{部屋|へや}は＿＿し、{広|ひろ}いです。 // きれいだ / きれい / きれいな // な adjectives take だ before し.
+c: {頭|あたま}も{痛|いた}い＿＿、{熱|ねつ}もあるし、きょうは{休|やす}みます。 // し / と / や // Two reasons joined with し.
+## それに・それで ~ Besides, and so
+i: You add one more point, or you give the result.
+b: {安|やす}いです。=It’s cheap. / それに=besides / おいしいです。=it’s tasty. -> It is cheap. Besides, it is tasty.
+p: それに adds one more point in the same direction.
+p: それで gives the result: “and so”.
+t: Word / Job
+t: それに / one more reason
+t: それで / the result
+e: {値段|ねだん}も{安|やす}いし、*それに*{駅|えき}から{近|ちか}いです。 -- The price is low, and besides, it is near the station.
+e: きのう{熱|ねつ}がありました。*それで*、{会社|かいしゃ}を{休|やす}みました。 -- I had a fever yesterday, so I took the day off.
+e: このかばんは{軽|かる}いです。*それに*{丈夫|じょうぶ}です。 -- This bag is light. It is strong too.
+q: {電車|でんしゃ}が{止|と}まりました。＿＿、{遅|おく}れました。 // それで / それに / でも // Being late is the result.
+c: この{店|みせ}はおいしいです。＿＿、{店|みせ}の{人|ひと}も{親切|しんせつ}です。 // それに / それで / だから // You add another good point.

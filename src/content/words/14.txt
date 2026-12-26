@@ -1,0 +1,42 @@
+01 = つけます = turn on (light, TV) = buksan (ilaw, TV)
+02 = {消|け}します = turn off = patayin (ilaw, TV)
+03 = {開|あ}けます = open = buksan (pinto)
+04 = {閉|し}めます = close = isara
+05 = {急|いそ}ぎます = hurry = magmadali
+06 = {待|ま}ちます = wait = maghintay
+07 = {持|も}ちます = hold, carry = hawakan, dalhin
+08 = {取|と}ります = take, pass = kunin, iabot
+09 = {手伝|てつだ}います = help (with a task) = tumulong
+10 = {呼|よ}びます = call (someone over) = tawagin
+11 = {話|はな}します = speak, talk = magsalita, makipag-usap
+12 = {使|つか}います = use = gamitin
+13 = {止|と}めます = stop, park = ihinto, iparada
+14 = {見|み}せます = show = ipakita
+15 = [{住所|じゅうしょ}を～]{教|おし}えます = tell [an address] = sabihin, ituro
+16 = {座|すわ}ります = sit down = umupo
+17 = {立|た}ちます = stand up = tumayo
+18 = [{喫茶店|きっさてん}に～]{入|はい}ります = enter [a café] = pumasok
+19 = [{喫茶店|きっさてん}を～]{出|で}ます = leave [a café] = lumabas
+20 = [{雨|あめ}が～]{降|ふ}ります = rain, fall = umulan
+21 = コピーします = make a copy = magpa-photocopy
+22 = {電気|でんき} = electricity, light = kuryente, ilaw
+23 = エアコン = air conditioner = aircon
+24 = パスポート = passport = pasaporte
+25 = {名前|なまえ} = name = pangalan
+26 = {住所|じゅうしょ} = address = tirahan
+27 = {地図|ちず} = map = mapa
+28 = {塩|しお} = salt = asin
+29 = {砂糖|さとう} = sugar = asukal
+30 = {問題|もんだい} = question, problem = tanong, problema
+31 = {答|こた}え = answer = sagot
+32 = {読|よ}み{方|かた} = how to read it = paano basahin
+33 = ～{方|かた} = how to …, way of … = paraan ng …
+34 = まっすぐ = straight ahead = diretso
+35 = ゆっくり = slowly, take your time = dahan-dahan
+36 = すぐ = right away = agad
+37 = また = again = ulit
+38 = {後|あと}で = later = mamaya
+39 = もう{少|すこ}し = a little more = kaunti pa
+40 = もう～ = one more … = isa pang …
+41 = さあ = Come on, let’s… = O, tara na
+42 = あれ? = Huh? That’s odd. = Ha? Teka…

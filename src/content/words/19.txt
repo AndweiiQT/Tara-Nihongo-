@@ -1,0 +1,23 @@
+01 = [{山|やま}に～]{登|のぼ}ります = climb [a mountain] = umakyat
+02 = [ホテルに～]{泊|と}まります = stay [at a hotel] = tumuloy
+03 = {掃除|そうじ}します = clean (a room) = maglinis
+04 = {洗濯|せんたく}します = do the laundry = maglaba
+05 = なります = become = maging
+06 = {眠|ねむ}い = sleepy = inaantok
+07 = {強|つよ}い = strong = malakas
+08 = {弱|よわ}い = weak = mahina
+09 = {練習|れんしゅう} = practice = ensayo
+10 = ゴルフ = golf = golf
+11 = {相撲|すもう} = sumo wrestling = sumo
+12 = お{茶|ちゃ} = tea ceremony = seremonya ng tsaa
+13 = {日|ひ} = day = araw
+14 = {調子|ちょうし} = condition = kondisyon
+15 = {一度|いちど} = once = isang beses
+16 = {一度|いちど}も = never (with a negative) = ni minsan
+17 = だんだん = little by little, gradually = unti-unti
+18 = もうすぐ = soon = malapit na
+19 = おかげさまで = Fine, thank you for asking. = Mabuti po, salamat sa inyo.
+20 = でも = but (starts a sentence) = pero
+22 = ダイエット = diet = diyeta
+23 = {無理|むり}[な] = too much, impossible = sobra, imposible
+24 = {体|からだ}にいい = good for your health = mabuti sa kalusugan

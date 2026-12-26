@@ -1,0 +1,44 @@
+01 = いただきます = receive (humble) = tumanggap po (mapagpakumbaba)
+02 = くださいます = give me (respectful) = ibigay po sa akin
+03 = やります = give (to a pet, younger person) = bigyan (nakababata, hayop)
+04 = {上|あ}げます = raise, lift = itaas
+05 = {下|さ}げます = lower = ibaba
+06 = {親切|しんせつ}にします = be kind to = maging mabait sa
+07 = かわいい = cute = ang cute
+08 = {珍|めずら}しい = rare = bihira, pambihira
+09 = お{祝|いわ}い = celebration, congratulatory gift = pagdiriwang, regalo
+10 = お{年玉|としだま} = New Year’s gift money = aginaldo
+11 = [お]{見舞|みま}い = visit to a sick person, get-well gift = dalaw sa maysakit
+12 = {興味|きょうみ} = interest = interes
+13 = {情報|じょうほう} = information = impormasyon
+14 = {文法|ぶんぽう} = grammar = balarila
+15 = {発音|はつおん} = pronunciation = pagbigkas
+16 = {猿|さる} = monkey = unggoy
+17 = えさ = animal feed = pakain sa hayop
+18 = おもちゃ = toy = laruan
+19 = {絵本|えほん} = picture book = aklat na may larawan
+20 = {絵|え}はがき = picture postcard = postcard na may larawan
+21 = ドライバー = screwdriver = distornilyador
+22 = ハンカチ = handkerchief = panyo
+23 = {靴下|くつした} = socks = medyas
+24 = {手袋|てぶくろ} = gloves = guwantes
+25 = {幼稚園|ようちえん} = kindergarten = kindergarten
+26 = {暖房|だんぼう} = heating = pampainit
+27 = {冷房|れいぼう} = air conditioning (cooling) = pampalamig
+28 = {温度|おんど} = temperature = temperatura
+29 = {祖父|そふ} = my grandfather = lolo ko
+30 = {祖母|そぼ} = my grandmother = lola ko
+31 = {孫|まご} = my grandchild = apo ko
+32 = お{孫|まご}さん = grandchild (someone else’s) = apo ninyo
+33 = おじ = my uncle = tito ko
+34 = おじさん = uncle (someone else’s) = tito ninyo
+35 = おば = my aunt = tita ko
+36 = おばさん = aunt (someone else’s) = tita ninyo
+37 = {管理人|かんりにん} = building caretaker = tagapamahala ng gusali
+38 = ～さん = polite title after a job = magalang na tawag sa trabaho
+39 = この{間|あいだ} = the other day = noong isang araw
+40 = ひとこと = a few words = ilang salita
+41 = ～ずつ = … each = tig-…
+42 = {二人|ふたり} = couple, the two of you = magkapareha
+43 = お{宅|たく} = your home (respectful) = bahay po ninyo
+44 = どうぞお{幸|しあわ}せに。 = I wish you happiness. (wedding) = Hangad ko po ang inyong kaligayahan.

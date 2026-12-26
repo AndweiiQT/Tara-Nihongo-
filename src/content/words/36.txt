@@ -1,0 +1,31 @@
+01 = [{事故|じこ}に～]あいます = have [an accident] = maaksidente
+02 = {貯金|ちょきん}します = save money = mag-ipon ng pera
+03 = [{７時|しちじ}を～]{過|す}ぎます = pass [7 o’clock] = lumampas
+04 = [{仕事|しごと}に～]{慣|な}れます = get used to [a job] = masanay
+05 = [{食|た}べ{物|もの}が～]{腐|くさ}ります = [food] rots = mabulok
+06 = {剣道|けんどう} = kendo = kendo
+07 = {柔道|じゅうどう} = judo = judo
+08 = ラッシュ = rush hour = rush hour
+09 = {宇宙|うちゅう} = space, universe = kalawakan
+10 = {曲|きょく} = piece of music = tugtugin
+11 = {毎週|まいしゅう} = every week = linggo-linggo
+12 = {毎月|まいつき} = every month = buwan-buwan
+13 = {毎年|まいとし} = every year = taon-taon
+14 = {毎年|まいねん} = every year (another reading) = taon-taon
+15 = このごろ = these days = sa mga araw na ito
+16 = やっと = finally, at last = sa wakas
+17 = かなり = fairly, quite = medyo
+18 = {必|かなら}ず = without fail = walang palya, siguradong
+19 = {絶対|ぜったい}に = absolutely = talagang-talaga
+20 = {上手|じょうず}に = well, skillfully = nang mahusay
+21 = できるだけ = as much as possible = hangga’t maaari
+22 = ほとんど = almost all, hardly any = halos
+23 = ショパン = Chopin (composer) = Chopin
+24 = お{客様|きゃくさま} = customer, guest (very polite) = mahal na kostumer
+25 = {特別|とくべつ}[な] = special = espesyal
+26 = していらっしゃいます = be doing (respectful) = ginagawa po ninyo
+27 = {水泳|すいえい} = swimming = paglangoy
+28 = {違|ちが}います = be different = iba, magkaiba
+29 = {使|つか}っていらっしゃるんですね。 = You use it, I see. (respectful) = Ginagamit po pala ninyo.
+30 = チャレンジします = take on a challenge = sumubok, humamon
+31 = {気持|きも}ち = feeling, mood = damdamin

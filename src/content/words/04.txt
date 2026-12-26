@@ -1,0 +1,54 @@
+01 = {起|お}きます = get up, wake up = gumising, bumangon
+02 = {寝|ね}ます = sleep, go to bed = matulog
+03 = {働|はたら}きます = work = magtrabaho
+04 = {休|やす}みます = rest, take a day off = magpahinga
+05 = {勉強|べんきょう}します = study = mag-aral
+06 = {終|お}わります = finish, end = matapos
+07 = デパート = department store = department store
+08 = {銀行|ぎんこう} = bank = bangko
+09 = {郵便局|ゆうびんきょく} = post office = post office
+10 = {図書館|としょかん} = library = aklatan
+11 = {美術館|びじゅつかん} = art museum = museo ng sining
+12 = {今|いま} = now = ngayon, sa sandaling ito
+13 = －{時|じ} = … o’clock = alas-…
+14 = －{分|ふん}（－{分|ぷん}） = … minutes = … minuto
+15 = {半|はん} = half past = at kalahati
+16 = {何時|なんじ} = what time = anong oras
+17 = {何分|なんぷん} = how many minutes past = ilang minuto
+18 = {午前|ごぜん} = a.m. = bago magtanghali
+19 = {午後|ごご} = p.m. = pagkatapos ng tanghali
+20 = {朝|あさ} = morning = umaga
+21 = {昼|ひる} = noon, daytime = tanghali
+22 = {夜|よる} = night = gabi
+23 = {晩|ばん} = evening = gabi
+24 = おととい = the day before yesterday = kamakalawa
+25 = きのう = yesterday = kahapon
+26 = きょう = today = ngayong araw
+27 = あした = tomorrow = bukas
+28 = あさって = the day after tomorrow = sa makalawa
+29 = けさ = this morning = kaninang umaga
+30 = {今晩|こんばん} = tonight = mamayang gabi
+31 = {休|やす}み = day off, break = pahinga, walang pasok
+32 = {昼休|ひるやす}み = lunch break = pahinga sa tanghali
+33 = {試験|しけん} = exam = eksamen
+34 = {会議|かいぎ} = meeting = pulong
+35 = {映画|えいが} = movie = pelikula
+36 = {毎朝|まいあさ} = every morning = tuwing umaga
+37 = {毎晩|まいばん} = every night = gabi-gabi
+38 = {毎日|まいにち} = every day = araw-araw
+39 = {月曜日|げつようび} = Monday = Lunes
+40 = {火曜日|かようび} = Tuesday = Martes
+41 = {水曜日|すいようび} = Wednesday = Miyerkoles
+42 = {木曜日|もくようび} = Thursday = Huwebes
+43 = {金曜日|きんようび} = Friday = Biyernes
+44 = {土曜日|どようび} = Saturday = Sabado
+45 = {日曜日|にちようび} = Sunday = Linggo
+46 = {何曜日|なんようび} = what day of the week = anong araw
+47 = ～から = from … = mula …
+48 = ～まで = until …, up to … = hanggang …
+49 = ～と～ = … and … (joins nouns) = … at …
+50 = {大変|たいへん}ですね。 = That must be hard. = Ang hirap naman niyan.
+54 = ニューヨーク = New York = New York
+55 = ペキン = Beijing = Beijing
+56 = ロサンゼルス = Los Angeles = Los Angeles
+57 = ロンドン = London = London

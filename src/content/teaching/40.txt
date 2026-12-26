@@ -1,0 +1,57 @@
+go: Put a question inside a sentence, and try things out.
+k: 終服着重
+r: {会議|かいぎ}は{何時|なんじ}に{終|お}わるか、わかりません。 -- I do not know what time the meeting ends.
+r: {行|い}くかどうか、まだ{決|き}めていません。 -- I have not decided yet whether to go.
+r: この{服|ふく}を{着|き}てみてもいいですか。 -- May I try on these clothes?
+r: {重|おも}さを{調|しら}べてください。 -- Please check the weight.
+## {疑問詞|ぎもんし} ～か、～ ~ A question inside a sentence
+i: You do not know the answer, and you say which part you do not know.
+b: {会議|かいぎ}は{何時|なんじ}に{終|お}わるか=what time the meeting ends / わかりません=I don’t know -> I do not know what time the meeting ends.
+p: Question word + plain form + か. Nouns and な adjectives have no だ.
+t: Direct question / Inside
+t: いつ{来|き}ますか / いつ{来|く}るか
+t: どこがいいですか / どこがいいか
+t: {何|なに}が{必要|ひつよう}ですか / {何|なに}が{必要|ひつよう}か
+f: “Hindi ko alam kung anong oras…”
+e: ＪＬ107{便|びん}は{何時|なんじ}に{到着|とうちゃく}する*か*、{調|しら}べてください。 -- Please check what time flight JL107 arrives.
+e: {何|なに}が{欲|ほ}しい*か*、{教|おし}えてください。 -- Please tell me what you want.
+e: {彼|かれ}がどこに{住|す}んでいる*か*、{知|し}っていますか。 -- Do you know where he lives?
+q: {試験|しけん}はいつ＿＿、{忘|わす}れました。 // か / だか / と // Noun or question word + か.
+c: だれが{窓|まど}を＿＿、わかりません。 // {割|わ}ったか / {割|わ}りましたか / {割|わ}って // Plain form + か.
+## ～か どうか、～ ~ Whether or not
+i: It is a yes or no question, with no question word.
+b: {来|こ}られるかどうか=whether you can come / {返事|へんじ}をください=please reply -> Please let me know whether you can come.
+p: Plain form + かどうか. Without a question word you need どうか.
+x: {何|なに}を{食|た}べたかどうか、{忘|わす}れました。 >> {何|なに}を{食|た}べたか、{忘|わす}れました。 ~ A question word never goes with どうか.
+f: “kung… o hindi”
+e: パーティーに{行|い}く*かどうか*、まだわかりません。 -- I do not know yet whether I will go to the party.
+e: その{話|はなし}はほんとう*かどうか*、わかりません。 -- I do not know whether that story is true.
+e: まちがいがない*かどうか*、{調|しら}べてください。 -- Please check whether there are any mistakes.
+q: あした{晴|は}れる＿＿、わかりません。 // かどうか / どうか / か{何|なに}か // Yes or no: かどうか.
+c: サイズが＿＿かどうか、{着|き}てみてください。 // {合|あ}う / {合|あ}います / {合|あ}って // Plain form + かどうか.
+## V て みます ~ Try and see
+i: You do something to find out what it is like.
+b: もう{一度|いちど}=once more / {考|かんが}えてみます=will try thinking -> I will think about it once more.
+p: て form + みます. You do it to learn the result.
+p: てみたい means “want to try”. In a shop, say {着|き}てみてもいいですか.
+f: “Susubukan kong…”
+e: この{靴|くつ}をはい*てみてもいいですか*。 -- May I try on these shoes?
+e: {日本|にほん}のお{酒|さけ}を{飲|の}ん*でみました*。 -- I tried Japanese sake.
+e: {北海道|ほっかいどう}へ{行|い}っ*てみたいです*。 -- I would like to go to Hokkaido and see it.
+q: おいしいかどうか、＿＿みます。 // {食|た}べて / {食|た}べ / {食|た}べる // て form + みます.
+c: サイズが{合|あ}うかどうか、＿＿みてください。 // {着|き}て / {着|き}る / {着|き}た // て form + みてください.
+## い adj → さ ~ Turn it into a noun
+i: You ask about size, height or weight.
+b: {山|やま}の{高|たか}さは=the height of a mountain / どうやって{測|はか}りますか=how do you measure? -> How do you measure the height of a mountain?
+p: Change い to さ. いい becomes よさ.
+t: Adjective / Noun
+t: {高|たか}い / {高|たか}さ
+t: {長|なが}い / {長|なが}さ
+t: {重|おも}い / {重|おも}さ
+t: いい / よさ
+f: “taas, haba, bigat”
+e: この{橋|はし}の*{長|なが}さ*は300メートルです。 -- The length of this bridge is 300 meters.
+e: {荷物|にもつ}の*{重|おも}さ*を{量|はか}ってください。 -- Please weigh the luggage.
+e: {新|あたら}しい{薬|くすり}の*よさ*がわかりました。 -- We found out how good the new medicine is.
+q: この{箱|ばこ}の＿＿は{何|なん}センチですか。 // {大|おお}きさ / {大|おお}きい / {大|おお}きく // い → さ makes a noun.
+c: {山|やま}の＿＿を{調|しら}べました。 // {高|たか}さ / {高|たか}い / {高|たか}く // い → さ makes a noun.

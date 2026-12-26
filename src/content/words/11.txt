@@ -1,0 +1,53 @@
+01 = [{子|こ}どもが～]います = have [a child] = may anak
+02 = [{日本|にほん}に～]います = stay, be [in Japan] = nasa Japan
+03 = かかります = take, cost (time, money) = abutin, magkahalaga
+04 = [{会社|かいしゃ}を～]{休|やす}みます = take a day off [work] = lumiban sa trabaho
+05 = {一|ひと}つ = one (thing) = isa
+06 = {二|ふた}つ = two (things) = dalawa
+07 = {三|みっ}つ = three (things) = tatlo
+08 = {四|よっ}つ = four (things) = apat
+09 = {五|いつ}つ = five (things) = lima
+10 = {六|むっ}つ = six (things) = anim
+11 = {七|なな}つ = seven (things) = pito
+12 = {八|やっ}つ = eight (things) = walo
+13 = {九|ここの}つ = nine (things) = siyam
+14 = {十|とお} = ten (things) = sampu
+15 = いくつ = how many (things) = ilan
+16 = {一人|ひとり} = one person = isang tao
+17 = {二人|ふたり} = two people = dalawang tao
+18 = －{人|にん} = … people (counter) = … na tao
+19 = －{台|だい} = counter for cars, machines = bilang ng sasakyan, makina
+20 = －{枚|まい} = counter for flat things = bilang ng papel, plato
+21 = －{回|かい} = … times = … beses
+22 = りんご = apple = mansanas
+23 = みかん = mandarin orange = dalanghita
+24 = サンドイッチ = sandwich = sandwich
+25 = カレー[ライス] = curry [and rice] = curry na may kanin
+26 = アイスクリーム = ice cream = sorbetes
+27 = {切手|きって} = postage stamp = selyo
+28 = はがき = postcard = postcard
+29 = {封筒|ふうとう} = envelope = sobre
+30 = {両親|りょうしん} = parents = mga magulang
+31 = {兄弟|きょうだい} = brothers and sisters = magkakapatid
+32 = {兄|あに} = my older brother = kuya ko
+33 = お{兄|にい}さん = older brother (someone else’s) = kuya ng iba
+34 = {姉|あね} = my older sister = ate ko
+35 = お{姉|ねえ}さん = older sister (someone else’s) = ate ng iba
+36 = {弟|おとうと} = my younger brother = bunsong kapatid kong lalaki
+37 = {弟|おとうと}さん = younger brother (someone else’s) = nakababatang kapatid niyang lalaki
+38 = {妹|いもうと} = my younger sister = bunsong kapatid kong babae
+39 = {妹|いもうと}さん = younger sister (someone else’s) = nakababatang kapatid niyang babae
+40 = {外国|がいこく} = foreign country = ibang bansa
+41 = {留学生|りゅうがくせい} = international student = estudyanteng dayuhan
+42 = クラス = class = klase
+43 = －{時間|じかん} = … hours = … oras
+44 = －{週間|しゅうかん} = … weeks = … linggo
+45 = －か{月|げつ} = … months = … buwan
+46 = －{年|ねん} = … years = … taon
+47 = ~ぐらい = about … (amount) = mga … (dami)
+48 = どのくらい = how long = gaano katagal
+49 = {全部|ぜんぶ}で = in total = lahat-lahat
+50 = みんな = everyone, everything = lahat
+51 = ～だけ = only … = … lang
+52 = かしこまりました。 = Certainly, sir or ma’am. = Opo, masusunod po.
+61 = オーストラリア = Australia = Australia

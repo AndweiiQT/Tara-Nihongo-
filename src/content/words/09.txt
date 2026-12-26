@@ -1,0 +1,47 @@
+01 = わかります = understand = maintindihan
+02 = あります = have (a thing, a plan) = mayroon
+03 = {好|す}き[な] = like = gusto
+04 = {嫌|きら}い[な] = dislike = ayaw
+05 = {上手|じょうず}[な] = good at = magaling
+06 = {下手|へた}[な] = bad at = hindi magaling
+07 = {飲|の}み{物|もの} = drinks = inumin
+08 = {料理|りょうり} = cooking, dish = luto, ulam
+09 = スポーツ = sports = isports
+10 = {野球|やきゅう} = baseball = baseball
+11 = ダンス = dance = sayaw
+12 = {旅行|りょこう} = trip = biyahe
+13 = {音楽|おんがく} = music = musika
+14 = {歌|うた} = song = kanta
+15 = クラシック = classical music = musikang klasikal
+16 = ジャズ = jazz = jazz
+17 = コンサート = concert = konsiyerto
+18 = カラオケ = karaoke = videoke
+19 = {歌舞伎|かぶき} = kabuki theater = kabuki
+20 = {絵|え} = picture, painting = larawan
+21 = {字|じ} = letter, character = titik
+22 = {漢字|かんじ} = kanji = kanji
+23 = ひらがな = hiragana = hiragana
+24 = かたかな = katakana = katakana
+25 = ローマ{字|じ} = Roman letters = alpabetong Romano
+26 = {細|こま}かいお{金|かね} = small change = barya
+27 = チケット = ticket (event) = tiket sa palabas
+28 = {時間|じかん} = time = oras
+29 = {用事|ようじ} = errand, something to do = lakad, gagawin
+30 = {約束|やくそく} = promise, appointment = pangako, usapan
+31 = アルバイト = part-time job = part-time na trabaho
+32 = ご{主人|しゅじん} = husband (someone else’s) = asawa niya (lalaki)
+33 = {夫|おっと}／{主人|しゅじん} = my husband = asawa ko (lalaki)
+34 = {奥|おく}さん = wife (someone else’s) = asawa niya (babae)
+35 = {妻|つま}／{家内|かない} = my wife = asawa ko (babae)
+36 = {子|こ}ども = child = anak, bata
+37 = よく = well (understand well) = mabuti, lubos
+38 = だいたい = mostly, roughly = halos lahat
+39 = たくさん = many, a lot = marami
+40 = {少|すこ}し = a little = kaunti
+41 = {全然|ぜんぜん} = not at all = hindi talaga
+42 = {早|はや}く、{速|はや}く = early, quickly = maaga, mabilis
+43 = ～から = because … = dahil …
+44 = どうして = why = bakit
+45 = {貸|か}してください。 = Please lend it to me. = Pahiram po.
+46 = いいですよ。 = Sure, okay. = Sige, okay lang.
+47 = {残念|ざんねん}です[が] = Unfortunately… = Sayang po, pero…

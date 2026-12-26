@@ -17,6 +17,8 @@ A private study app for one learner: Minna no Nihongo lessons 1-50 (N5 to N4). I
 ## Where things are
 - `src/content/` lesson data and `index.ts`, which switches lessons on. `src/lib/types.ts` is the data format.
 - `src/content/teaching/NN.txt` the grammar of each lesson: teach first, examples after. `src/lib/teaching.ts` reads it.
+- `src/content/words/NN.txt` the words of Lessons 2 to 50, and `voices.json`, where each word is in its sound file. `src/lib/words.ts` reads them.
+- `src/lib/trip.js` and `src/trip.css` move the front page (`Landing.tsx`): one scroll or swipe is one station. Everything on a stop must be readable the moment the train arrives; nobody waits for an animation.
 - `src/screens/` one file per screen. `src/ui/parts.tsx` shared pieces. `src/styles.css` all styling.
 - `src/lib/store.ts` saves to the device. `sync.ts` and `cloud.ts` do the sync. `clips.ts` imports, uploads and downloads the 3A clips, sorted by lesson from names like `L04-2.mp3`. `quiz.ts`, `review.ts`, `progress.ts`, `strokes.ts` are plain tested functions.
 - `docs/ADD_A_LESSON.md` how to add a lesson. `docs/DEPLOY.md` Vercel, phone and sync. `docs/DESIGN.md` the look now; `design/` holds the older pictures.

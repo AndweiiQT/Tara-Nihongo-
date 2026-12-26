@@ -30,9 +30,12 @@ export function answerQuiz(s: QuizState, correct: boolean, kinds: QuizKind[] = K
 export const quizFinished = (s: QuizState) => s.queue.length === 0
 export const firstTryRight = (s: QuizState) => s.total - s.missed.length
 
+/** Meanings of a word, without the notes in brackets. "big, large" gives two. */
+const senses = (w: Word) => [w.english, w.taglish ?? ''].flatMap(t => t.toLowerCase().replace(/\(.*?\)/g, '').split(/[,/]/)).map(t => t.replace(/[.?!…]/g, '').trim()).filter(Boolean)
+const overlap = (a: Word, b: Word) => { const s = new Set(senses(a)); return senses(b).some(x => s.has(x)) }
 /** Four choices. Believable ones first, never two answers that could both be right. */
 export function quizOptions(word: Word, words: Word[], seed: string, count = 4): Word[] {
-  const conflicts = (a: Word, b: Word) => a.id === b.id || a.english === b.english || a.reading === b.reading || (!!a.group && a.group === b.group)
+  const conflicts = (a: Word, b: Word) => a.id === b.id || a.english === b.english || a.reading === b.reading || (!!a.group && a.group === b.group) || overlap(a, b)
   const near = shuffle(words.filter(w => word.confusedWith?.includes(w.id)), seed + 'n').slice(0, 2)
   const same = shuffle(words.filter(w => w.type === word.type), seed + 's')
   const rest = shuffle(words, seed + 'r')

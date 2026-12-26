@@ -1,0 +1,54 @@
+go: Follow instructions, say what comes next, and say how you did something.
+k: 説明作仕事図引朝飯
+r: {説明書|せつめいしょ}のとおりに{作|つく}ります。 -- I make it as the manual says.
+r: {仕事|しごと}の{後|あと}で{食事|しょくじ}に{行|い}きませんか。 -- Shall we go to eat after work?
+r: この{図|ず}を{見|み}ながら{線|せん}を{引|ひ}いてください。 -- Please draw the line while looking at this diagram.
+r: {朝|あさ}ご{飯|はん}を{食|た}べないで{出|で}かけます。 -- I go out without eating breakfast.
+## V とおりに ~ Exactly as
+i: A teacher shows you how, and you copy it.
+b: わたしが{言|い}う=I say / とおりに=as / {書|か}いてください=please write -> Please write it as I say it.
+p: Dictionary form if it comes later or now, た form if it already happened.
+t: When / Example
+t: from now / これからするとおりに
+t: already done / {見|み}たとおりに
+p: Noun + の + とおりに also works: {番号|ばんごう}のとおりに.
+f: “Gawin mo kung paano ko sinabi.”
+e: {今|いま}から{言|い}う*とおりに*{書|か}いてください。 -- Please write down what I am about to say.
+e: {見|み}た*とおりに*{話|はな}してください。 -- Please tell it as you saw it.
+e: {説明書|せつめいしょ}の*とおりに*{組|く}み{立|た}てました。 -- I assembled it as the manual says.
+q: {先生|せんせい}に{習|なら}った＿＿{書|か}きました。 // とおりに / ように / までに // “As I learned.”
+c: {矢印|やじるし}＿＿とおりに{行|い}ってください。 // の / を / に // Noun + の + とおりに.
+## V あとで ~ After doing
+i: You say which action comes first.
+b: {仕事|しごと}が{終|お}わった=work finished / あとで=after / {飲|の}みに{行|い}きます=go for a drink -> After work ends, I will go for a drink.
+p: た form + あとで, or noun + の + あとで.
+t: Before / After
+t: {食|た}べるまえに / {食|た}べたあとで
+p: てから is close, but あとで puts more weight on the order.
+f: “Pagkatapos kumain…”
+e: {説明|せつめい}を{聞|き}い*たあとで*、{質問|しつもん}してください。 -- Please ask questions after you hear the explanation.
+e: ジョギングの*あとで*、シャワーを{浴|あ}びます。 -- I take a shower after jogging.
+e: {新|あたら}しいのを{買|か}っ*たあとで*、{古|ふる}いのが{見|み}つかりました。 -- After I bought a new one, I found the old one.
+q: ご{飯|はん}を＿＿あとで、{歯|は}を{磨|みが}きます。 // {食|た}べた / {食|た}べる / {食|た}べて // た form + あとで.
+c: {会議|かいぎ}＿＿あとで、{食事|しょくじ}に{行|い}きませんか。 // の / を / と // Noun + の + あとで.
+## V て・V ないで (どうやって) ~ In what way
+i: You describe the condition you are in while doing something.
+b: {傘|かさ}を=umbrella / {持|も}って=having / {出|で}かけます=go out -> I go out with an umbrella.
+p: The て form can tell how you do the main action. ないで is the opposite: “without”.
+t: With / Without
+t: {傘|かさ}を{持|も}って{出|で}かけます / {傘|かさ}を{持|も}たないで{出|で}かけます
+f: “Umalis nang may payong” at “nang walang payong”.
+e: {砂糖|さとう}を{入|い}れ*て*コーヒーを{飲|の}みます。 -- I drink coffee with sugar.
+e: めがねをかけ*て*{本|ほん}を{読|よ}みます。 -- I read with my glasses on.
+e: けさは{朝|あさ}ご{飯|はん}を{食|た}べ*ないで*{来|き}ました。 -- I came without eating breakfast this morning.
+q: ゆうべは{電気|でんき}を＿＿{寝|ね}てしまいました。(left it on) // {消|け}さないで / {消|け}して / {消|き}えないで // Without turning it off.
+c: しょうゆを＿＿{食|た}べてください。(with soy sauce) // つけて / つけないで / ついて // With: て form.
+## V ないで、V ({代|か}わりに) ~ Instead of doing
+i: There are two choices. You do not do the first one.
+b: {日曜日|にちようび}は=on Sundays / どこも{行|い}かないで=not going anywhere / うちにいます=stay home -> On Sundays I do not go anywhere, and stay home instead.
+p: Same ないで, but the meaning is “I do B instead of A”, because you cannot do both.
+e: バスに{乗|の}ら*ないで*、{駅|えき}まで{歩|ある}きました。 -- I walked to the station instead of taking the bus.
+e: きのうは{残業|ざんぎょう}し*ないで*、{早|はや}く{帰|かえ}りました。 -- I went home early yesterday instead of working overtime.
+e: エレベーターを{使|つか}わ*ないで*、{階段|かいだん}を{使|つか}いましょう。 -- Let’s use the stairs instead of the elevator.
+q: {週末|しゅうまつ}は＿＿、うちで{休|やす}みます。 // {出|で}かけないで / {出|で}かけて / {出|で}かけなくても // You rest instead of going out.
+c: {外|そと}で＿＿、{自分|じぶん}で{料理|りょうり}を{作|つく}ります。 // {食|た}べないで / {食|た}べて / {食|た}べないと // Instead of eating out.

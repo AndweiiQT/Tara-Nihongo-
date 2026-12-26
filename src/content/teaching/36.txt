@@ -1,0 +1,61 @@
+go: Talk about goals and changes, and things you make a habit of.
+k: 着急発野菜病
+r: {早|はや}く{着|つ}くように、{急|いそ}いで{出発|しゅっぱつ}します。 -- I leave in a hurry so that I arrive early.
+r: {日本語|にほんご}の{新聞|しんぶん}が{読|よ}めるようになりました。 -- I have become able to read Japanese newspapers.
+r: {毎日|まいにち}{野菜|やさい}を{食|た}べるようにしています。 -- I make sure to eat vegetables every day.
+r: {病気|びょうき}にならないように{気|き}をつけてください。 -- Please take care not to get sick.
+## ～ように、～ ~ So that it will be possible
+i: You have a goal and work toward it.
+b: {速|はや}く{泳|およ}げる=be able to swim fast / ように=so that / {毎日|まいにち}{練習|れんしゅう}しています=practice every day -> I practice every day so that I can swim fast.
+p: Before ように comes a potential verb, わかります, {見|み}えます, {聞|き}こえます or a negative form. These are things you cannot fully control.
+t: Goal / Before ように
+t: can do / {泳|およ}げるように
+t: not happen / {忘|わす}れないように
+f: “Para makalangoy nang mabilis…”
+e: {忘|わす}れない*ように*、メモします。 -- I take notes so that I do not forget.
+e: {後|うし}ろの{人|ひと}にも{聞|き}こえる*ように*、{大|おお}きい{声|こえ}で{話|はな}します。 -- I speak loudly so that people at the back can hear.
+e: {早|はや}く{治|なお}る*ように*、{薬|くすり}を{飲|の}みます。 -- I take medicine so that I get well soon.
+q: {電車|でんしゃ}に＿＿ように、{早|はや}く{起|お}きました。 // {遅|おく}れない / {遅|おく}れて / {遅|おく}れよう // A thing you do not want: ない form + ように.
+c: {日本語|にほんご}が＿＿ように、{毎日|まいにち}{勉強|べんきょう}しています。 // {話|はな}せる / {話|はな}そう / {話|はな}して // Potential form + ように.
+## ～ように なりました ~ Now I can
+i: Before you could not. After practice, you can.
+b: やっと=finally / {自転車|じてんしゃ}に=a bicycle / {乗|の}れる=can ride / ようになりました=have come to -> I can finally ride a bicycle.
+p: Potential verb + ようになりました shows the change from “cannot” to “can”.
+p: For “still cannot”, answer いいえ、まだ～ません.
+f: “Kaya ko na.”
+e: {日本語|にほんご}で{電話|でんわ}がかけられる*ようになりました*。 -- I can now make a phone call in Japanese.
+e: 100メートル{泳|およ}げる*ようになりました*。 -- I can now swim 100 meters.
+e: {漢字|かんじ}が{少|すこ}し{読|よ}める*ようになりました*。 -- I can now read some kanji.
+q: {毎日|まいにち}{練習|れんしゅう}して、ピアノが＿＿ようになりました。 // {弾|ひ}ける / {弾|ひ}いて / {弾|ひ}こう // Potential form + ようになりました.
+c: めがねをかけて、よく＿＿ようになりました。 // {見|み}える / {見|み}て / {見|み}よう // Now it can be seen.
+## ～なく なりました ~ Not any more
+i: Something you did before has stopped.
+b: {最近|さいきん}=recently / {新聞|しんぶん}を=a newspaper / {読|よ}まなくなりました=no longer read -> These days I no longer read the newspaper.
+p: ない form: change ない to なく + なりました.
+p: It works with “can” verbs too: {歩|ある}けなくなりました, could not walk any more.
+f: “Hindi na ako…”
+e: {太|ふと}って、{好|す}きな{服|ふく}が{着|き}られ*なくなりました*。 -- I gained weight and can no longer wear my favorite clothes.
+e: {忙|いそが}しくて、テレビを{見|み}*なくなりました*。 -- I got busy and no longer watch TV.
+e: {最近|さいきん}、{手紙|てがみ}を{書|か}か*なくなりました*。 -- These days I do not write letters any more.
+q: {目|め}が{悪|わる}くなって、{小|ちい}さい{字|じ}が＿＿なりました。 // {読|よ}めなく / {読|よ}めない / {読|よ}めて // ない → なく + なりました.
+c: {病気|びょうき}をして、お{酒|さけ}を＿＿なりました。 // {飲|の}まなく / {飲|の}まないで / {飲|の}んで // {飲|の}まない → {飲|の}まなく.
+## ～ように して います ~ I try to, every day
+i: You keep a good habit on purpose.
+b: {毎日|まいにち}{運動|うんどう}して=exercise every day and / {甘|あま}いものを{食|た}べない=not eat sweets / ようにしています=make a point of -> I exercise every day and make a point of not eating sweets.
+p: Dictionary or ない form + ようにしています. It is a habit that needs effort.
+f: “Sinisikap kong…”
+e: {毎晩|まいばん}10{時|じ}に{寝|ね}る*ようにしています*。 -- I make a point of going to bed at ten every night.
+e: {体|からだ}のために、{階段|かいだん}を{使|つか}う*ようにしています*。 -- For my health, I try to use the stairs.
+e: {夜|よる}{遅|おそ}く{食|た}べない*ようにしています*。 -- I try not to eat late at night.
+q: {毎日|まいにち}{日本語|にほんご}のニュースを＿＿ようにしています。 // {見|み}る / {見|み}て / {見|み}よう // Dictionary form + ようにしています.
+c: {健康|けんこう}のために、たばこを＿＿ようにしています。 // {吸|す}わない / {吸|す}わなく / {吸|す}わないで // ない form + ようにしています.
+## ～ように して ください ~ Please make sure
+i: You remind someone gently, or ask for a habit to change.
+b: {必|かなら}ず=without fail / {連絡|れんらく}する=contact / ようにしてください=please make sure to -> Please make sure to contact me.
+p: It is softer and broader than てください. Do not use it for “right now” requests.
+x: すみません、{塩|しお}を{取|と}るようにしてください。 >> すみません、{塩|しお}を{取|と}ってください。 ~ A request for now takes てください.
+e: {時間|じかん}に{遅|おく}れない*ようにしてください*。 -- Please make sure you are not late.
+e: {休|やす}むときは、{必|かなら}ず{電話|でんわ}する*ようにしてください*。 -- When you are absent, please be sure to call.
+e: もっと{野菜|やさい}を{食|た}べる*ようにしてください*。 -- Please try to eat more vegetables.
+q: あしたは{絶対|ぜったい}に＿＿ようにしてください。 // {遅|おく}れない / {遅|おく}れなく / {遅|おく}れて // ない form + ようにしてください.
+c: パスポートをなくさない＿＿してください。 // ように / ために / そうに // ように + してください.

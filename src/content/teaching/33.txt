@@ -1,0 +1,64 @@
+go: Understand commands and signs, and pass on what someone said.
+k: 写真急止明
+r: ここで{写真|しゃしん}を{撮|と}るな。 -- Do not take photos here.
+r: {急|いそ}げ。{時間|じかん}がない。 -- Hurry. There is no time.
+r: 「{止|と}まれ」と{書|か}いてあります。 -- It says “Stop”.
+r: {田中|たなか}さんは{明日|あした}{休|やす}むと{言|い}っていました。 -- Mr. Tanaka said he would be off tomorrow.
+## {命令形|めいれいけい}・{禁止形|きんしけい} ~ Do it! Don’t do it!
+i: There is danger, a coach shouts, or you read a road sign.
+b: {早|はや}く=quickly / {逃|に}げろ=run away! -> Run, quickly!
+p: These are very strong. Use them only in an emergency, in sports, or with very close male friends. You mainly need to understand them.
+t: Group / ます form / Do! / Don’t!
+t: 1 / {行|い}きます / {行|い}け / {行|い}くな
+t: 1 / {止|と}まります / {止|と}まれ / {止|と}まるな
+t: 2 / {逃|に}げます / {逃|に}げろ / {逃|に}げるな
+t: 3 / します / しろ / するな
+t: 3 / {来|き}ます / {来|こ}い / {来|く}るな
+f: “Takbo!” “Huwag!”
+e: {危|あぶ}ない！*{逃|に}げろ*。 -- Danger! Run!
+e: あきらめる*な*。*{頑張|がんば}れ*。 -- Don’t give up. Do your best!
+e: ここに{車|くるま}を{止|と}める*な*。 -- Do not park here.
+q: {火事|かじ}だ！{早|はや}く＿＿。 // {逃|に}げろ / {逃|に}げな / {逃|に}げれ // Group 2 takes ろ.
+c: エレベーターを＿＿な。(Don’t use it.) // {使|つか}う / {使|つか}え / {使|つか}って // Dictionary form + な.
+## V なさい ~ A parent’s order
+i: A mother or a teacher speaks to a child.
+b: {早|はや}く=quickly / {寝|ね}なさい=go to sleep -> Go to bed now.
+p: ます form without ます + なさい. It is softer than the command form, but only for people below you.
+p: You also see it in test instructions.
+x: {部長|ぶちょう}、{待|ま}ちなさい。 >> {部長|ぶちょう}、お{待|ま}ちください。 ~ Never use なさい to someone above you.
+f: “Matulog ka na, anak.”
+e: {野菜|やさい}も{食|た}べ*なさい*。 -- Eat your vegetables too.
+e: {部屋|へや}を{片付|かたづ}け*なさい*。 -- Tidy your room.
+e: {正|ただ}しい{答|こた}えを{選|えら}び*なさい*。 -- Choose the correct answer.
+q: もう8{時|じ}ですよ。{早|はや}く＿＿なさい。 // {起|お}き / {起|お}きて / {起|お}きる // ます form + なさい.
+c: {宿題|しゅくだい}を＿＿なさい。 // し / して / する // します → しなさい.
+## ～と{書|か}いてあります・～と{読|よ}みます ~ What the sign says
+i: You see a kanji sign you cannot read.
+b: あそこに=over there / 「{止|と}まれ」と=“Stop” / {書|か}いてあります=is written -> It says “Stop” over there.
+p: と marks the exact words: how to read them, or what is written.
+e: あの{漢字|かんじ}は{何|なん}*と{読|よ}みます*か。 -- How do you read that kanji?
+e: あそこに「{入口|いりぐち}」*と{書|か}いてあります*。 -- It says “Entrance” over there.
+e: {日本語|にほんご}で “thank you” は「ありがとう」*と{言|い}います*。 -- “Thank you” is ありがとう in Japanese.
+q: この{漢字|かんじ}は「でぐち」＿＿{読|よ}みます。 // と / を / が // と marks the reading.
+c: {門|もん}に「{立入禁止|たちいりきんし}」と＿＿。 // {書|か}いてあります / {書|か}きます / {書|か}いています // The words are written there.
+## X は Y という{意味|いみ}です ~ What it means
+i: You know how to read it, but not what it means.
+b: 「{禁煙|きんえん}」は=the word {禁煙|きんえん} / {吸|す}うなという=“don’t smoke” / {意味|いみ}です=means -> {禁煙|きんえん} means “do not smoke”.
+p: Use the plain form, a command, or a noun before という{意味|いみ}です.
+p: To ask, say どういう{意味|いみ}ですか.
+e: このマークは{洗濯機|せんたくき}で{洗|あら}える*という{意味|いみ}です*。 -- This mark means you can use a washing machine.
+e: 「{使用中|しようちゅう}」はだれかが{使|つか}っている*という{意味|いみ}です*。 -- {使用中|しようちゅう} means someone is using it.
+e: この{絵|え}は*どういう{意味|いみ}ですか*。 -- What does this picture mean?
+q: 「{無料|むりょう}」はお{金|かね}が{要|い}らない＿＿{意味|いみ}です。 // という / といって / とある // という + {意味|いみ}.
+c: 「{徐行|じょこう}」は＿＿{意味|いみ}ですか。 // どういう / どうして / どうやって // Ask for the meaning with どういう.
+## ～と{言|い}っていました・と{伝|つた}えていただけませんか ~ Pass on a message
+i: A coworker is out. You give or leave a message.
+b: {田中|たなか}さんは=Mr. Tanaka / 5{時|じ}に{戻|もど}ると=(that) he’ll be back at five / {言|い}っていました=was saying -> Mr. Tanaka said he will be back at five.
+p: と{言|い}っていました passes on someone’s message. と{言|い}いました only reports the words.
+p: To ask someone to pass it on, say と{伝|つた}えていただけませんか. Put the plain form before と.
+f: “Ang bilin niya…”
+e: {部長|ぶちょう}は{会議|かいぎ}に{出席|しゅっせき}する*と{言|い}っていました*。 -- The manager said he would attend the meeting.
+e: {佐藤|さとう}さんにあしたは{来|こ}られない*と{伝|つた}えていただけませんか*。 -- Could you tell Ms. Sato that I cannot come tomorrow?
+e: {中村|なかむら}さんは{病院|びょういん}へ{行|い}く*と{言|い}っていました*。 -- Mr. Nakamura said he was going to the hospital.
+q: {山田|やまだ}さんは{少|すこ}し{遅|おく}れる＿＿{言|い}っていました。 // と / を / に // と marks the message.
+c: すみませんが、あとで{電話|でんわ}すると＿＿いただけませんか。 // {伝|つた}えて / {伝|つた}え / {伝|つた}える // て form + いただけませんか.

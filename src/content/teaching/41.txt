@@ -1,0 +1,65 @@
+go: Talk politely about giving and receiving things and favors.
+k: 送弟英教暖服
+r: {先生|せんせい}に{本|ほん}をいただきました。 -- I received a book from my teacher.
+r: {部長|ぶちょう}が{駅|えき}まで{送|おく}ってくださいました。 -- My manager kindly took me to the station.
+r: {弟|おとうと}に{英語|えいご}を{教|おし}えてやりました。 -- I taught my younger brother English.
+r: {母|はは}に{暖|あたた}かい{服|ふく}を{送|おく}ってもらいました。 -- My mother sent me warm clothes.
+## いただきます・くださいます・やります ~ Things, politely
+i: The other person is above you, or below you, such as your teacher or your cat.
+b: わたしは=I / {先生|せんせい}に=from my teacher / {本|ほん}をいただきました=received a book -> I received a book from my teacher.
+p: The direction is the same as もらいます, くれます and あげます. Only the politeness changes.
+t: Plain / Polite or special
+t: もらいます / いただきます (from someone above you)
+t: くれます / くださいます (someone above you gives me)
+t: あげます / やります (to a pet, plant or younger family)
+x: {先生|せんせい}に{花|はな}をやりました。 >> {先生|せんせい}に{花|はな}をさしあげました。 ~ Never use やります for someone above you.
+e: {社長|しゃちょう}にお{土産|みやげ}を*いただきました*。 -- I received a souvenir from the president.
+e: {先生|せんせい}が{辞書|じしょ}を*くださいました*。 -- My teacher gave me a dictionary.
+e: {毎朝|まいあさ}、{犬|いぬ}にえさを*やります*。 -- I feed the dog every morning.
+q: {部長|ぶちょう}が{本|ほん}を＿＿。(to me) // くださいました / いただきました / やりました // {部長|ぶちょう}が… to me: くださいます.
+c: わたしは{先生|せんせい}に{手紙|てがみ}を＿＿。 // いただきました / くださいました / くれました // {先生|せんせい}に: I received it.
+## V て いただきます ~ Received a kindness
+i: Your teacher checked your letter for you. You are thankful.
+b: {先生|せんせい}に=by my teacher / {手紙|てがみ}のまちがいを=mistakes in my letter / {直|なお}していただきました=had corrected -> My teacher corrected my letter for me.
+p: You are the topic. The helper takes に.
+p: It is the polite form of てもらいます.
+f: “Itinama po ng guro ang sulat ko.”
+e: {部長|ぶちょう}に{仕事|しごと}を{手伝|てつだ}っ*ていただきました*。 -- I had my manager help me with my work.
+e: {先生|せんせい}に{漢字|かんじ}の{読|よ}み{方|かた}を{教|おし}え*ていただきました*。 -- My teacher taught me how to read the kanji.
+e: {課長|かちょう}に{空港|くうこう}まで{送|おく}っ*ていただきました*。 -- My section chief took me to the airport.
+q: わたしは{先生|せんせい}に{作文|さくぶん}を{直|なお}して＿＿。 // いただきました / くださいました / やりました // I received the favor from {先生|せんせい}に.
+c: {社長|しゃちょう}の{奥|おく}さん＿＿お{茶|ちゃ}を{教|おし}えていただきました。 // に / が / を // The helper takes に.
+## V て くださいます ~ They kindly did it for me
+i: Same kindness, but you start with the person who helped.
+b: {部長|ぶちょう}の{奥|おく}さんが=my manager’s wife / お{茶|ちゃ}を{教|おし}えてくださいました=kindly taught me tea -> My manager’s wife kindly taught me the tea ceremony.
+p: The helper takes が. It shows they did it by themselves, out of kindness.
+t: Topic is me / Topic is the helper
+t: {先生|せんせい}に{教|おし}えていただきました / {先生|せんせい}が{教|おし}えてくださいました
+e: {先生|せんせい}*が*わたしを{家|いえ}まで{送|おく}っ*てくださいました*。 -- My teacher kindly drove me home.
+e: {部長|ぶちょう}*が*レポートを{見|み}*てくださいました*。 -- My manager kindly looked at my report.
+e: {皆|みな}さん*が*{手伝|てつだ}っ*てくださいました*。 -- Everyone kindly helped me.
+q: {先生|せんせい}＿＿パーティーに{来|き}てくださいました。 // が / に / を // The helper takes が.
+c: {部長|ぶちょう}が{日本|にほん}の{歌|うた}を{教|おし}えて＿＿。 // くださいました / いただきました / あげました // {部長|ぶちょう}が… for me.
+## V て やります ~ For someone younger
+i: You help your little brother, or play with your child.
+b: {息子|むすこ}に=for my son / {紙飛行機|かみひこうき}を=a paper plane / {作|つく}ってやりました=made -> I made a paper plane for my son.
+p: Use it for younger family, pets and plants. For friends, use てあげます.
+p: To someone above you, do not say てさしあげます to their face. It sounds like you want thanks. Offer with ましょうか.
+e: {娘|むすめ}にお{菓子|かし}を{買|か}っ*てやりました*。 -- I bought sweets for my daughter.
+e: {犬|いぬ}を{散歩|さんぽ}に{連|つ}れて{行|い}っ*てやりました*。 -- I took the dog for a walk.
+e: {孫|まご}の{宿題|しゅくだい}を{見|み}*てやりました*。 -- I checked my grandchild’s homework.
+q: わたしは{弟|おとうと}の{自転車|じてんしゃ}を{直|なお}して＿＿。 // やりました / くださいました / いただきました // You helped someone younger.
+c: {猫|ねこ}に{魚|さかな}を{焼|や}いて＿＿。 // やりました / いただきました / くださいました // A pet: やります.
+## V て くださいませんか ~ A polite request
+i: You ask a teacher or a manager for a favor.
+b: この{手紙|てがみ}を=this letter / {直|なお}してくださいませんか=could you correct -> Could you please correct this letter?
+p: It is more polite than てください. ていただけませんか is a little more polite again.
+t: Politeness / Form
+t: normal / {直|なお}してください
+t: polite / {直|なお}してくださいませんか
+t: very polite / {直|なお}していただけませんか
+e: コピー{機|き}の{使|つか}い{方|かた}を{教|おし}え*てくださいませんか*。 -- Could you show me how to use the copier?
+e: もう{少|すこ}しゆっくり{話|はな}し*てくださいませんか*。 -- Could you speak a little more slowly?
+e: {写真|しゃしん}を{撮|と}っ*てくださいませんか*。 -- Could you take a photo for us?
+q: すみませんが、{駅|えき}まで{連|つ}れて{行|い}って＿＿。 // くださいませんか / いただきますか / やりませんか // A polite request.
+c: もう{一度|いちど}＿＿くださいませんか。 // {説明|せつめい}して / {説明|せつめい}し / {説明|せつめい}する // て form + くださいませんか.

@@ -1,0 +1,68 @@
+go: Say what happens under a condition with ～ば, and choose the best option.
+k: 春近歩建物
+r: {春|はる}になれば、{花|はな}が{咲|さ}きます。 -- When spring comes, flowers bloom.
+r: {本|ほん}を{読|よ}めば、{歴史|れきし}がわかります。 -- If you read books, you will understand history.
+r: {近|ちか}ければ、{歩|ある}いて{行|い}きます。 -- If it is near, I will walk.
+r: {古|ふる}い{建物|たてもの}を{見|み}たいです。 -- I want to see old buildings.
+## {条件形|じょうけんけい} ～ば ~ How to make the form
+i: You learn one more “if”. First, only the shape.
+b: {春|はる}に=spring / なれば=if it becomes / {桜|さくら}が{咲|さ}きます=cherry trees bloom -> When spring comes, the cherry trees bloom.
+p: Group 1 changes the last sound to e and adds ば. い adjectives drop い and add ければ.
+t: Type / Yes / No
+t: Verb 1 / {飲|の}めば / {飲|の}まなければ
+t: Verb 2 / {食|た}べれば / {食|た}べなければ
+t: Verb 3 / すれば, {来|く}れば / しなければ, {来|こ}なければ
+t: い adjective / {安|やす}ければ / {安|やす}くなければ
+t: な adjective, noun / {暇|ひま}なら / {暇|ひま}でなければ
+p: いい is special: よければ.
+f: “Kung…” na may kondisyon.
+e: このボタンを*{押|お}せば*、{窓|まど}が{開|あ}きます。 -- If you press this button, the window opens.
+e: {天気|てんき}が*よければ*、{富士山|ふじさん}が{見|み}えます。 -- If the weather is good, you can see Mt. Fuji.
+e: {時間|じかん}が*なければ*、タクシーで{行|い}きましょう。 -- If there is no time, let’s go by taxi.
+q: ＿＿、{買|か}います。(if cheap) // {安|やす}ければ / {安|やす}いば / {安|やす}かれば // い → ければ.
+c: {説明書|せつめいしょ}を＿＿、{使|つか}い{方|かた}がわかります。 // {読|よ}めば / {読|よ}みば / {読|よ}むば // Group 1: {読|よ}む → {読|よ}めば.
+## ～ば、～ ~ This is what it takes
+i: You tell someone the condition for a good result.
+b: {薬|くすり}を{飲|の}めば=if you take medicine / {治|なお}ります=it gets better -> If you take the medicine, you will get better.
+p: ば is good for conditions: “this is what you need for that result”.
+p: Do not put a past event after ば. Use たら for that.
+t: ば / たら
+t: condition for a result / one time, also requests and past
+e: {毎日|まいにち}{練習|れんしゅう}す*れば*、{上手|じょうず}になります。 -- If you practice every day, you will get better.
+e: {急|いそ}*げば*、{電車|でんしゃ}に{間|ま}に{合|あ}います。 -- If you hurry, you will catch the train.
+e: {眼鏡|めがね}をかけ*なければ*、よく{見|み}えません。 -- If I do not wear glasses, I cannot see well.
+q: {練習|れんしゅう}＿＿、{上手|じょうず}になりません。 // しなければ / すれば / しても // The bad result needs a negative condition.
+c: カードが＿＿、お{金|かね}を{払|はら}わなくてもいいです。(if you have one) // あれば / なければ / あれ // “If you have a card.”
+## N なら ~ If that’s your topic
+i: Someone says they want something. You pick up that word and give advice.
+b: {温泉|おんせん}なら=if it’s a hot spring you want / {白馬|はくば}がいいです=Hakuba is good -> If you want a hot spring, Hakuba is good.
+p: なら takes up what the other person just said. No だ before it.
+f: “Kung hot spring ang hanap mo…”
+e: スキー*なら*、{北海道|ほっかいどう}がいいですよ。 -- If it is skiing you want, Hokkaido is good.
+e: パソコン*なら*、{駅前|えきまえ}の{店|みせ}が{安|やす}いです。 -- For computers, the shop in front of the station is cheap.
+e: {土曜日|どようび}*なら*、{大丈夫|だいじょうぶ}です。 -- If it is Saturday, I am free.
+q: A：カメラを{買|か}いたいんですが。　B：カメラ＿＿、あの{店|みせ}がいいですよ。 // なら / だなら / れば // Noun + なら.
+c: {山登|やまのぼ}り＿＿、{今|いま}の{季節|きせつ}がいちばんいいです。 // なら / ければ / だと // You take up the topic.
+## ～ば いいですか ~ What should I do?
+i: You do not know the right way and ask.
+b: どう=how / すれば=if I do / いいですか=is it good -> What should I do?
+p: It means the same as たらいいですか. Question word + ば + いいですか.
+e: {本|ほん}を{借|か}りたいんですが、どう*すればいいですか*。 -- I want to borrow a book. What should I do?
+e: どこで{切符|きっぷ}を*{買|か}えばいいですか*。 -- Where should I buy a ticket?
+e: {何|なに}を{持|も}って*{行|い}けばいいですか*。 -- What should I bring?
+q: ごみはいつ＿＿いいですか。 // {出|だ}せば / {出|だ}しば / {出|だ}すば // {出|だ}します → {出|だ}せば.
+c: だれに＿＿いいですか。(should I ask) // {聞|き}けば / {聞|き}きば / {聞|き}くば // {聞|き}きます → {聞|き}けば.
+## ～ば ～ほど ~ The more, the more
+i: Two things change together.
+b: {日本語|にほんご}は=Japanese / {勉強|べんきょう}すれば=if you study / するほど=the more you do / おもしろいです=is fun -> The more you study Japanese, the more fun it is.
+p: Say the word twice: the ば form, then the dictionary form + ほど.
+t: Type / Pattern
+t: Verb / {飲|の}めば{飲|の}むほど
+t: い adjective / {新|あたら}しければ{新|あたら}しいほど
+t: な adjective / {簡単|かんたん}なら{簡単|かんたん}なほど
+f: “Habang… lalong…”
+e: {考|かんが}え*れば*{考|かんが}える*ほど*わからなくなります。 -- The more I think, the less I understand.
+e: パソコンは{軽|かる}*ければ*{軽|かる}い*ほど*{便利|べんり}です。 -- The lighter a computer is, the handier.
+e: {野菜|やさい}は{新|あたら}し*ければ*{新|あたら}しい*ほど*おいしいです。 -- The fresher the vegetables, the better they taste.
+q: {駅|えき}に＿＿{近|ちか}いほど、{家|いえ}は{高|たか}いです。 // {近|ちか}ければ / {近|ちか}いば / {近|ちか}くて // Same word twice: ば form first.
+c: この{歌|うた}は{聞|き}けば＿＿ほど{好|す}きになります。 // {聞|き}く / {聞|き}き / {聞|き}いた // Dictionary form + ほど.

@@ -1,0 +1,64 @@
+go: Say that something is too much, easy or hard to do, and how you change things.
+k: 薬字屋明
+r: {昨日|きのう}は{食|た}べすぎました。 -- I ate too much yesterday.
+r: この{薬|くすり}は{苦|にが}くて{飲|の}みにくいです。 -- This medicine is bitter and hard to take.
+r: {字|じ}を{大|おお}きく{書|か}いてください。 -- Please write the letters big.
+r: {部屋|へや}を{明|あか}るくしましょう。 -- Let’s make the room brighter.
+## ～すぎます ~ Too much
+i: You regret last night’s dinner.
+b: ゆうべ=last night / お{酒|さけ}を=alcohol / {飲|の}みすぎました=drank too much -> I drank too much last night.
+p: Verbs lose ます. Adjectives lose い or な. Then add すぎます. It is always more than is good.
+t: Type / Too much
+t: Verb / {食|た}べすぎます
+t: い adjective / {高|たか}すぎます
+t: な adjective / {簡単|かんたん}すぎます
+p: It works like a Group 2 verb: {飲|の}みすぎて, {飲|の}みすぎないで.
+f: “Sobra akong nakainom.”
+e: {写真|しゃしん}を{撮|と}り*すぎました*。 -- I took too many photos.
+e: このシャツは{大|おお}き*すぎます*。 -- This shirt is too big.
+e: {食|た}べ*すぎない*でください。 -- Please do not eat too much.
+q: この{部屋|へや}は{二人|ふたり}で{住|す}むには＿＿すぎます。 // {狭|せま} / {狭|せま}い / {狭|せま}く // Drop い + すぎます.
+c: ゆうべテレビを＿＿すぎて、{目|め}が{痛|いた}いです。 // {見|み} / {見|み}る / {見|み}て // ます form + すぎます.
+## V やすいです・V にくいです ~ Easy to, hard to
+i: You review a pen, a shoe or a book.
+b: このパソコンは=this computer / {使|つか}い=use / やすいです=is easy to -> This computer is easy to use.
+p: ます form without ます + やすい or にくい. Both work like い adjectives.
+p: They can also mean “tends to” or “does not easily”: {割|わ}れやすい, {乾|かわ}きにくい.
+f: “Madaling gamitin” at “mahirap gamitin”.
+e: この{靴|くつ}は{歩|ある}き*やすいです*。 -- These shoes are easy to walk in.
+e: この{漢字|かんじ}は{覚|おぼ}え*にくいです*。 -- This kanji is hard to remember.
+e: {白|しろ}いシャツは{汚|よご}れ*やすいです*。 -- White shirts get dirty easily.
+q: この{本|ほん}は{字|じ}が{大|おお}きくて、＿＿やすいです。 // {読|よ}み / {読|よ}む / {読|よ}んで // ます form + やすい.
+c: このコップは{丈夫|じょうぶ}で、{割|わ}れ＿＿です。 // にくい / やすい / すぎ // It does not break easily.
+## ～く／～に します ~ I change it
+i: You make something different on purpose.
+b: {音|おと}を=the sound / {小|ちい}さく=small / します=make -> I turn the sound down.
+p: なります means it changes. します means you change it.
+t: Type / Change it
+t: い adjective / {短|みじか}くします
+t: な adjective / きれいにします
+t: noun / {半分|はんぶん}にします
+f: “Hinaan natin ang tunog.”
+e: {髪|かみ}を{短|みじか}*くしました*。 -- I cut my hair short.
+e: {部屋|へや}をきれい*にしました*。 -- I made the room clean.
+e: {塩|しお}の{量|りょう}を{半分|はんぶん}*にしました*。 -- I halved the amount of salt.
+q: {暗|くら}いですね。{電気|でんき}をつけて、{部屋|へや}を＿＿しましょう。 // {明|あか}るく / {明|あか}るいに / {明|あか}るい // い → く + します.
+c: {静|しず}か＿＿してください。 // に / く / で // な adjective + に + します.
+## N に します ~ I’ll have this one
+i: You order at a restaurant or decide on a date.
+b: わたしは=I / {天|てん}ぷらに=tempura / します=decide on -> I’ll have tempura.
+p: N + にします means you choose it. Ask with {何|なに}にしますか.
+e: {飲|の}み{物|もの}は{何|なに}*にします*か。……ビール*にします*。 -- What will you drink? I’ll have a beer.
+e: {会議|かいぎ}はあした*にしましょう*。 -- Let’s have the meeting tomorrow.
+e: {部屋|へや}はシングル*にします*か、ツイン*にします*か。 -- Would you like a single or a twin room?
+q: {晩|ばん}ご{飯|はん}は{何|なに}＿＿しますか。……すしにします。 // に / を / が // A choice takes に.
+c: {旅行|りょこう}は{京都|きょうと}＿＿しました。 // に / で / へ // You decided on Kyoto.
+## ～く／～に V ~ How you do it
+i: You describe the way of doing.
+b: {大|おお}きく=big / {書|か}いてください=please write -> Please write it big.
+p: An adjective before a verb changes the same way: い to く, な to に.
+e: {野菜|やさい}を{細|こま}か*く*{切|き}ってください。 -- Please cut the vegetables finely.
+e: もっと{丁寧|ていねい}*に*{書|か}いてください。 -- Please write more carefully.
+e: {電気|でんき}を{大切|たいせつ}*に*{使|つか}いましょう。 -- Let’s use electricity carefully.
+q: ニンジンを＿＿{切|き}ってください。 // {小|ちい}さく / {小|ちい}さい / {小|ちい}さいに // い → く before a verb.
+c: {水|みず}を{大切|たいせつ}＿＿{使|つか}ってください。 // に / く / な // な adjective + に before a verb.

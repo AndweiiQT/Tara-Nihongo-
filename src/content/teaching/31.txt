@@ -1,0 +1,67 @@
+go: Talk about what you plan to do, and invite people in a casual way.
+k: 思旅館来年大
+r: {来年|らいねん}{大学|だいがく}に{入|はい}ろうと{思|おも}っています。 -- I am thinking of entering university next year.
+r: {会社|かいしゃ}を{休|やす}むつもりです。 -- I plan to take the day off work.
+r: {旅館|りょかん}を{予約|よやく}する{予定|よてい}です。 -- I am scheduled to book an inn.
+r: まだ{何|なに}も{決|き}めていません。 -- I have not decided anything yet.
+## {意向形|いこうけい} ~ Let’s, in casual speech
+i: You are with a close friend. ましょう sounds too polite.
+b: ちょっと=a little / {休|やす}もう=let’s rest -> Let’s take a short break.
+p: The volitional form is the plain style of ましょう.
+t: Group / ます form / Let’s
+t: 1 / {行|い}きます / {行|い}こう
+t: 1 / {飲|の}みます / {飲|の}もう
+t: 2 / {食|た}べます / {食|た}べよう
+t: 3 / します, {来|き}ます / しよう, {来|こ}よう
+p: Group 1 changes the i sound to a long o. Group 2 takes よう.
+f: “Tara, kain na!”
+e: {疲|つか}れたね。ちょっと*{休|やす}もう*。 -- We’re tired. Let’s rest a bit.
+e: もう{遅|おそ}いから、*{帰|かえ}ろう*。 -- It is late, so let’s go home.
+e: {週末|しゅうまつ}、{一緒|いっしょ}に{映画|えいが}を*{見|み}よう*。 -- Let’s watch a movie together this weekend.
+q: のどが{渇|かわ}いたね。{何|なに}か＿＿。 // {飲|の}もう / {飲|の}みよう / {飲|の}もおう // Group 1: {飲|の}みます → {飲|の}もう.
+c: {早|はや}く＿＿。{電車|でんしゃ}が{来|く}るよ。 // {行|い}こう / {行|い}きよう / {行|い}けよう // {行|い}きます → {行|い}こう.
+## {意向形|いこうけい} と{思|おも}っています ~ I am thinking of doing
+i: You have a plan in mind and tell someone.
+b: {将来|しょうらい}=in the future / {自分|じぶん}の{会社|かいしゃ}を=my own company / {作|つく}ろうと{思|おも}っています=am thinking of making -> I am thinking of starting my own company.
+p: と{思|おも}っています means you have had the idea for some time.
+p: と{思|おも}います sounds like you decided just now.
+f: “Balak kong…”
+e: {週末|しゅうまつ}は{海|うみ}へ*{行|い}こうと{思|おも}っています*。 -- I am thinking of going to the sea this weekend.
+e: {今|いま}から{銀行|ぎんこう}へ*{行|い}こうと{思|おも}います*。 -- I think I will go to the bank now.
+e: {来年|らいねん}{日本|にほん}に*{留学|りゅうがく}しようと{思|おも}っています*。 -- I am thinking of studying in Japan next year.
+q: {冬休|ふゆやす}みにスキーを＿＿と{思|おも}っています。 // しよう / します / しましょう // Volitional form + と{思|おも}っています.
+c: {新|あたら}しい{車|くるま}を＿＿と{思|おも}っています。 // {買|か}おう / {買|か}いよう / {買|か}いましょう // {買|か}います → {買|か}おう.
+## V つもりです ~ I intend to
+i: You have made up your mind.
+b: {国|くに}へ{帰|かえ}っても=even after going home / {日本語|にほんご}を{続|つづ}ける=continue Japanese / つもりです=intend to -> I intend to continue Japanese even after I go home.
+p: Dictionary form + つもりです. For “not”, use ない form + つもりです.
+p: It sounds firmer than ようと{思|おも}っています.
+t: Will / Will not
+t: {行|い}くつもりです / {行|い}かないつもりです
+f: “Desidido akong…”
+e: {来年|らいねん}{結婚|けっこん}する*つもりです*。 -- I intend to get married next year.
+e: あしたからたばこを{吸|す}わない*つもりです*。 -- I intend not to smoke from tomorrow.
+e: {大学院|だいがくいん}で{経済|けいざい}を{研究|けんきゅう}する*つもりです*。 -- I intend to study economics in graduate school.
+q: {今年|ことし}は{国|くに}へ＿＿つもりです。(will not go) // {帰|かえ}らない / {帰|かえ}りません / {帰|かえ}ない // ない form + つもりです.
+c: {夏休|なつやす}みはアルバイトを＿＿つもりです。 // する / します / しよう // Dictionary form + つもりです.
+## V {予定|よてい}です・N の{予定|よてい}です ~ It is scheduled
+i: The plan is fixed, often by a company or a timetable.
+b: 7{月|がつ}の{終|お}わりに=at the end of July / {出張|しゅっちょう}する=go on a business trip / {予定|よてい}です=am scheduled to -> I am scheduled to go on a business trip at the end of July.
+p: Use the dictionary form, or noun + の, before {予定|よてい}です.
+p: It is a schedule, not a feeling.
+e: {来月|らいげつ}ドイツへ{出張|しゅっちょう}する*{予定|よてい}です*。 -- I am due to go to Germany on business next month.
+e: {旅行|りょこう}は1{週間|しゅうかん}ぐらいの*{予定|よてい}です*。 -- The trip is planned to be about a week.
+e: {飛行機|ひこうき}は3{時|じ}に{着|つ}く*{予定|よてい}です*。 -- The plane is due to arrive at three.
+q: {会議|かいぎ}は2{時|じ}から＿＿{予定|よてい}です。 // の / な / に // Noun + の + {予定|よてい}です.
+c: {来週|らいしゅう}{支店|してん}へ＿＿{予定|よてい}です。 // {行|い}く / {行|い}こう / {行|い}きます // Dictionary form + {予定|よてい}です.
+## まだ V ていません ~ Not yet
+i: Someone asks if you did it. You have not, but you will.
+b: {銀行|ぎんこう}は=the bank / まだ=yet / {開|あ}いていません=is not open -> The bank is not open yet.
+p: まだ + ていません means it has not happened up to now.
+x: まだ{食|た}べませんでした。 >> まだ{食|た}べていません。 ~ ませんでした closes the matter. “Not yet” is ていません.
+f: “Hindi pa ako kumakain.”
+e: レポートは*まだ*{書|か}い*ていません*。 -- I have not written the report yet.
+e: その{映画|えいが}は*まだ*{見|み}*ていません*。 -- I have not seen that film yet.
+e: {飛行機|ひこうき}の{時間|じかん}は*まだ*{決|き}め*ていません*。 -- I have not decided on the flight time yet.
+q: {昼|ひる}ご{飯|はん}を{食|た}べましたか。……いいえ、まだ＿＿。 // {食|た}べていません / {食|た}べませんでした / {食|た}べます // Not yet: ていません.
+c: {申|もう}し{込|こ}みはもうしましたか。……いいえ、まだ＿＿。 // していません / しませんでした / しました // It has not happened yet.

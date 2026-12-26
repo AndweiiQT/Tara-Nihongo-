@@ -1,4 +1,6 @@
 export interface Word { id: string; text: string; reading: string; english: string; taglish?: string; type: string; audio?: string; spoken?: string; group?: string; confusedWith?: string[] }
+/** The words of one lesson. A full lesson has them too, so both work on the word screens. */
+export interface WordList { id: string; number: number; vocabulary: Word[] }
 export interface Example { text: string; english: string }
 /** One grammar point. `build` shows how the sentence is made; `body` keeps notes and tables in teaching order. */
 export interface Topic { id: string; pattern: string; title: string; idea: string; build?: { parts: { text: string; role: string }[]; english: string }; body: (string | string[][])[]; slip?: { bad: string; good: string; why: string }; taglish?: string; examples: Example[]; tries: Choice[] }

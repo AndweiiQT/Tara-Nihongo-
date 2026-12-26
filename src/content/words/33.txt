@@ -1,0 +1,41 @@
+01 = {逃|に}げます = run away = tumakas
+02 = {騒|さわ}ぎます = make noise = mag-ingay
+03 = あきらめます = give up = sumuko
+04 = {投|な}げます = throw = ihagis
+05 = {守|まも}ります = keep, obey (a rule) = sumunod, tumupad
+06 = [{式|しき}が～]{始|はじ}まります = [a ceremony] begins = magsimula
+07 = [{会議|かいぎ}に～]{出席|しゅっせき}します = attend [a meeting] = dumalo sa pulong
+08 = {伝|つた}えます = tell, pass on a message = iparating
+09 = [{車|くるま}に～]{注意|ちゅうい}します = watch out [for cars] = mag-ingat sa sasakyan
+10 = [{席|せき}を～]{外|はず}します = be away [from one’s desk] = wala sa upuan
+11 = {戻|もど}ります = come back = bumalik
+12 = [{電話|でんわ}が～]あります = get [a phone call] = may tumawag
+13 = リサイクルします = recycle = mag-recycle
+14 = だめ[な] = no good, not allowed = bawal, hindi puwede
+15 = {同|おな}じ = the same = pareho
+16 = {警察|けいさつ} = police = pulisya
+17 = {席|せき} = seat = upuan, puwesto
+18 = マーク = mark, symbol = marka
+19 = ボール = ball = bola
+20 = {締|し}め{切|き}り = deadline = huling araw ng pasahan
+21 = {規則|きそく} = rule = tuntunin
+22 = {危険|きけん} = DANGER (sign) = PANGANIB
+23 = {使用禁止|しようきんし} = DO NOT USE (sign) = BAWAL GAMITIN
+24 = {立入禁止|たちいりきんし} = KEEP OUT (sign) = BAWAL PUMASOK
+25 = {徐行|じょこう} = GO SLOW (sign) = DAHAN-DAHAN
+26 = {入口|いりぐち} = entrance = pasukan
+27 = {出口|でぐち} = exit = labasan
+28 = {非常口|ひじょうぐち} = emergency exit = labasang pang-emergency
+29 = {無料|むりょう} = free of charge = libre
+30 = {割引|わりびき} = discount = diskuwento
+31 = {飲|の}み{放題|ほうだい} = all you can drink = inom lahat ng kaya
+32 = {使用中|しようちゅう} = in use = ginagamit pa
+33 = {募集中|ぼしゅうちゅう} = now accepting applicants = naghahanap ng aplikante
+34 = ～{中|ちゅう} = in the middle of … = kasalukuyang …
+35 = どういう～ = what kind of … (meaning) = anong ibig sabihin ng …
+36 = いくら[～ても] = no matter how much … = kahit gaano pa …
+37 = もう = not any more (with a negative) = hindi na
+38 = あと～ = … left, … more = … na lang
+39 = ～ほど = about … (number) = humigit-kumulang …
+40 = {駐車違反|ちゅうしゃいはん} = parking violation = ilegal na pagparada
+41 = {罰金|ばっきん} = fine, penalty = multa

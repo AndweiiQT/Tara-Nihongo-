@@ -1,0 +1,67 @@
+go: Say what was done to you, and talk about facts with the passive.
+k: 弟建物京開
+r: {先生|せんせい}に{褒|ほ}められました。 -- I was praised by the teacher.
+r: {弟|おとうと}にカメラを{壊|こわ}されました。 -- My younger brother broke my camera.
+r: この{建物|たてもの}は100{年前|ねんまえ}に{建|た}てられました。 -- This building was built 100 years ago.
+r: {会議|かいぎ}は{東京|とうきょう}で{開|ひら}かれます。 -- The conference is held in Tokyo.
+## {受身形|うけみけい} ~ How to make the form
+i: You learn the shape first. The use comes next.
+b: わたしは=I / {先生|せんせい}に=by the teacher / {褒|ほ}められました=was praised -> I was praised by the teacher.
+p: Group 1 changes to the a sound + れます. Group 2 looks the same as the potential.
+t: Group / ます form / Passive
+t: 1 / {呼|よ}びます / {呼|よ}ばれます
+t: 1 / {言|い}います / {言|い}われます
+t: 2 / {褒|ほ}めます / {褒|ほ}められます
+t: 3 / します, {来|き}ます / されます, {来|こ}られます
+p: Every passive verb works like a Group 2 verb: {呼|よ}ばれて, {呼|よ}ばれない, {呼|よ}ばれた.
+f: “-in” na pandiwa: pinuri, tinawag.
+e: {部長|ぶちょう}に*{呼|よ}ばれました*。 -- I was called by the manager.
+e: {母|はは}に*しかられました*。 -- I was scolded by my mother.
+e: {友達|ともだち}に{買|か}い{物|もの}を*{頼|たの}まれました*。 -- I was asked by a friend to do some shopping.
+q: わたしは{先生|せんせい}に{名前|なまえ}を＿＿。(was called) // {呼|よ}ばれました / {呼|よ}べました / {呼|よ}びられました // Group 1: {呼|よ}びます → {呼|よ}ばれます.
+c: パーティーに＿＿。(was invited) // {招待|しょうたい}されました / {招待|しょうたい}できました / {招待|しょうたい}しました // します → されます.
+## {人|ひと}に V-られます ~ Someone did it to me
+i: You tell the story from your side.
+b: わたしは=I / {母|はは}に=by my mother / {買|か}い{物|もの}を{頼|たの}まれました=was asked to shop -> My mother asked me to do some shopping.
+p: The person who does it takes に. You are the topic.
+t: They did it / It was done to me
+t: {先生|せんせい}はわたしを{褒|ほ}めました / わたしは{先生|せんせい}に{褒|ほ}められました
+f: “Pinuri ako ng guro.”
+e: {知|し}らない{人|ひと}*に*{道|みち}を{聞|き}か*れました*。 -- A stranger asked me the way.
+e: {彼女|かのじょ}*に*{食事|しょくじ}に{誘|さそ}わ*れました*。 -- I was invited to dinner by her.
+e: {警官|けいかん}*に*{注意|ちゅうい}さ*れました*。 -- I was warned by a police officer.
+q: わたしは{父|ちち}＿＿しかられました。 // に / を / が // The doer takes に.
+c: {子|こ}どものとき、よく{先生|せんせい}に＿＿。(was praised) // {褒|ほ}められました / {褒|ほ}めました / {褒|ほ}めれました // Group 2: {褒|ほ}めます → {褒|ほ}められます.
+## {人|ひと}に {物|もの}を V-られます ~ My thing, and I’m upset
+i: Someone did something to your things and you did not like it.
+b: {弟|おとうと}に=by my brother / パソコンを=my computer / {壊|こわ}されました=was broken -> My brother broke my computer.
+p: You stay the topic. The thing still takes を.
+x: わたしの{足|あし}は{女|おんな}の{人|ひと}に{踏|ふ}まれました。 >> わたしは{女|おんな}の{人|ひと}に{足|あし}を{踏|ふ}まれました。 ~ You are the one who suffered, so start with わたしは.
+p: If you are thankful, use てもらいました instead.
+f: “Nasira ng kapatid ko ang computer ko, nakakainis.”
+e: {電車|でんしゃ}で{足|あし}を{踏|ふ}ま*れました*。 -- Someone stepped on my foot on the train.
+e: {泥棒|どろぼう}に{財布|さいふ}をと*られました*。 -- A thief took my wallet.
+e: {母|はは}に{日記|にっき}を{読|よ}ま*れました*。 -- My mother read my diary.
+q: {犬|いぬ}に{手|て}を＿＿。(was bitten) // かまれました / かみました / かめました // It was done to you: passive.
+c: わたしは{友達|ともだち}に{服|ふく}＿＿{汚|よご}されました。 // を / に / が // The thing takes を.
+## {物|もの}が／は V-られます ~ Facts, no doer
+i: News, history or a sign. It does not matter who did it.
+b: {大阪|おおさか}で=in Osaka / {展覧会|てんらんかい}が=an exhibition / {開|ひら}かれます=is held -> An exhibition is held in Osaka.
+p: The thing becomes the topic or subject. This is common in news and writing.
+e: このお{寺|てら}は500{年前|ねんまえ}に{建|た}て*られました*。 -- This temple was built 500 years ago.
+e: {日本|にほん}の{車|くるま}は{世界中|せかいじゅう}へ{輸出|ゆしゅつ}さ*れています*。 -- Japanese cars are exported all over the world.
+e: この{本|ほん}はいろいろな{国|くに}で{読|よ}ま*れています*。 -- This book is read in many countries.
+q: ビールは{麦|むぎ}から＿＿。 // {造|つく}られます / {造|つく}れます / {造|つく}ります // A fact about the thing: passive.
+c: {次|つぎ}の{大会|たいかい}はパリで＿＿。 // {開|ひら}かれます / {開|あ}けます / {開|あ}きます // It is held: passive.
+## ～に よって・～から／で {造|つく}られます ~ By whom, from what
+i: You talk about who made or found something, or what it is made of.
+b: {電話|でんわ}は=the telephone / ベルによって=by Bell / {発明|はつめい}されました=was invented -> The telephone was invented by Bell.
+p: With {発明|はつめい}します, {書|か}きます, {建|た}てます and other “create” verbs, the maker takes によって.
+t: Material / Particle
+t: you can still see it / {木|き}で{造|つく}られています
+t: it changed / {米|こめ}から{造|つく}られます
+e: この{小説|しょうせつ}は{有名|ゆうめい}な{作家|さっか}*によって*{書|か}かれました。 -- This novel was written by a famous author.
+e: {日本酒|にほんしゅ}は{米|こめ}*から*{造|つく}られます。 -- Sake is made from rice.
+e: {昔|むかし}の{家|いえ}は{木|き}*で*{造|つく}られていました。 -- Old houses were made of wood.
+q: この{絵|え}は{有名|ゆうめい}な{画家|がか}＿＿かかれました。 // によって / にとって / について // The maker takes によって.
+c: ワインはぶどう＿＿{造|つく}られます。 // から / で / に // The material changed: から.

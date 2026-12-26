@@ -1,0 +1,27 @@
+01 = {続|つづ}けます = continue (doing it) = ipagpatuloy
+02 = {見|み}つけます = find = mahanap
+03 = [{休|やす}みを～]{取|と}ります = take [a holiday] = kumuha ng bakasyon
+04 = [{試験|しけん}を～]{受|う}けます = take [an exam] = kumuha ng eksamen
+05 = {申|もう}し{込|こ}みます = apply for = mag-aplay
+06 = {休憩|きゅうけい}します = take a break = magpahinga sandali
+07 = {連休|れんきゅう} = consecutive holidays = mahabang bakasyon
+08 = {作文|さくぶん} = essay, composition = sanaysay
+09 = {発表|はっぴょう} = presentation, announcement = presentasyon
+10 = {展覧会|てんらんかい} = exhibition = eksibisyon
+11 = {結婚式|けっこんしき} = wedding = kasal
+12 = [お]{葬式|そうしき} = funeral = libing
+13 = {式|しき} = ceremony = seremonya
+14 = {本社|ほんしゃ} = head office = punong tanggapan
+15 = {支店|してん} = branch office = sangay
+16 = {教会|きょうかい} = church = simbahan
+17 = {大学院|だいがくいん} = graduate school = paaralang gradwado
+18 = {動物園|どうぶつえん} = zoo = zoo
+19 = {温泉|おんせん} = hot spring = hot spring
+20 = {帰|かえ}り = the way home, return = pauwi
+21 = お{子|こ}さん = child (someone else’s) = anak ninyo
+22 = －{号|ごう} = number … (train, typhoon) = numero … (tren, bagyo)
+23 = ～の{方|ほう} = toward … = banda sa …
+24 = ずっと = the whole time = buong oras
+29 = {残|のこ}ります = remain, be left = matira, maiwan
+30 = {入学試験|にゅうがくしけん} = entrance exam = entrance exam
+31 = {月|つき}に = per month = bawat buwan

@@ -1,0 +1,69 @@
+go: Speak humbly about what you do for others.
+k: 重持明知帰待写真
+r: {重|おも}そうですね。お{持|も}ちしましょうか。 -- That looks heavy. Shall I carry it?
+r: {明日|あした}の{予定|よてい}をお{知|し}らせします。 -- I will tell you tomorrow’s schedule.
+r: わたしは{来年|らいねん}{国|くに}へ{帰|かえ}ります。{母|はは}が{待|ま}っております。 -- I go home next year. My mother is waiting.
+r: {先生|せんせい}のお{宅|たく}で{写真|しゃしん}を{拝見|はいけん}しました。 -- I saw the photos at my teacher’s home.
+## {謙譲語|けんじょうご} ~ Lower yourself
+i: You do something for a customer, a teacher or your boss.
+b: わたしが=I / お{持|も}ちします=will carry it (for you) -> I will carry it for you.
+p: Humble words are for what you or your group does. They lift the other person by lowering you.
+t: Who acts / Kind of word
+t: the other person / {尊敬語|そんけいご}: お{持|も}ちになります
+t: me or my side / {謙譲語|けんじょうご}: お{持|も}ちします
+x: {社長|しゃちょう}、いつお{会|あ}いしますか。 >> {社長|しゃちょう}、いつお{会|あ}いになりますか。 ~ The president acts, so use the respectful form.
+f: Ibinababa ang sarili para igalang ang kausap.
+e: {重|おも}そうですね。わたしが*お{持|も}ちします*。 -- That looks heavy. I will carry it.
+e: {会社|かいしゃ}の{者|もの}がすぐ*{参|まい}ります*。 -- Someone from our company will come right away.
+q: {荷物|にもつ}は＿＿がお{持|も}ちします。 // わたし / {社長|しゃちょう} / {先生|せんせい} // The humble form is for you.
+c: わたしが{先生|せんせい}に＿＿。(I will ask) // お{聞|き}きします / お{聞|き}きになります / {聞|き}かれます // You act, so humble.
+## お V します ~ I’ll do it for you
+i: You offer help or do a favor for someone above you.
+b: {傘|かさ}を=an umbrella / お{貸|か}しします=I will lend you -> I will lend you an umbrella.
+p: お + ます form + します. Use it only when your action touches the other person.
+p: It does not work with short verbs such as {見|み}ます. To offer, say お～しましょうか.
+x: わたしは{毎朝|まいあさ}コーヒーをお{飲|の}みします。 >> わたしは{毎朝|まいあさ}コーヒーを{飲|の}みます。 ~ Nobody else is part of it, so stay normal.
+e: {駅|えき}まで{車|くるま}で*お{送|おく}りします*。 -- I will drive you to the station.
+e: お{茶|ちゃ}を*お{入|い}れしましょうか*。 -- Shall I make you some tea?
+e: きのう{先生|せんせい}に*お{会|あ}いしました*。 -- I met my teacher yesterday.
+q: {忙|いそが}しそうですね。＿＿しましょうか。 // お{手伝|てつだ}い / お{手伝|てつだ}う / お{手伝|てつだ}って // お + ます form + します.
+c: {本|ほん}は{来週|らいしゅう}＿＿します。(return) // お{返|かえ}し / お{返|かえ}す / お{返|かえ}しに // {返|かえ}します → お{返|かえ}しします.
+## ご V します ~ With Chinese-style verbs
+i: The verb is a noun + します, such as {案内|あんない}します.
+b: {東京|とうきょう}を=Tokyo / ご{案内|あんない}します=I will show you around -> I will show you around Tokyo.
+p: Kanji nouns of Chinese origin take ご: ご{説明|せつめい}, ご{紹介|しょうかい}, ご{連絡|れんらく}, ご{招待|しょうたい}.
+p: Common exception: お{電話|でんわ}します.
+e: きょうの{予定|よてい}を*ご{説明|せつめい}します*。 -- I will explain today’s schedule.
+e: {家族|かぞく}を*ご{紹介|しょうかい}します*。 -- Let me introduce my family.
+e: あとで*ご{連絡|れんらく}します*。 -- I will contact you later.
+q: わたしが{会社|かいしゃ}の{中|なか}を＿＿します。 // ご{案内|あんない} / お{案内|あんない} / {案内|あんない}に // {案内|あんない} takes ご.
+c: パーティーに{先生|せんせい}を＿＿したいです。 // ご{招待|しょうたい} / お{招待|しょうたい} / {招待|しょうたい}に // {招待|しょうたい} takes ご.
+## {特別|とくべつ}な {謙譲語|けんじょうご} ~ Special humble verbs
+i: Again, some verbs change completely.
+b: わたしは=I / リーと=Lee / {申|もう}します=am called -> My name is Lee.
+p: These are common in introductions and on the phone.
+t: Normal / Humble
+t: {行|い}きます, {来|き}ます / {参|まい}ります
+t: います / おります
+t: {食|た}べます, {飲|の}みます, もらいます / いただきます
+t: {言|い}います / {申|もう}します
+t: します / いたします
+t: {見|み}ます / {拝見|はいけん}します
+t: {知|し}っています / {存|ぞん}じています
+t: {聞|き}きます, {行|い}きます / {伺|うかが}います
+t: {会|あ}います / お{目|め}にかかります
+e: フィリピンから*{参|まい}りました*。 -- I come from the Philippines.
+e: あした3{時|じ}に*{伺|うかが}います*。 -- I will visit you at three tomorrow.
+e: {先生|せんせい}のメールを*{拝見|はいけん}しました*。 -- I have read your email, Professor.
+q: はじめまして。ガルシアと＿＿。 // {申|もう}します / おっしゃいます / {参|まい}ります // Your own name: {申|もう}します.
+c: あしたは{一日中|いちにちじゅう}うちに＿＿。 // おります / いらっしゃいます / {参|まい}ります // います → おります.
+## おります・いたします・ございます ~ Polite everyday speech
+i: You give a speech or answer the phone at work.
+b: {東京|とうきょう}に=in Tokyo / {住|す}んでおります=I live -> I live in Tokyo.
+p: ております is a polite ています about yourself. {失礼|しつれい}いたします is a polite goodbye.
+p: ございます is a very polite あります: ありがとうございます.
+e: {今|いま}、{東京|とうきょう}の{会社|かいしゃ}で{働|はたら}い*ております*。 -- I now work for a company in Tokyo.
+e: {電話|でんわ}を*お{待|ま}ちしております*。 -- I look forward to your call.
+e: それでは、{失礼|しつれい}*いたします*。 -- Well then, please excuse me.
+q: {父|ちち}は{銀行|ぎんこう}で＿＿。(to a guest) // {働|はたら}いております / {働|はたら}いていらっしゃいます / お{働|はたら}きになります // Your family is your side: humble.
+c: よろしくお{願|ねが}い＿＿。 // いたします / なさいます / くださいます // Your own action, very polite.

@@ -1,0 +1,61 @@
+go: Say what something is for, and why you are working for it.
+k: 自持切使病院近便利世
+r: {自分|じぶん}の{店|みせ}を{持|も}つために、お{金|かね}をためています。 -- I am saving money to have my own shop.
+r: このはさみは{花|はな}を{切|き}るのに{使|つか}います。 -- These scissors are used for cutting flowers.
+r: この{病院|びょういん}は{駅|えき}から{近|ちか}くて{便利|べんり}です。 -- This hospital is near the station and convenient.
+r: {世界|せかい}の{平和|へいわ}のために{働|はたら}きたいです。 -- I want to work for world peace.
+## V ために ~ In order to
+i: You have a clear goal and you act to reach it.
+b: {自分|じぶん}の{店|みせ}を{持|も}つ=have my own shop / ために=in order to / {貯金|ちょきん}しています=am saving -> I am saving money in order to have my own shop.
+p: Before ために comes something you decide to do: the dictionary form of a will verb.
+t: ために / ように
+t: a thing you do by will / a thing you hope becomes possible
+t: {会|あ}うために / {会|あ}えるように
+x: {日本語|にほんご}が{話|はな}せるために、{勉強|べんきょう}します。 >> {日本語|にほんご}が{話|はな}せるように、{勉強|べんきょう}します。 ~ A potential verb takes ように.
+f: “Para makapagtayo ng sariling tindahan…”
+e: {大学|だいがく}に{入|はい}る*ために*、{一生懸命|いっしょうけんめい}{勉強|べんきょう}しています。 -- I am studying hard to enter university.
+e: {家|いえ}を{買|か}う*ために*、{夜|よる}{遅|おそ}くまで{働|はたら}いています。 -- I work until late at night to buy a house.
+e: {論文|ろんぶん}を{書|か}く*ために*、{資料|しりょう}を{集|あつ}めています。 -- I am collecting materials to write my thesis.
+q: {引|ひ}っ{越|こ}し＿＿ために、{車|くるま}を{借|か}ります。 // する / できる / して // A will verb in dictionary form.
+c: {弁護士|べんごし}に＿＿ために、{法律|ほうりつ}を{勉強|べんきょう}しています。 // なる / なれる / なって // なる is your goal: dictionary form.
+## N の ために ~ For the sake of
+i: You do it for a person, or for a purpose.
+b: {家族|かぞく}のために=for my family / うちを{建|た}てます=build a house -> I will build a house for my family.
+p: Noun + の + ために means “for” or “for the good of”.
+e: {健康|けんこう}*のために*、{毎朝|まいあさ}{走|はし}っています。 -- I run every morning for my health.
+e: {子|こ}ども*のために*、{絵本|えほん}を{作|つく}りました。 -- I made a picture book for my child.
+e: {国|くに}*のために*{働|はたら}きたいです。 -- I want to work for my country.
+q: {家族|かぞく}＿＿ために、{料理|りょうり}を{作|つく}ります。 // の / な / が // Noun + の + ために.
+c: {会議|かいぎ}の＿＿、{資料|しりょう}を{準備|じゅんび}しました。 // ために / ように / とおりに // A purpose: ために.
+## V の に・N に ({使|つか}います) ~ What it is used for
+i: You explain what a tool is for.
+b: このはさみは=these scissors / {花|はな}を{切|き}るのに=for cutting flowers / {使|つか}います=are used -> These scissors are used for cutting flowers.
+p: After のに come {使|つか}います, いいです, {便利|べんり}です, {役|やく}に{立|た}ちます or かかります.
+p: With a noun, just に: {買|か}い{物|もの}に{便利|べんり}です.
+f: “Ginagamit ito sa pagputol ng bulaklak.”
+e: このかばんは{旅行|りょこう}*に*{便利|べんり}です。 -- This bag is handy for trips.
+e: {電話番号|でんわばんごう}を{調|しら}べる*のに*パソコンを{使|つか}います。 -- I use the computer to look up phone numbers.
+e: この{辞書|じしょ}は{漢字|かんじ}の{意味|いみ}を{調|しら}べる*のに*{役|やく}に{立|た}ちます。 -- This dictionary is useful for looking up kanji.
+q: {体温計|たいおんけい}は{熱|ねつ}を＿＿のに{使|つか}います。 // {測|はか}る / {測|はか}り / {測|はか}って // Dictionary form + のに.
+c: ここは{買|か}い{物|もの}＿＿{便利|べんり}です。 // に / のに / を // Noun + に + {便利|べんり}です.
+## V の に かかります ~ How much it takes
+i: You talk about the time or money an action needs.
+b: {家|いえ}を{建|た}てるのに=to build a house / 3,000{万円|まんえん}かかります=takes 30 million yen -> It takes 30 million yen to build a house.
+p: Dictionary form + のに + time or money + かかります or {必要|ひつよう}です.
+e: この{本|ほん}を{読|よ}む*のに*{二日|ふつか}*かかりました*。 -- It took me two days to read this book.
+e: {駅|えき}まで{行|い}く*のに*30{分|ぷん}*かかります*。 -- It takes 30 minutes to get to the station.
+e: パスポートを{作|つく}る*のに*{写真|しゃしん}が*{必要|ひつよう}です*。 -- You need a photo to get a passport.
+q: レポートを{書|か}く＿＿、3{時間|じかん}かかりました。 // のに / のを / のが // Purpose + time: のに.
+c: このケーキを＿＿のに、{卵|たまご}が{三|みっ}つ{必要|ひつよう}です。 // {作|つく}る / {作|つく}って / {作|つく}ろう // Dictionary form + のに.
+## {数量|すうりょう}は・{数量|すうりょう}も ~ At least, as much as
+i: You show how you feel about an amount.
+b: {駅|えき}まで=to the station / 2{時間|じかん}も=as much as two hours / かかります=takes -> It takes as much as two hours to the station.
+p: は after an amount means “at least”. も means “that much!”.
+t: Particle / Feeling
+t: 10{万円|まんえん}は / at least
+t: 10{万円|まんえん}も / so much!
+e: {日本|にほん}で{結婚式|けっこんしき}をするのに200{万円|まんえん}*は*{必要|ひつよう}です。 -- A wedding in Japan needs at least two million yen.
+e: {駅|えき}まで{行|い}くのに2{時間|じかん}*も*かかりました。 -- It took me all of two hours to get to the station.
+e: ゆうべは10{時間|じかん}*も*{寝|ね}ました。 -- I slept a whole ten hours last night.
+q: うちを{建|た}てるのに4,000{万円|まんえん}＿＿かかるんですか。(So much!) // も / は / しか // You are surprised it is so much.
+c: {荷物|にもつ}を{送|おく}るのに、{三日|みっか}＿＿かかりますよ。(at least) // は / も / を // At least: は.

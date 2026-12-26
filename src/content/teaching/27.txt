@@ -1,0 +1,70 @@
+go: Say what you can do, what you can see or hear, and use しか, は and も.
+k: 朝起海鳥声
+r: {朝|あさ}{早|はや}く{起|お}きられます。 -- I can get up early in the morning.
+r: {山|やま}が{見|み}えます。{海|うみ}も{見|み}えます。 -- You can see the mountain. You can see the sea too.
+r: {日本語|にほんご}で{電話|でんわ}がかけられます。 -- I can make a phone call in Japanese.
+r: {鳥|とり}の{声|こえ}が{聞|き}こえます。 -- I can hear birds.
+## V-られます／えます ({可能|かのう}) ~ I can do it
+i: Someone asks about your skills, or whether something is possible here.
+b: {漢字|かんじ}=kanji / が=what you can do / {読|よ}めます=can read -> I can read kanji.
+p: You know ことができます already. The potential form is shorter and more common in daily talk.
+t: Group / ます form / Can
+t: 1 / {書|か}きます / {書|か}けます
+t: 1 / {話|はな}します / {話|はな}せます
+t: 2 / {食|た}べます / {食|た}べられます
+t: 3 / します, {来|き}ます / できます, {来|こ}られます
+p: Group 1 changes the i sound to e. The thing you can do usually takes が, not を.
+x: {日本語|にほんご}を{話|はな}せますか。 >> {日本語|にほんご}が{話|はな}せますか。 ~ を is heard too, but learn が first.
+f: “Kaya kong…” o “nakaka-…”: nakakabasa, nakakapagsalita.
+e: わたしは{日本語|にほんご}が{少|すこ}し*{話|はな}せます*。 -- I can speak a little Japanese.
+e: このカードで{買|か}い{物|もの}*できます*。 -- You can shop with this card.
+e: {今夜|こんや}は9{時|じ}まで*{働|はたら}けます*。 -- I can work until nine tonight.
+q: 100メートル＿＿。(can swim) // {泳|およ}げます / {泳|およ}ぎられます / {泳|およ}がれます // Group 1: {泳|およ}ぎます → {泳|およ}げます.
+c: {一人|ひとり}で{病院|びょういん}へ＿＿か。 // {行|い}けます / {行|い}きられます / {行|い}ってます // {行|い}きます → {行|い}けます.
+## {見|み}えます・{聞|き}こえます ~ It comes to your eyes and ears
+i: You open a hotel window. The sea is right there, without you trying.
+b: {窓|まど}から=from the window / {海|うみ}が=the sea / {見|み}えます=is visible -> You can see the sea from the window.
+p: {見|み}えます and {聞|き}こえます are for things that reach you naturally.
+p: {見|み}られます and {聞|き}けます mean you have the chance to see or hear, such as a film at a cinema.
+t: Natural / By choice
+t: {山|やま}が{見|み}えます / {映画|えいが}が{見|み}られます
+t: {波|なみ}の{音|おと}が{聞|き}こえます / {電話|でんわ}でニュースが{聞|き}けます
+f: “Natatanaw” at “naririnig” ang {見|み}えます at {聞|き}こえます.
+e: {新幹線|しんかんせん}から{富士山|ふじさん}が*{見|み}えます*。 -- You can see Mt. Fuji from the Shinkansen.
+e: {隣|となり}の{部屋|へや}からテレビの{音|おと}が*{聞|き}こえます*。 -- I can hear the TV from the next room.
+e: {新宿|しんじゅく}で{古|ふる}い{映画|えいが}が*{見|み}られます*。 -- You can watch old films in Shinjuku.
+q: {静|しず}かですね。{鳥|とり}の{声|こえ}が＿＿。 // {聞|き}こえます / {聞|き}けます / {聞|き}きます // The sound reaches you by itself.
+c: {屋上|おくじょう}から{花火|はなび}が＿＿よ。 // {見|み}えます / {見|み}ます / {見|み}せます // It is visible from there.
+## ～ができます ~ Something new is made
+i: You notice a new building or shop.
+b: {駅|えき}の{前|まえ}に=in front of the station / スーパーが=a supermarket / できました=was built -> A supermarket opened in front of the station.
+p: This できます means “come into being” or “be finished”. It is not about skill.
+p: Use に for the place where the new thing appears.
+f: “May bagong tayo na…” o “tapos na”.
+e: {近所|きんじょ}に{大|おお}きいホテルが*できました*。 -- A big hotel was built in my neighborhood.
+e: この{時計|とけい}はいつ*できます*か。 -- When will this watch be ready?
+e: {友達|ともだち}が*できました*。 -- I made a friend.
+q: {家|いえ}の{近|ちか}くに{公園|こうえん}が＿＿。 // できました / しました / なりました // A new thing came into being.
+c: {駅|えき}の{前|まえ}に{本屋|ほんや}＿＿できました。 // が / を / へ // The new thing takes が.
+## ～しか～ません ~ Only, and it feels too little
+i: You check your wallet. There is less than you want.
+b: {千円|せんえん}=1,000 yen / しか=only / ありません=there is not -> I have only 1,000 yen.
+p: しか always goes with a negative verb, but the meaning is positive: you do have it.
+t: だけ (neutral) / しか (not enough)
+t: {千円|せんえん}だけあります / {千円|せんえん}しかありません
+f: “…lang ang mayroon ako” na parang bitin.
+e: ひらがな*しか*{書|か}け*ません*。 -- I can write only hiragana.
+e: {昨日|きのう}は3{時間|じかん}*しか*{寝|ね}*ませんでした*。 -- I slept only three hours last night.
+e: {朝|あさ}は{水|みず}*しか*{飲|の}み*ません*。 -- In the morning I drink nothing but water.
+q: {時間|じかん}が10{分|ぷん}しか＿＿。 // ありません / あります / です // しか needs a negative.
+c: ローマ{字|じ}＿＿{読|よ}めません。(I can read nothing else) // しか / だけ / まで // The negative verb tells you it is しか.
+## ～は～が、～は ~ Compare two things
+i: You can do one thing but not the other.
+b: ひらがなは=as for hiragana / {書|か}けますが=can write, but / {漢字|かんじ}は=as for kanji / {書|か}けません=cannot write -> I can write hiragana, but not kanji.
+p: When you compare, は replaces が or を. It joins other particles too: では, には, からは.
+p: も does the same for “also”: でも, にも, からも.
+e: ワイン*は*{飲|の}みますが、ビール*は*{飲|の}みません。 -- I drink wine, but not beer.
+e: {学校|がっこう}*では*{英語|えいご}を{話|はな}しますが、うち*では*{話|はな}しません。 -- I speak English at school, but not at home.
+e: わたしの{部屋|へや}から*も*{海|うみ}が{見|み}えます。 -- You can see the sea from my room too.
+q: {肉|にく}は{食|た}べますが、{魚|さかな}＿＿{食|た}べません。 // は / を / が // Two things are compared, so は.
+c: きのうは{山|やま}が{見|み}えましたが、きょう＿＿{見|み}えません。 // は / を / に // Yesterday and today are compared.

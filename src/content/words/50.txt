@@ -1,0 +1,27 @@
+01 = {参|まい}ります = go, come (humble) = pumunta, dumating (mapagpakumbaba)
+02 = おります = be, stay (humble) = nasa, naroon (mapagpakumbaba)
+03 = いただきます = eat, drink, receive (humble) = kumain, uminom, tumanggap (mapagpakumbaba)
+04 = {申|もう}します = say, be called (humble) = sabihin (mapagpakumbaba)
+05 = いたします = do (humble) = gumawa (mapagpakumbaba)
+06 = {拝見|はいけん}します = look at, read (humble) = tumingin (mapagpakumbaba)
+07 = {存|ぞん}じます = know (humble) = alam (mapagpakumbaba)
+08 = {伺|うかが}います = ask, hear, visit (humble) = magtanong, dumalaw (mapagpakumbaba)
+09 = お{目|め}にかかります = meet (humble) = makipagkita (mapagpakumbaba)
+10 = [コーヒーを～]いれます = make [coffee] = magtimpla ng kape
+11 = {用意|ようい}します = prepare = maghanda
+12 = {私|わたくし} = I (very polite) = ako po (pormal)
+13 = ガイド = guide = giya
+14 = メールアドレス = email address = email address
+15 = スケジュール = schedule = iskedyul
+16 = さ{来週|らいしゅう} = the week after next = sa isa pang linggo
+17 = さ{来月|らいげつ} = the month after next = sa isa pang buwan
+18 = さ{来年|らいねん} = the year after next = sa isa pang taon
+19 = {初|はじ}めに = first of all = una sa lahat
+21 = {緊張|きんちょう}します = get nervous = kabahan
+22 = {賞金|しょうきん} = prize money = premyong pera
+23 = きりん = giraffe = dyirap
+24 = ころ = the time when… = noong panahong…
+25 = [{夢|ゆめ}が～] かないます = [a dream] comes true = matupad
+26 = {応援|おうえん}します = cheer for, support = sumuporta
+27 = {心|こころ}から = from the heart = mula sa puso
+28 = {感謝|かんしゃ}します = be grateful = magpasalamat

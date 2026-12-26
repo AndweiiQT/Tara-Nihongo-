@@ -1,0 +1,61 @@
+go: Say exactly where you are in an action: about to, in the middle, or just done.
+k: 試合始屋仕事終
+r: ちょうど{今|いま}から{試合|しあい}が{始|はじ}まるところです。 -- The game is just about to start.
+r: {今|いま}、{部屋|へや}を{片付|かたづ}けているところです。 -- I am tidying the room right now.
+r: たった{今|いま}、{仕事|しごと}が{終|お}わったところです。 -- I have just finished work.
+r: この{本|ほん}は{先週|せんしゅう}{買|か}ったばかりです。 -- I bought this book only last week.
+## V-る ところです ~ Just about to
+i: Your friend calls. You were just going to eat.
+b: ちょうど{今|いま}から=just from now / {出|で}かける=go out / ところです=about to -> I am just about to go out.
+p: Dictionary form + ところです. ちょうど{今|いま}から, これから and {今|いま}から often come along.
+f: “Paalis na sana ako.”
+e: {会議|かいぎ}は{今|いま}から{始|はじ}まる*ところです*。 -- The meeting is about to start.
+e: これから{昼|ひる}ご{飯|はん}を{食|た}べる*ところです*。 -- I am just about to have lunch.
+e: ちょうどお{風呂|ふろ}に{入|はい}る*ところです*。 -- I am just about to take a bath.
+q: これから{銀行|ぎんこう}へ＿＿ところです。 // {行|い}く / {行|い}った / {行|い}って // Before the action: dictionary form.
+c: ＿＿{出|で}かけるところです。{一緒|いっしょ}に{行|い}きませんか。 // {今|いま}から / さっき / もう // It has not started yet.
+## V て いる ところです ~ In the middle of it
+i: Someone asks if it is ready. You are working on it right now.
+b: {今|いま}=now / {調|しら}べている=checking / ところです=in the middle of -> I am checking it right now.
+p: て form + いるところです stresses “right at this moment”. It is a good answer when someone waits.
+e: {今|いま}、{故障|こしょう}の{原因|げんいん}を{調|しら}べ*ているところです*。 -- We are looking into the cause of the fault right now.
+e: {今|いま}、{晩|ばん}ご{飯|はん}を{作|つく}っ*ているところです*。 -- I am making dinner right now.
+e: {会議|かいぎ}の{準備|じゅんび}をし*ているところです*。 -- I am in the middle of preparing for the meeting.
+q: レポートはできましたか。……{今|いま}、＿＿ところです。 // {書|か}いている / {書|か}く / {書|か}いた // You are doing it now.
+c: ちょっと{待|ま}ってください。{今|いま}、{名前|なまえ}を{調|しら}べて＿＿です。 // いるところ / あるところ / おくところ // て form + いるところです.
+## V た ところです ~ Just finished
+i: The bus left a second ago.
+b: たった{今|いま}=just now / バスが{出|で}た=the bus left / ところです=just -> The bus has just left.
+p: た form + ところです. The action ended a moment ago. たった{今|いま} often comes along.
+f: “Kaaalis lang.”
+e: たった{今|いま}、{起|お}き*たところです*。 -- I got up just now.
+e: ちょうど{今|いま}、{会議|かいぎ}が{終|お}わっ*たところです*。 -- The meeting has just ended.
+e: たった{今|いま}、うちに{帰|かえ}って{来|き}*たところです*。 -- I have just come home.
+q: たった{今|いま}、メールを＿＿ところです。 // {送|おく}った / {送|おく}る / {送|おく}って // た form + ところです.
+c: もしもし、{今|いま}どこですか。……{駅|えき}に＿＿ところです。(just arrived) // {着|つ}いた / {着|つ}く / {着|つ}いて // It just happened.
+## V た ばかりです ~ It feels like just now
+i: You started your job one month ago. To you, that is still new.
+b: {先月|せんげつ}=last month / {会社|かいしゃ}に{入|はい}った=joined the company / ばかりです=only just -> I joined the company only last month.
+p: た form + ばかりです means you feel that little time has passed. It can be a minute or a year.
+t: たところ / たばかり
+t: a moment ago, by the clock / recently, by your feeling
+p: ばかり works like a noun: {買|か}ったばかりのカメラ, {買|か}ったばかりなのに.
+e: {木村|きむら}さんは{先週|せんしゅう}{結婚|けっこん}し*たばかりです*。 -- Ms. Kimura got married only last week.
+e: {日本|にほん}へ{来|き}*たばかりです*から、まだよくわかりません。 -- I have only just come to Japan, so I do not know much yet.
+e: {買|か}っ*たばかり*なのに、もう{壊|こわ}れました。 -- I only just bought it, and it is already broken.
+q: このパソコンは{先月|せんげつ}{買|か}った＿＿です。 // ばかり / ところ / つもり // Last month, but it feels recent.
+c: ＿＿ばかりの{靴|くつ}をはいて{出|で}かけました。 // {買|か}った / {買|か}う / {買|か}って // た form + ばかり.
+## V-る／～ている はずです ~ I’m sure it is so
+i: You did not see it, but you have a good reason to be sure.
+b: {荷物|にもつ}は=the parcel / あした{届|とど}く=arrive tomorrow / はずです=should -> The parcel should arrive tomorrow.
+p: Plain form + はずです. You have grounds: you sent it yesterday, or you know the schedule.
+t: Type / Before はずです
+t: Verb, い adjective / {来|く}るはず, {安|やす}いはず
+t: な adjective / {上手|じょうず}なはず
+t: noun / {留守|るす}のはず
+f: “Dapat ay dumating na bukas.”
+e: {彼|かれ}は1{時間|じかん}{前|まえ}に{出|で}ましたから、もう{着|つ}く*はずです*。 -- He left an hour ago, so he should arrive soon.
+e: {課長|かちょう}はドイツ{語|ご}が{上手|じょうず}な*はずです*。ドイツに5{年|ねん}いましたから。 -- The section chief should be good at German. He was in Germany for five years.
+e: きょうは{日曜日|にちようび}ですから、{銀行|ぎんこう}は{休|やす}みの*はずです*。 -- It is Sunday, so the bank should be closed.
+q: きのう{送|おく}りましたから、あした＿＿はずです。 // {着|つ}く / {着|つ}いて / {着|つ}き // Plain form + はずです.
+c: {田中|たなか}さんは{今|いま}{旅行中|りょこうちゅう}ですから、{留守|るす}＿＿はずです。 // の / な / だ // Noun + の + はずです.

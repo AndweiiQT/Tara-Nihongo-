@@ -1,6 +1,8 @@
-import type { Kanji, Lesson, Part, Question, Teaching, Word } from '../lib/types'
+import type { Kanji, Lesson, Part, Question, Teaching, Word, WordList } from '../lib/types'
 import { PARTS } from '../lib/types'
 import { parseTeaching } from '../lib/teaching'
+import { parseWords } from '../lib/words'
+import voices from './words/voices.json'
 import one from './lesson-01.json'
 import clipQuestions from './clip-questions.json'
 import kanjiOne from './kanji-01.json'
@@ -17,12 +19,17 @@ export const kanjiSets: KanjiSet[] = kanjiMore.sets.map(s => ({ ...s, kanji: kan
 const texts = import.meta.glob<string>('./teaching/*.txt', { query: '?raw', import: 'default', eager: true })
 export const teaching: Teaching[] = Object.keys(texts).sort().map(f => parseTeaching(Number(f.match(/(\d+)\.txt/)![1]), texts[f]))
 export const teachingByNumber = (n: number) => teaching.find(t => t.number === n)
-/** The parts a lesson has now. Only a full lesson file has words and reading. */
-export const partsOf = (n: number): Part[] => lessonByNumber(n) ? PARTS : teachingByNumber(n) ? ['lesson', 'listening'] : []
+/** Words of lessons 2 to 50, one text file per lesson. */
+const wordTexts = import.meta.glob<string>('./words/*.txt', { query: '?raw', import: 'default', eager: true })
+export const wordLists: WordList[] = [...lessons, ...Object.keys(wordTexts).sort().map(f => { const n = Number(f.match(/(\d+)\.txt/)![1]); return { id: 'lesson-' + String(n).padStart(2, '0'), number: n, vocabulary: parseWords(n, wordTexts[f], (voices as Record<string, number[]>)[n]) } })]
+export const wordsByNumber = (n: number) => wordLists.find(l => l.number === n)
+export const wordCount = wordLists.reduce((a, l) => a + l.vocabulary.length, 0)
+/** The parts a lesson has now. Only a full lesson file has a reading. */
+export const partsOf = (n: number): Part[] => !(n >= 1 && n <= 50) ? [] : lessonByNumber(n) ? PARTS : ([wordsByNumber(n) && 'vocabulary', teachingByNumber(n) && 'lesson', 'listening'] as (Part | false | undefined)[]).filter(Boolean) as Part[]
 export const partLink = (n: number, p: Part) => p === 'listening' && !lessonByNumber(n) ? `listening-${n}` : `lesson-${n}-${p}`
 export const lessonByNumber = (n: number) => lessons.find(l => l.number === n)
-const words = new Map(lessons.flatMap(l => l.vocabulary.map(w => [w.id, { word: w, lesson: l }] as const)))
-export const findWord = (id: string): { word: Word; lesson: Lesson } | undefined => words.get(id)
+const words = new Map(wordLists.flatMap(l => l.vocabulary.map(w => [w.id, { word: w, lesson: l }] as const)))
+export const findWord = (id: string): { word: Word; lesson: WordList } | undefined => words.get(id)
 const checks = new Map([...lessons.flatMap(l => l.lesson.ticketCheck), ...teaching.flatMap(t => t.checks)].map(q => [q.id, q] as const))
 export const findCheck = (id: string) => checks.get(id)
 export const findKanjiWord = (id: string) => { const k = kanji.find(k => k.words.some(w => w.id === id)); return k && { kanji: k, word: k.words.find(w => w.id === id)! } }

@@ -1,0 +1,16 @@
+01 = {降|お}ろします、{下|お}ろします = put down, lower = ibaba, idiskarga
+02 = {届|とど}けます = deliver, report to = ihatid, i-report
+03 = {世話|せわ}をします = take care of = mag-alaga ng tao
+04 = {録音|ろくおん}します = record (sound) = mag-record
+05 = {嫌|いや}[な] = unwilling, unpleasant = ayaw, nakakainis
+06 = {塾|じゅく} = cram school = review center
+07 = {生徒|せいと} = pupil, student = mag-aaral
+08 = ファイル = file, folder = file
+09 = {自由|じゆう}に = freely = malaya
+10 = ～{間|かん} = for … (a period) = sa loob ng …
+11 = いいことですね。 = That’s a good thing. = Mabuti po iyan.
+12 = お{忙|いそが}しいですか。 = Are you busy? (polite) = Abala po ba kayo?
+13 = {営業|えいぎょう} = business, sales = benta, negosyo
+14 = それまでに = by that time = bago ang oras na iyon
+15 = かまいません。 = I don’t mind. = Wala pong problema.
+16 = {楽|たの}しみます = enjoy = magsaya

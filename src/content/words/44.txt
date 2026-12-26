@@ -1,0 +1,26 @@
+01 = {泣|な}きます = cry = umiyak
+02 = {笑|わら}います = laugh, smile = tumawa
+03 = {眠|ねむ}ります = sleep, fall asleep = makatulog
+04 = [シャツが～]{乾|かわ}きます = [a shirt] dries = matuyo
+05 = [シャツが～]ぬれます = [a shirt] gets wet = mabasa
+06 = {滑|すべ}ります = slip = madulas
+07 = [{事故|じこ}が～]{起|お}きます = [an accident] happens = mangyari
+08 = {調節|ちょうせつ}します = adjust = isaayos ang timpla
+09 = {安全|あんぜん}[な] = safe = ligtas
+10 = {危険|きけん}[な] = dangerous (formal) = mapanganib
+11 = {濃|こ}い = strong (taste), dark (color) = matapang, matingkad
+12 = {薄|うす}い = weak (taste), pale, thin = matabang, mapusyaw, manipis
+13 = {厚|あつ}い = thick (a book) = makapal
+14 = {太|ふと}い = thick, fat (a line, a rope) = mataba
+15 = {細|ほそ}い = thin, slender = payat, balingkinitan
+16 = {空気|くうき} = air = hangin na nilalanghap
+17 = {涙|なみだ} = tears = luha
+18 = {和食|わしょく} = Japanese food = pagkaing Hapon
+19 = {洋食|ようしょく} = Western food = pagkaing Kanluranin
+20 = おかず = side dish = ulam
+21 = {量|りょう} = quantity = dami
+22 = －{倍|ばい} = … times as much = … ulit ang dami
+23 = シングル = single room = kuwartong pang-isahan
+24 = ツイン = twin room = kuwartong may dalawang kama
+25 = {洗濯物|せんたくもの} = laundry = labada
+26 = DVD = DVD = DVD

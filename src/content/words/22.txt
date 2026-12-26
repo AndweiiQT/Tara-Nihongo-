@@ -1,0 +1,21 @@
+01 = [シャツを～]{着|き}ます = put on, wear [a shirt] = magsuot ng damit
+02 = [{靴|くつ}を～]はきます = put on, wear [shoes, trousers] = magsuot ng sapatos, pantalon
+03 = [{帽子|ぼうし}を～]かぶります = put on, wear [a hat] = magsombrero
+04 = [{眼鏡|めがね}を～]かけます = put on, wear [glasses] = magsalamin
+05 = [ネクタイを～]します = put on, wear [a tie] = magkurbata
+06 = {生|う}まれます = be born = ipanganak
+07 = わたしたち = we = tayo, kami
+08 = コート = coat = coat
+09 = セーター = sweater = sweater
+10 = スーツ = suit = terno, suit
+11 = {帽子|ぼうし} = hat, cap = sombrero
+12 = {眼鏡|めがね} = glasses = salamin sa mata
+13 = ケーキ = cake = keyk
+14 = [お]{弁当|べんとう} = boxed lunch = baon
+15 = ロボット = robot = robot
+16 = ユーモア = humor = pagpapatawa
+17 = {都合|つごう} = convenience, schedule = kung puwede sa iskedyul
+18 = よく = often = madalas
+19 = えーと = Let me see… = Ano nga ba…
+20 = おめでとう [ございます]。 = Congratulations! = Maligayang bati!
+29 = パリ = Paris = Paris

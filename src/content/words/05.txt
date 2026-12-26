@@ -1,0 +1,52 @@
+01 = {行|い}きます = go = pumunta
+02 = {来|き}ます = come = dumating, pumunta rito
+03 = {帰|かえ}ります = go home, return = umuwi
+04 = {学校|がっこう} = school = paaralan
+05 = スーパー = supermarket = supermarket
+06 = {駅|えき} = station = istasyon
+07 = {飛行機|ひこうき} = airplane = eroplano
+08 = {船|ふね} = ship = barko
+09 = {電車|でんしゃ} = train = tren
+10 = {地下鉄|ちかてつ} = subway = subway
+11 = {新幹線|しんかんせん} = bullet train = bullet train
+12 = バス = bus = bus
+13 = タクシー = taxi = taksi
+14 = {自転車|じてんしゃ} = bicycle = bisikleta
+15 = {歩|ある}いて = on foot = naglalakad
+16 = {人|ひと} = person = tao
+17 = {友達|ともだち} = friend = kaibigan
+18 = {彼|かれ} = he, boyfriend = siya (lalaki), nobyo
+19 = {彼女|かのじょ} = she, girlfriend = siya (babae), nobya
+20 = {家族|かぞく} = family = pamilya
+21 = {一人|ひとり}で = alone, by oneself = mag-isa
+22 = {先週|せんしゅう} = last week = noong isang linggo
+23 = {今週|こんしゅう} = this week = ngayong linggo
+24 = {来週|らいしゅう} = next week = sa susunod na linggo
+25 = {先月|せんげつ} = last month = noong isang buwan
+26 = {今月|こんげつ} = this month = ngayong buwan
+27 = {来月|らいげつ} = next month = sa susunod na buwan
+28 = {去年|きょねん} = last year = noong isang taon
+29 = {今年|ことし} = this year = ngayong taon
+30 = {来年|らいねん} = next year = sa susunod na taon
+31 = －{年|ねん} = the year … = taong …
+32 = {何年|なんねん} = what year = anong taon
+33 = －{月|がつ} = month number … (１月: January) = buwan ng …
+34 = {何月|なんがつ} = what month = anong buwan
+35 = {一日|ついたち} = 1st of the month = ika-1
+36 = {二日|ふつか} = 2nd, two days = ika-2, dalawang araw
+37 = {三日|みっか} = 3rd, three days = ika-3, tatlong araw
+38 = {四日|よっか} = 4th, four days = ika-4, apat na araw
+39 = {五日|いつか} = 5th, five days = ika-5, limang araw
+40 = {六日|むいか} = 6th, six days = ika-6, anim na araw
+41 = {七日|なのか} = 7th, seven days = ika-7, pitong araw
+42 = {八日|ようか} = 8th, eight days = ika-8, walong araw
+43 = {九日|ここのか} = 9th, nine days = ika-9, siyam na araw
+44 = {十日|とおか} = 10th, ten days = ika-10, sampung araw
+45 = {十四日|じゅうよっか} = 14th, fourteen days = ika-14
+46 = {二十日|はつか} = 20th, twenty days = ika-20
+47 = {二十四日|にじゅうよっか} = 24th, twenty-four days = ika-24
+48 = －{日|にち} = day … of the month = ika-…
+49 = {何日|なんにち} = what date, how many days = anong petsa, ilang araw
+50 = いつ = when = kailan
+51 = {誕生日|たんじょうび} = birthday = kaarawan
+52 = そうですね。 = Yes, that is right. = Oo nga.

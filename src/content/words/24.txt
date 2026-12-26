@@ -1,0 +1,18 @@
+01 = くれます = give (to me) = bigyan ako
+02 = {直|なお}します = fix, correct = ayusin, iwasto
+03 = {連|つ}れて{行|い}きます = take (a person) along = isama roon
+04 = {連|つ}れて{来|き}ます = bring (a person) = isama rito
+05 = [{人|ひと}を～]{送|おく}ります = see [someone] off, take home = ihatid
+06 = {紹介|しょうかい}します = introduce = ipakilala
+07 = {案内|あんない}します = show around, guide = igala, gabayan
+08 = {説明|せつめい}します = explain = ipaliwanag
+09 = おじいさん = grandfather, old man = lolo
+10 = おじいちゃん = grandpa (warm) = lolo (malambing)
+11 = おばあさん = grandmother, old woman = lola
+12 = おばあちゃん = grandma (warm) = lola (malambing)
+13 = {準備|じゅんび} = preparation = paghahanda
+14 = {引|ひ}っ{越|こ}し = moving house = paglipat ng bahay
+15 = [お]{菓子|かし} = sweets, snacks = kendi, meryenda
+16 = ホームステイ = homestay = homestay
+17 = {全部|ぜんぶ} = all of it = lahat
+18 = {自分|じぶん}で = by yourself = sa sariling kayod

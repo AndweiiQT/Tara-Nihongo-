@@ -1,0 +1,21 @@
+01 = できます = can, be able to = kaya, marunong
+02 = {洗|あら}います = wash = maghugas
+03 = {弾|ひ}きます = play (piano, guitar) = tumugtog
+04 = {歌|うた}います = sing = kumanta
+05 = {集|あつ}めます = collect = mangolekta
+06 = {捨|す}てます = throw away = itapon
+07 = {換|か}えます = exchange = magpalit
+08 = {運転|うんてん}します = drive = magmaneho
+09 = {予約|よやく}します = reserve, book = magpareserba
+10 = ピアノ = piano = piyano
+11 = －メートル = … meters = … metro
+12 = {現金|げんきん} = cash = cash
+13 = {趣味|しゅみ} = hobby = libangan
+14 = {日記|にっき} = diary = talaarawan
+15 = [お]{祈|いの}り = prayer = dasal
+16 = {課長|かちょう} = section chief = hepe ng seksiyon
+17 = {部長|ぶちょう} = department head = hepe ng departamento
+18 = {社長|しゃちょう} = company president = presidente ng kompanya
+19 = {動物|どうぶつ} = animal = hayop
+20 = {馬|うま} = horse = kabayo
+21 = インターネット = the internet = internet

@@ -1,0 +1,57 @@
+go: Say how something looks, and say “I’ll go and be right back”.
+k: 降料理物暖
+r: {今|いま}にも{雨|あめ}が{降|ふ}りそうです。 -- It looks like it will rain any moment.
+r: この{料理|りょうり}は{辛|から}そうです。 -- This dish looks spicy.
+r: ちょっと{飲|の}み{物|もの}を{買|か}って{来|き}ます。 -- I will go and buy a drink.
+r: {今年|ことし}は{暖|あたた}かくなりそうです。 -- It looks like it will be warm this year.
+## V そうです ~ It’s about to happen
+i: You look at the dark sky and make a guess.
+b: {今|いま}にも=any moment / {雨|あめ}が{降|ふ}り=rain / そうです=looks like it will -> It looks like it will rain any moment.
+p: ます form without ます + そうです. You judge from what you see.
+p: {今|いま}にも, もうすぐ and これから often come along.
+f: “Mukhang uulan na.”
+e: シャツのボタンがとれ*そうです*。 -- Your shirt button is about to come off.
+e: もうすぐ{桜|さくら}が{咲|さ}き*そうです*。 -- The cherry trees look ready to bloom.
+e: これから{寒|さむ}くなり*そうです*。 -- It looks like it will get cold from now.
+q: {荷物|にもつ}が{棚|たな}から＿＿そうです。 // {落|お}ち / {落|お}ちる / {落|お}ちて // ます form + そうです.
+c: ガソリンが＿＿そうです。(about to run out) // なくなり / なくなる / なくなって // なくなります → なくなりそう.
+## adj そうです ~ It looks…
+i: You see a cake. You have not tasted it.
+b: この{料理|りょうり}は=this dish / {辛|から}=spicy / そうです=looks -> This dish looks spicy.
+p: Drop い or な, then add そうです. You have not checked it yet.
+t: Adjective / Looks
+t: おいしい / おいしそう
+t: {丈夫|じょうぶ}[な] / {丈夫|じょうぶ}そう
+t: いい / よさそう
+t: ない / なさそう
+x: この{花|はな}はきれいそうです。 >> この{花|はな}はきれいです。 ~ You can see that it is pretty, so do not guess.
+f: “Mukhang masarap!”
+e: このケーキは*おいしそうです*ね。 -- This cake looks tasty.
+e: {彼女|かのじょ}は{頭|あたま}が*よさそうです*。 -- She looks smart.
+e: この{机|つくえ}は*{丈夫|じょうぶ}そうです*。 -- This desk looks strong.
+q: あの{店|みせ}の{料理|りょうり}は＿＿そうですね。(tasty) // おいし / おいしい / おいしく // Drop い + そう.
+c: この{本|ほん}はおもしろ＿＿。まだ{読|よ}んでいませんが。 // そうです / いそうです / くそうです // Drop い + そうです.
+## うれしそう ~ Other people’s feelings
+i: You see your friend smiling. You cannot know their feelings for sure.
+b: {田中|たなか}さんは=Mr. Tanaka / うれしそうです=looks happy -> Mr. Tanaka looks happy.
+p: Say うれしいです only about yourself. For other people, add そう.
+p: Before a noun it becomes そうな. Before a verb, そうに.
+t: Place / Form
+t: before a noun / うれしそうな{顔|かお}
+t: before a verb / うれしそうに{話|はな}します
+e: {子|こ}どもたちは*{楽|たの}しそうに*{遊|あそ}んでいます。 -- The children are playing happily.
+e: {彼|かれ}は*{眠|ねむ}そうな*{顔|かお}をしています。 -- He has a sleepy face.
+e: {山田|やまだ}さん、*{忙|いそが}しそうです*ね。 -- Ms. Yamada, you look busy.
+q: {妹|いもうと}はプレゼントをもらって、＿＿です。 // うれしそう / うれしい / うれしく // Someone else’s feeling: そう.
+c: {彼女|かのじょ}は＿＿{歌|うた}を{歌|うた}っています。 // {楽|たの}しそうに / {楽|たの}しそうな / {楽|たの}しそうで // Before a verb: そうに.
+## V て {来|き}ます ~ Go and come back
+i: You leave for a moment and will return.
+b: ちょっと=just a moment / たばこを{買|か}って=buy cigarettes / {来|き}ます=and come back -> I will just go and buy cigarettes.
+p: It means you go, do it, and come back. In English we often say only “I’ll go and…”.
+p: {行|い}って{来|き}ます is what you say when you leave home.
+f: “Bibili lang ako sandali, babalik din.”
+e: スーパーで{牛乳|ぎゅうにゅう}を{買|か}っ*て{来|き}ます*。 -- I will go and get milk at the supermarket.
+e: だれか{来|き}たようですね。ちょっと{見|み}*て{来|き}ます*。 -- Someone seems to be here. I will go and look.
+e: {先|さき}に{郵便局|ゆうびんきょく}へ{行|い}っ*て{来|き}ます*。 -- I will go to the post office first and come back.
+q: ちょっと{電話|でんわ}を＿＿{来|き}ます。 // かけて / かけ / かける // て form + {来|き}ます.
+c: {飲|の}み{物|もの}がありませんね。{買|か}って＿＿。 // {来|き}ます / います / おきます // You will come back with it.

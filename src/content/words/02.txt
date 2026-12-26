@@ -1,0 +1,44 @@
+01 = これ = this one (near me) = ito
+02 = それ = that one (near you) = iyan
+03 = あれ = that one over there = iyon
+04 = この～ = this … (この本: this book) = itong …
+05 = その～ = that … near you = iyang …
+06 = あの～ = that … over there = iyong …
+07 = {本|ほん} = book = libro
+08 = {辞書|じしょ} = dictionary = diksiyonaryo
+09 = {雑誌|ざっし} = magazine = magasin
+10 = {新聞|しんぶん} = newspaper = dyaryo
+11 = ノート = notebook = kuwaderno
+12 = {手帳|てちょう} = pocket planner = maliit na planner
+13 = {名刺|めいし} = business card = calling card
+14 = カード = card = kard
+15 = {鉛筆|えんぴつ} = pencil = lapis
+16 = ボールペン = ballpoint pen = ballpen
+17 = シャープペンシル = mechanical pencil = mechanical pencil, de-pindot
+18 = かぎ = key = susi
+19 = {時計|とけい} = watch, clock = relo, orasan
+20 = {傘|かさ} = umbrella = payong
+21 = かばん = bag = bag
+22 = CD = CD = CD
+23 = テレビ = television = telebisyon, TV
+24 = ラジオ = radio = radyo
+25 = カメラ = camera = kamera
+26 = コンピューター = computer = computer
+27 = {車|くるま} = car = kotse
+28 = {机|つくえ} = desk = mesa sa pag-aaral
+29 = いす = chair = upuan
+30 = チョコレート = chocolate = tsokolate
+31 = コーヒー = coffee = kape
+32 = [お]{土産|みやげ} = souvenir, gift from a trip = pasalubong
+33 = {英語|えいご} = English language = Ingles
+34 = {日本語|にほんご} = Japanese language = wikang Hapon
+35 = ～{語|ご} = … language = wikang …
+36 = {何|なん} = what = ano
+37 = そう = so, that way = ganoon
+38 = あのう = um, excuse me (before asking) = ah, kasi…
+39 = えっ = What? (surprised) = Ha? Ano?
+40 = どうぞ。 = Here you go. Please. = Heto po. Sige po.
+41 = [どうも]ありがとう[ございます]。 = Thank you very much. = Maraming salamat po.
+42 = そうですか。 = I see. Is that so? = Ganoon ba?
+43 = {違|ちが}います。 = No, that is wrong. = Hindi po, mali.
+44 = あ = Oh! (you notice something) = Ay!

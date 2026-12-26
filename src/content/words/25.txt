@@ -1,0 +1,11 @@
+01 = {考|かんが}えます = think over, consider = pag-isipan
+02 = [{駅|えき}に～]{着|つ}きます = arrive [at the station] = dumating
+03 = [{年|とし}を～]{取|と}ります = grow old = tumanda
+04 = {足|た}ります = be enough = sumapat
+05 = {田舎|いなか} = countryside, hometown = probinsiya
+06 = チャンス = chance = pagkakataon
+07 = {億|おく} = hundred million = sandaang milyon
+08 = もし[～たら] = if … = kung …
+09 = {意味|いみ} = meaning = kahulugan
+10 = もしもし = Hello? (on the phone) = Hello? (sa telepono)
+17 = ベトナム = Vietnam = Vietnam

@@ -1,0 +1,25 @@
+01 = {渡|わた}します = hand over = iabot
+02 = {帰|かえ}って{来|き}ます = come back home = makauwi
+03 = [バスが～]{出|で}ます = [a bus] leaves = umalis (bus)
+04 = [{荷物|にもつ}が～]{届|とど}きます = [a parcel] is delivered = dumating ang padala
+05 = [{大学|だいがく}に～]{入学|にゅうがく}します = enter [a university] = pumasok bilang freshman
+06 = [{大学|だいがく}を～]{卒業|そつぎょう}します = graduate [from a university] = magtapos sa kolehiyo
+07 = {焼|や}きます = bake, grill = mag-ihaw, maghurno
+08 = [パンが～]{焼|や}けます = [bread] is baked = maluto (tinapay)
+09 = [{肉|にく}が～]{焼|や}けます = [meat] is grilled = maihaw
+10 = {留守|るす} = not at home = walang tao sa bahay
+11 = {宅配便|たくはいびん} = home delivery service = serbisyong paghahatid
+12 = {原因|げんいん} = cause = sanhi
+13 = こちら = my side, this end = sa panig ko po
+14 = ～の{所|ところ} = the place around … = sa may …
+15 = {半年|はんとし} = half a year = kalahating taon
+16 = ちょうど = just, exactly = eksakto
+17 = たった{今|いま} = just now = ngayon-ngayon lang
+18 = {今|いま}いいですか。 = Do you have a moment? = May oras po ba kayo?
+19 = ガスサービスセンター = gas service center = gas service center
+20 = ガスレンジ = gas stove = gas na kalan
+21 = {具合|ぐあい} = condition (health, machine) = lagay, kondisyon
+22 = {申|もう}し{訳|わけ}ありません。 = I’m very sorry. (formal) = Humihingi po ako ng paumanhin.
+23 = どちら{様|さま}でしょうか。 = Who is calling, please? = Sino po sila?
+24 = お{待|ま}たせしました。 = Sorry to keep you waiting. = Pasensiya na po sa paghihintay.
+25 = {向|む}かいます = head toward = patungo sa

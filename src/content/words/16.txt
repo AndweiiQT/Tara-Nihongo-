@@ -1,0 +1,43 @@
+01 = [{電車|でんしゃ}に～]{乗|の}ります = get on, ride [a train] = sumakay
+02 = [{電車|でんしゃ}を～]{降|お}ります = get off [a train] = bumaba
+03 = {乗|の}り{換|か}えます = transfer, change trains = lumipat ng sasakyan
+04 = [シャワーを～]{浴|あ}びます = take [a shower] = maligo
+05 = {入|い}れます = put in, insert = ipasok, ilagay sa loob
+06 = {出|だ}します = take out, hand in = ilabas, ipasa
+07 = [お{金|かね}を～]{下|お}ろします = withdraw [money] = mag-withdraw
+08 = [{大学|だいがく}に～]{入|はい}ります = enter [university] = pumasok sa unibersidad
+09 = [{大学|だいがく}を～]{出|で}ます = graduate from [university] = magtapos
+10 = {押|お}します = push, press = pindutin, itulak
+11 = {飲|の}みます = drink alcohol = uminom ng alak
+12 = {始|はじ}めます = start, begin = simulan
+13 = {見学|けんがく}します = visit to learn, tour = bumisita para matuto
+14 = {電話|でんわ}します = phone = tumawag sa telepono
+15 = {若|わか}い = young = bata pa
+16 = {長|なが}い = long = mahaba
+17 = {短|みじか}い = short (length) = maikli
+18 = {明|あか}るい = bright = maliwanag
+19 = {暗|くら}い = dark = madilim
+20 = {体|からだ} = body = katawan
+21 = {頭|あたま} = head = ulo
+22 = {髪|かみ} = hair = buhok
+23 = {顔|かお} = face = mukha
+24 = {目|め} = eye = mata
+25 = {耳|みみ} = ear = tainga
+26 = {鼻|はな} = nose = ilong
+27 = {口|くち} = mouth = bibig
+28 = {歯|は} = tooth = ngipin
+29 = おなか = stomach = tiyan
+30 = {足|あし} = leg, foot = binti, paa
+31 = {背|せ} = height (of a person) = tangkad
+32 = サービス = service = serbisyo
+33 = ジョギング = jogging = jogging
+34 = シャワー = shower = shower
+35 = {緑|みどり} = green, greenery = berde, mga halaman
+36 = [お]{寺|てら} = Buddhist temple = templong Budista
+37 = {神社|じんじゃ} = Shinto shrine = dambanang Shinto
+38 = －{番|ばん} = number … = numero …
+39 = どうやって = how, by what way = paano, sa anong paraan
+40 = どの～ = which … (of three or more) = aling …
+41 = どれ = which one (of three or more) = alin
+42 = すごいですね。 = That’s amazing! = Ang galing naman!
+43 = [いいえ、]まだまだです。 = I still have a lot to learn. = Marami pa po akong dapat matutunan.

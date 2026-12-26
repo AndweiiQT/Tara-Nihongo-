@@ -1,0 +1,42 @@
+01 = [{質問|しつもん}に～]{答|こた}えます = answer [a question] = sumagot
+02 = [ビルが～]{倒|たお}れます = [a building] falls down = gumuho, matumba
+03 = [{道|みち}を～]{通|とお}ります = pass [along a road] = dumaan
+04 = {死|し}にます = die = mamatay
+05 = びっくりします = be surprised = magulat
+06 = がっかりします = be disappointed = manlumo, madismaya
+07 = {安心|あんしん}します = be relieved = mapanatag
+08 = けんかします = quarrel, fight = mag-away
+09 = {離婚|りこん}します = get divorced = makipagdiborsiyo
+10 = {太|ふと}ります = gain weight = tumaba
+11 = やせます = lose weight = pumayat
+12 = {複雑|ふくざつ}[な] = complicated = masalimuot
+13 = {邪魔|じゃま}[な] = in the way = nakaharang, istorbo
+14 = {硬|かた}い = hard = matigas
+15 = {軟|やわ}らかい = soft = malambot
+16 = {汚|きたな}い = dirty = marumi
+17 = うれしい = glad, happy = natutuwa
+18 = {悲|かな}しい = sad = malungkot
+19 = {恥|は}ずかしい = embarrassed = nahihiya
+20 = {首相|しゅしょう} = prime minister = punong ministro
+21 = {地震|じしん} = earthquake = lindol
+22 = {津波|つなみ} = tsunami = tsunami
+23 = {台風|たいふう} = typhoon = bagyo
+24 = かみなり = thunder, lightning = kulog, kidlat
+25 = {火事|かじ} = fire (disaster) = sunog
+26 = {事故|じこ} = accident = aksidente
+27 = ハイキング = hiking = hiking
+28 = [お]{見合|みあ}い = arranged marriage meeting = pagkikitang isinaayos para sa kasal
+29 = {操作|そうさ} = operation (of a machine) = pagpapatakbo ng makina
+30 = {会場|かいじょう} = venue = lugar na pagdarausan
+31 = ～{代|だい} = … fee, … fare = bayad sa …
+32 = ～{屋|や} = … seller (baker, florist) = nagtitinda ng …
+33 = フロント = front desk = front desk
+34 = －{号室|ごうしつ} = room number … = kuwarto bilang …
+35 = タオル = towel = tuwalya
+36 = せっけん = soap = sabon
+37 = {大勢|おおぜい} = many people = maraming tao
+38 = お{疲|つか}れさまでした。 = Good work today. = Salamat po sa pagod.
+39 = {伺|うかが}います。 = I will visit you. (humble) = Pupunta po ako riyan.
+40 = {途中|とちゅう}で = on the way = habang nasa daan
+41 = トラック = truck = trak
+42 = ぶつかります = crash, bump into = bumangga

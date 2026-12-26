@@ -1,0 +1,49 @@
+01 = {食|た}べます = eat = kumain
+02 = {飲|の}みます = drink = uminom
+03 = [たばこを～]{吸|す}います = smoke [a cigarette] = manigarilyo
+04 = {見|み}ます = see, watch = tumingin, manood
+05 = {聞|き}きます = listen, hear = makinig
+06 = {読|よ}みます = read = magbasa
+07 = {書|か}きます = write, draw = magsulat
+08 = {買|か}います = buy = bumili
+09 = [{写真|しゃしん}を～]{撮|と}ります = take [a photo] = kumuha ng litrato
+10 = します = do = gumawa
+11 = [{友達|ともだち}に～]{会|あ}います = meet [a friend] = makipagkita
+12 = ご{飯|はん} = meal, cooked rice = kanin, pagkain
+13 = {朝|あさ}ご{飯|はん} = breakfast = almusal
+14 = {昼|ひる}ご{飯|はん} = lunch = tanghalian
+15 = {晩|ばん}ご{飯|はん} = dinner = hapunan
+16 = パン = bread = tinapay
+17 = {卵|たまご} = egg = itlog
+18 = {肉|にく} = meat = karne
+19 = {魚|さかな} = fish = isda
+20 = {野菜|やさい} = vegetables = gulay
+21 = {果物|くだもの} = fruit = prutas
+22 = {水|みず} = water = tubig
+23 = お{茶|ちゃ} = tea, green tea = tsaa
+24 = {紅茶|こうちゃ} = black tea = itim na tsaa
+25 = {牛乳|ぎゅうにゅう} = milk = gatas
+26 = ジュース = juice = juice
+27 = ビール = beer = serbesa
+28 = [お]{酒|さけ} = alcohol, rice wine = alak
+29 = たばこ = cigarette, tobacco = sigarilyo
+30 = {手紙|てがみ} = letter (mail) = sulat
+31 = レポート = report = ulat, report
+32 = {写真|しゃしん} = photograph = litrato
+33 = ビデオ = video = video
+34 = {店|みせ} = shop = tindahan
+35 = {庭|にわ} = garden, yard = hardin
+36 = {宿題|しゅくだい} = homework = takdang-aralin
+37 = テニス = tennis = tennis
+38 = サッカー = soccer = soccer
+39 = [お]{花見|はなみ} = cherry blossom viewing = panonood ng sakura
+40 = {何|なに} = what = ano
+41 = {一緒|いっしょ}に = together = sabay, magkasama
+42 = ちょっと = a little, a moment = sandali, kaunti
+43 = いつも = always, usually = palagi
+44 = {時々|ときどき} = sometimes = minsan
+45 = それから = after that, and then = pagkatapos noon
+46 = ええ = yes (softer than はい) = oo
+47 = いいですね。 = That sounds good. = Maganda ’yan. Tara!
+48 = わかりました。 = I understand. All right. = Sige po, naintindihan ko.
+51 = メキシコ = Mexico = Mexico

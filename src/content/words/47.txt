@@ -1,0 +1,29 @@
+01 = [{風|かぜ}が～]{吹|ふ}きます = [the wind] blows = humihip
+02 = [ごみが～]{燃|も}えます = [garbage] burns = masunog, magliyab
+03 = {亡|な}くなります = pass away = pumanaw
+04 = [{人|ひと}が～]{集|あつ}まります = [people] gather = magtipon
+05 = [{人|ひと}が～]{別|わか}れます = [people] part, separate = maghiwalay
+06 = [{音|おと}／{声|こえ}が～]します = hear [a sound, a voice] = may marinig
+07 = [{味|あじ}が～]します = have [a taste] = may lasa
+08 = [においが～]します = have [a smell] = may amoy
+09 = {厳|きび}しい = strict = istrikto
+10 = ひどい = terrible = malubha, grabe
+11 = {怖|こわ}い = scary = nakakatakot
+12 = {実験|じっけん} = experiment = eksperimento
+13 = データ = data = datos
+14 = {人口|じんこう} = population = populasyon
+15 = におい = smell = amoy
+16 = {科学|かがく} = science = agham
+17 = {医学|いがく} = medical science = medisina (pag-aaral)
+18 = {文学|ぶんがく} = literature = panitikan
+19 = パトカー = police car = patrol car
+20 = {救急車|きゅうきゅうしゃ} = ambulance = ambulansiya
+21 = {賛成|さんせい} = agreement = pagsang-ayon
+22 = {反対|はんたい} = opposition = pagtutol
+23 = {大統領|だいとうりょう} = president (of a country) = pangulo
+24 = ～によると = according to … = ayon sa …
+25 = {婚約|こんやく}します = get engaged = maging engaged
+26 = どうも = it seems that… = mukhang…
+27 = {恋人|こいびと} = boyfriend or girlfriend = kasintahan
+28 = {相手|あいて} = the other person, partner = ang kausap, kapareha
+29 = {知|し}り{合|あ}います = get to know each other = magkakilala

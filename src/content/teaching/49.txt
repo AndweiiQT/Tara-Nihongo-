@@ -1,0 +1,70 @@
+go: Speak with respect about what other people do.
+k: 帰茶明社長先
+r: {社長|しゃちょう}はもう{帰|かえ}られました。 -- The president has already gone home.
+r: {先生|せんせい}はお{茶|ちゃ}をお{飲|の}みになりますか。 -- Would you like some tea, Professor?
+r: どうぞこちらにお{座|すわ}りください。 -- Please sit here.
+r: {部長|ぶちょう}は{明日|あした}{大阪|おおさか}へいらっしゃいます。 -- The manager will go to Osaka tomorrow.
+## {尊敬語|そんけいご} ~ Lift the other person up
+i: You talk about a customer, a teacher or your boss.
+b: {先生|せんせい}は=the teacher / もう=already / {帰|かえ}られました=went home (respectful) -> The teacher has already gone home.
+p: Respectful words are for what the other person does. Never use them for yourself or your family.
+t: Way / Example
+t: られます / {帰|かえ}られます
+t: お～になります / お{帰|かえ}りになります
+t: special word / いらっしゃいます
+x: わたしは{社長|しゃちょう}にお{会|あ}いになりました。 >> わたしは{社長|しゃちょう}にお{会|あ}いしました。 ~ You cannot lift yourself up.
+f: Parang “po”, pero nasa pandiwa ang galang.
+e: {社長|しゃちょう}はあした{出張|しゅっちょう}*されます*。 -- The president goes on a business trip tomorrow.
+e: {先生|せんせい}は{何時|なんじ}に*いらっしゃいます*か。 -- What time will the teacher come?
+q: ＿＿はもう{帰|かえ}られました。 // {部長|ぶちょう} / わたし / わたしの{弟|おとうと} // Respect is for the other person.
+c: {先生|せんせい}は{毎朝|まいあさ}{新聞|しんぶん}を＿＿。(respect) // お{読|よ}みになります / お{読|よ}みします / {読|よ}ませます // お～になります lifts the teacher up.
+## V-(ら)れます ({尊敬|そんけい}) ~ The easy way
+i: You want to be respectful in a simple way at work.
+b: {部長|ぶちょう}は=the manager / {何時|なんじ}に=what time / {来|こ}られますか=will you come -> What time will you come, sir?
+p: The form is the same as the passive. The meaning is clear from the sentence.
+t: ます form / Respectful
+t: {書|か}きます / {書|か}かれます
+t: {来|き}ます / {来|こ}られます
+t: します / されます
+e: {部長|ぶちょう}はもう{帰|かえ}ら*れました*。 -- The manager has already gone home.
+e: ゴルフを*されますか*。 -- Do you play golf?
+e: {課長|かちょう}、この{本|ほん}を{読|よ}ま*れました*か。 -- Have you read this book, sir?
+q: {社長|しゃちょう}はお{酒|さけ}を＿＿か。(respect) // やめられました / やめさせました / やめてやりました // Group 2: やめます → やめられます.
+c: {先生|せんせい}は{何時|なんじ}に{起|お}き＿＿か。 // られます / させます / れます // Group 2 takes られます.
+## お V に なります ~ More polite
+i: You speak to an important guest.
+b: {社長|しゃちょう}は=the president / もう=already / お{帰|かえ}りになりました=has gone home -> The president has already gone home.
+p: お + ます form + になります. It is more respectful than られます.
+p: It does not work with short verbs such as {見|み}ます and {寝|ね}ます, or with Group 3 verbs. Use the special words.
+e: この{本|ほん}は{先生|せんせい}が*お{書|か}きになりました*。 -- The teacher wrote this book.
+e: {何時|なんじ}に*お{出|で}かけになります*か。 -- What time will you go out?
+e: {駅|えき}で{少|すこ}し*お{待|ま}ちになりました*か。 -- Did you wait a little at the station?
+q: {先生|せんせい}はもう＿＿になりました。 // お{帰|かえ}り / お{帰|かえ}る / お{帰|かえ}って // お + ます form + になります.
+c: {何|なに}を＿＿になりますか。(drink) // お{飲|の}み / お{飲|の}む / お{飲|の}んで // お + ます form + になります.
+## {特別|とくべつ}な {尊敬語|そんけいご} ~ Special respectful verbs
+i: Some common verbs change completely.
+b: {何|なに}を=what / {召|め}し{上|あ}がりますか=will you eat or drink -> What would you like to eat?
+p: Learn these as words. They are used every day in shops and offices.
+t: Normal / Respectful
+t: {行|い}きます, {来|き}ます, います / いらっしゃいます
+t: {食|た}べます, {飲|の}みます / {召|め}し{上|あ}がります
+t: {言|い}います / おっしゃいます
+t: します / なさいます
+t: {見|み}ます / ご{覧|らん}になります
+t: {知|し}っています / ご{存|ぞん}じです
+t: くれます / くださいます
+e: コーヒーを*{召|め}し{上|あ}がります*か。 -- Would you like some coffee?
+e: この{映画|えいが}を*ご{覧|らん}になりました*か。 -- Have you seen this film?
+e: {先生|せんせい}が*おっしゃいました*。 -- The teacher said so.
+q: {社長|しゃちょう}は{今|いま}、{会議室|かいぎしつ}に＿＿。 // いらっしゃいます / おっしゃいます / {召|め}し{上|あ}がります // います → いらっしゃいます.
+c: {山田|やまだ}{先生|せんせい}を＿＿か。(Do you know?) // ご{存|ぞん}じです / ご{覧|らん}になります / なさいます // {知|し}っています → ご{存|ぞん}じです.
+## お V ください ~ Please, politely
+i: You hear it in stations, shops and offices.
+b: こちらに=here / お{名前|なまえ}を=your name / お{書|か}きください=please write -> Please write your name here.
+p: お + ます form + ください. With Group 3 verbs, ご + noun + ください: ご{連絡|れんらく}ください.
+p: Special words: ご{覧|らん}ください (please look), {召|め}し{上|あ}がってください (please eat).
+e: どうぞこちらに*お{掛|か}けください*。 -- Please have a seat here.
+e: {少々|しょうしょう}*お{待|ま}ちください*。 -- Please wait a moment.
+e: あちらの{入口|いりぐち}から*お{入|はい}りください*。 -- Please enter from that entrance.
+q: {次|つぎ}の{駅|えき}で＿＿ください。 // お{乗|の}り{換|か}え / お{乗|の}り{換|か}える / お{乗|の}り{換|か}えて // お + ます form + ください.
+c: どうぞ、この{資料|しりょう}を＿＿ください。(please look at) // ご{覧|らん} / お{見|み} / お{見|み}え // {見|み}ます uses the special word ご{覧|らん}ください.

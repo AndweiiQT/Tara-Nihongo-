@@ -1,0 +1,49 @@
+01 = ハンサム[な] = handsome = guwapo
+02 = きれい[な] = beautiful, clean = maganda, malinis
+03 = {静|しず}か[な] = quiet = tahimik
+04 = にぎやか[な] = lively, busy (a place) = masigla, maraming tao
+05 = {有名|ゆうめい}[な] = famous = sikat
+06 = {親切|しんせつ}[な] = kind = mabait
+07 = {元気|げんき}[な] = healthy, full of energy = malusog, masigla
+08 = {暇|ひま}[な] = free, not busy = walang ginagawa
+09 = {便利|べんり}[な] = convenient = maginhawa
+10 = すてき[な] = lovely, wonderful = napakaganda
+11 = {大|おお}きい = big = malaki
+12 = {小|ちい}さい = small = maliit
+13 = {新|あたら}しい = new = bago
+14 = {古|ふる}い = old (things) = luma
+15 = いい（よい） = good = mabuti, maganda
+16 = {悪|わる}い = bad = masama
+17 = {暑|あつ}い、{熱|あつ}い = hot = mainit
+18 = {寒|さむ}い = cold (weather) = maginaw
+19 = {冷|つめ}たい = cold (to touch) = malamig hawakan
+20 = {難|むずか}しい = difficult = mahirap
+21 = {易|やさ}しい = easy = madali
+22 = {高|たか}い = expensive, high, tall = mahal, mataas
+23 = {安|やす}い = cheap = mura
+24 = {低|ひく}い = low = mababa
+25 = おもしろい = interesting, fun = nakakaaliw
+26 = おいしい = delicious = masarap
+27 = {忙|いそが}しい = busy = abala
+28 = {楽|たの}しい = enjoyable = masaya
+29 = {白|しろ}い = white = puti
+30 = {黒|くろ}い = black = itim
+31 = {赤|あか}い = red = pula
+32 = {青|あお}い = blue = asul
+33 = {桜|さくら} = cherry blossom = sakura
+34 = {山|やま} = mountain = bundok
+35 = {町|まち} = town = bayan
+36 = {食|た}べ{物|もの} = food = pagkain
+37 = {所|ところ} = place = lugar
+38 = {寮|りょう} = dormitory = dormitoryo
+39 = レストラン = restaurant = restawran
+40 = {生活|せいかつ} = daily life = buhay, pamumuhay
+41 = [お]{仕事|しごと} = work, job = trabaho
+42 = どう = how = kumusta, paano
+43 = どんな～ = what kind of … = anong klaseng …
+44 = とても = very = napaka-
+45 = あまり = not very (with a negative) = hindi gaano
+46 = そして = and, also (joins sentences) = at saka
+47 = ～が、～ = …, but … = …, pero …
+48 = お{元気|げんき}ですか。 = How are you? = Kumusta po kayo?
+49 = そうですね。 = Hmm, let me think. = Hmm, teka…

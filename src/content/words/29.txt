@@ -1,0 +1,40 @@
+01 = [ドアが～]{開|あ}きます = [a door] opens = bumukas
+02 = [ドアが～]{閉|し}まります = [a door] closes = sumara
+03 = [{電気|でんき}が～]つきます = [a light] comes on = umilaw
+04 = [{電気|でんき}が～]{消|き}えます = [a light] goes off = namatay ang ilaw
+05 = [いすが～]{壊|こわ}れます = [a chair] breaks = masira
+06 = [コップが～]{割|わ}れます = [a glass] breaks, cracks = mabasag
+07 = [{木|き}が～]{折|お}れます = [a tree] snaps = mabali
+08 = [{紙|かみ}が～]{破|やぶ}れます = [paper] tears = mapunit
+09 = [{服|ふく}が～]{汚|よご}れます = [clothes] get dirty = marumihan
+10 = [ポケットが～]{付|つ}きます = [a pocket] is attached = may nakakabit
+11 = [ボタンが～]{外|はず}れます = [a button] comes undone = matanggal, matastas
+12 = [{車|くるま}が～]{止|と}まります = [a car] stops = huminto
+13 = まちがえます = make a mistake = magkamali
+14 = {落|お}とします = drop, lose = mahulog, mawala
+15 = [かぎが～]{掛|か}かります = [a door] is locked = naka-lock
+16 = ふきます = wipe = punasan
+17 = {取|と}り{替|か}えます = replace, change = palitan
+18 = {片付|かたづ}けます = tidy up, put away = magligpit
+19 = [お]{皿|さら} = plate, dish = plato
+20 = [お]ちゃわん = rice bowl = mangkok ng kanin
+21 = コップ = glass, cup = baso
+22 = ガラス = glass (material) = salamin (materyal)
+23 = {袋|ふくろ} = bag (paper, plastic) = supot
+24 = {書類|しょるい} = documents = papeles
+25 = {枝|えだ} = branch, twig = sanga
+26 = {駅員|えきいん} = station staff = kawani ng istasyon
+27 = {交番|こうばん} = police box = presinto sa kanto
+28 = スピーチ = speech = talumpati
+29 = {返事|へんじ} = reply = sagot, tugon
+30 = お{先|さき}にどうぞ。 = After you. Please go first. = Mauna na po kayo.
+32 = {今|いま}の{電車|でんしゃ} = the train that just left = kaaalis na tren
+33 = {忘|わす}れ{物|もの} = lost property = naiwang gamit
+34 = このくらい = about this much = ganito kalaki
+35 = ～{側|がわ} = … side = panig ng …
+36 = ポケット = pocket = bulsa
+37 = ～{辺|へん} = around … = bandang …
+38 = {覚|おぼ}えていません。 = I don’t remember. = Hindi ko po maalala.
+39 = {網棚|あみだな} = luggage rack = patungan ng bagahe
+40 = {確|たし}か = if I remember right = kung tama ang alaala ko
+41 = [ああ、]よかった。 = Oh good! What a relief. = Hay, buti naman!

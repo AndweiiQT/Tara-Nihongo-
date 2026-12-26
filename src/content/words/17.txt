@@ -1,0 +1,31 @@
+01 = {覚|おぼ}えます = memorize = isaulo, tandaan
+02 = {忘|わす}れます = forget = makalimutan
+03 = なくします = lose (a thing) = mawala
+04 = {払|はら}います = pay = magbayad
+05 = {返|かえ}します = give back, return = isauli
+06 = {出|で}かけます = go out = umalis ng bahay
+07 = {脱|ぬ}ぎます = take off (clothes, shoes) = hubarin
+08 = {持|も}って{行|い}きます = take (a thing) along = dalhin doon
+09 = {持|も}って{来|き}ます = bring (a thing) = dalhin dito
+10 = {心配|しんぱい}します = worry = mag-alala
+11 = {残業|ざんぎょう}します = work overtime = mag-overtime
+12 = {出張|しゅっちょう}します = go on a business trip = bumiyahe para sa trabaho
+13 = [{薬|くすり}を～]{飲|の}みます = take [medicine] = uminom ng gamot
+14 = [お{風呂|ふろ}に～]{入|はい}ります = take [a bath] = maligo sa bathtub
+15 = {大切|たいせつ}[な] = important, precious = mahalaga
+16 = {大丈夫|だいじょうぶ}[な] = all right = ayos lang
+17 = {危|あぶ}ない = dangerous = delikado
+18 = {禁煙|きんえん} = no smoking = bawal manigarilyo
+19 = [{健康|けんこう}]{保険証|ほけんしょう} = health insurance card = kard ng health insurance
+20 = {熱|ねつ} = fever = lagnat
+21 = {病気|びょうき} = illness = sakit
+22 = {薬|くすり} = medicine = gamot
+23 = [お]{風呂|ふろ} = bath = paliguan
+24 = {上着|うわぎ} = jacket, outer clothes = dyaket
+25 = {下着|したぎ} = underwear = damit-panloob
+26 = {２、３日|にさんにち} = two or three days = dalawa o tatlong araw
+27 = ２、３～ = two or three … = dalawa o tatlong …
+28 = ～までに = by … (deadline) = bago mag-…, hanggang …
+29 = ですから = so, therefore = kaya
+33 = かぜ = a cold, flu = sipon
+34 = それから = and also, furthermore = at saka pa

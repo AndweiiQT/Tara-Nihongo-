@@ -1,0 +1,43 @@
+01 = あります = there is (things) = may, mayroon (bagay)
+02 = います = there is (people, animals) = may, naroon (tao, hayop)
+03 = いろいろ[な] = various = iba’t iba
+04 = {男|おとこ}の{人|ひと} = man = lalaki
+05 = {女|おんな}の{人|ひと} = woman = babae
+06 = {男|おとこ}の{子|こ} = boy = batang lalaki
+07 = {女|おんな}の{子|こ} = girl = batang babae
+08 = {犬|いぬ} = dog = aso
+09 = {猫|ねこ} = cat = pusa
+10 = パンダ = panda = panda
+11 = {象|ぞう} = elephant = elepante
+12 = {木|き} = tree, wood = puno, kahoy
+13 = {物|もの} = thing = bagay
+14 = {電池|でんち} = battery = baterya
+15 = {箱|はこ} = box = kahon
+16 = スイッチ = switch = switch
+17 = {冷蔵庫|れいぞうこ} = refrigerator = ref
+18 = テーブル = table = mesa
+19 = ベッド = bed = kama
+20 = {棚|たな} = shelf = istante
+21 = ドア = door = pinto
+22 = {窓|まど} = window = bintana
+23 = ポスト = mailbox = buson
+24 = ビル = building (tall, modern) = gusali
+25 = ATM = ATM = ATM
+26 = コンビニ = convenience store = convenience store
+27 = {公園|こうえん} = park = parke
+28 = {喫茶店|きっさてん} = coffee shop = kapihan
+29 = ～{屋|や} = … shop (本屋: bookstore) = tindahan ng …
+30 = {乗|の}り{場|ば} = taxi stand, platform = sakayan
+31 = {県|けん} = prefecture = probinsiya
+32 = {上|うえ} = on, above = sa ibabaw, itaas
+33 = {下|した} = under, below = sa ilalim
+34 = {前|まえ} = front, before = sa harap
+35 = うしろ = behind, back = sa likod
+36 = {右|みぎ} = right side = kanan
+37 = {左|ひだり} = left side = kaliwa
+38 = {中|なか} = inside = sa loob
+39 = {外|そと} = outside = sa labas
+40 = {隣|となり} = next to = katabi
+41 = {近|ちか}く = nearby = malapit dito
+42 = {間|あいだ} = between = sa pagitan
+43 = ～や～[など] = …, … and so on = …, … at iba pa

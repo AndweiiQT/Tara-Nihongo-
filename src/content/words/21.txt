@@ -1,0 +1,36 @@
+01 = {思|おも}います = think (an opinion) = isipin, sa palagay
+02 = {言|い}います = say = sabihin
+03 = {勝|か}ちます = win = manalo
+04 = {負|ま}けます = lose (a game) = matalo
+05 = [お{祭|まつ}りが～]あります = [a festival] is held = ganapin
+06 = {役|やく}に{立|た}ちます = be useful = makatulong
+07 = {動|うご}きます = move, work (machines) = gumalaw, umandar
+08 = [{会社|かいしゃ}を～]やめます = quit [a company] = magbitiw, tumigil
+09 = {気|き}をつけます = be careful = mag-ingat
+10 = {留学|りゅうがく}します = study abroad = mag-aral sa ibang bansa
+11 = むだ[な] = wasteful, no use = sayang, walang saysay
+12 = {不便|ふべん}[な] = inconvenient = abala, hindi maginhawa
+13 = すごい = amazing, terrible = grabe, ang galing
+14 = ほんとう = true = totoo
+15 = うそ = lie = kasinungalingan
+16 = {自動車|じどうしゃ} = automobile = sasakyan
+17 = {交通|こうつう} = traffic, transport = trapiko, transportasyon
+18 = {物価|ぶっか} = cost of living, prices = presyo ng bilihin
+19 = {放送|ほうそう} = broadcast, announcement = brodkast, anunsiyo
+20 = ニュース = news = balita
+21 = アニメ = anime = anime
+22 = マンガ = manga, comics = komiks
+23 = デザイン = design = disenyo
+24 = {夢|ゆめ} = dream = pangarap, panaginip
+25 = {天才|てんさい} = genius = henyo
+26 = {試合|しあい} = game, match = laban, laro
+27 = {意見|いけん} = opinion = opinyon
+28 = {話|はなし} = story, talk = kuwento, usapan
+29 = {地球|ちきゅう} = the Earth = daigdig
+30 = {月|つき} = the moon = buwan (sa langit)
+31 = {最近|さいきん} = recently = kamakailan, nitong huli
+32 = たぶん = probably = siguro
+33 = きっと = surely = tiyak
+34 = ほんとうに = really = talaga
+35 = そんなに = not so much (with a negative) = hindi ganoon ka-
+36 = ～について = about … (a topic) = tungkol sa …

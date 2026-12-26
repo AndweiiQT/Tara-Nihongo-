@@ -1,0 +1,29 @@
+01 = {飼|か}います = keep (a pet) = mag-alaga ng hayop
+02 = [{道|みち}を～]{走|はし}ります = run, drive [along a road] = tumakbo
+03 = [{山|やま}が～]{見|み}えます = [a mountain] can be seen = natatanaw
+04 = [{音|おと}が～]{聞|き}こえます = [a sound] can be heard = naririnig
+05 = [{道|みち}が～]できます = [a road] is built, completed = maitayo, mayari
+06 = [{教室|きょうしつ}を～]{開|ひら}きます = open, hold [a class] = magbukas ng klase
+07 = {心配|しんぱい}[な] = worried = nag-aalala
+08 = ペット = pet = alagang hayop
+09 = {鳥|とり} = bird = ibon
+10 = {声|こえ} = voice = boses
+11 = {波|なみ} = wave = alon
+12 = {花火|はなび} = fireworks = paputok sa langit
+13 = {道具|どうぐ} = tool = kasangkapan, gamit
+14 = クリーニング = dry cleaning = palabahan
+15 = {家|いえ} = house = bahay
+16 = マンション = condominium = condo
+17 = キッチン = kitchen (loanword) = kusina
+18 = ～{教室|きょうしつ} = … class (cooking, piano) = klase sa …
+19 = パーティールーム = party room = silid para sa party
+20 = {方|かた} = person (respectful) = tao (magalang)
+21 = ～{後|ご} = … later, after … = makalipas ang …
+22 = ～しか = only … (with a negative) = … lang (may negatibo)
+23 = ほかの = other = iba pang
+24 = はっきり = clearly = malinaw
+25 = {家具|かぐ} = furniture = muwebles
+26 = {本棚|ほんだな} = bookshelf = istante ng libro
+27 = いつか = someday = balang araw
+28 = {建|た}てます = build = magtayo
+29 = すばらしい = wonderful = kahanga-hanga

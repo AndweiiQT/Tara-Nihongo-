@@ -1,7 +1,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import type { Kanji, Lesson, Question } from '../src/lib/types'
-import { kanji, kanjiSets, lessonByNumber, teaching } from '../src/content'
+import { kanji, kanjiSets, lessonByNumber, teaching, wordLists } from '../src/content'
 import { kanjiOptions, written } from '../src/lib/kanjiQuiz'
 import { plain, reading, reading as kana } from '../src/lib/ruby'
 import { quizOptions } from '../src/lib/quiz'
@@ -42,4 +42,13 @@ describe.each(teaching.map(t => [t.number, t] as const))('teaching of lesson %i'
   it('has furigana on every kanji in Japanese sentences', () => { for (const text of [...t.topics.flatMap(x => x.examples), ...t.reads].map(e => e.text)) expect(text.replace(/\{.+?\|.+?\}/g, ''), text).not.toMatch(/[\u3400-\u9fff]/) })
   it('gives kanji that are in the notebook, and uses them in the sentences', () => { expect(t.kanji.length).toBeGreaterThan(0); for (const c of t.kanji) { expect(kanji.some(k => k.char === c), c).toBe(true); expect(t.reads.some(r => r.text.replace(/\|.+?\}/g, '').includes(c)), c).toBe(true) } expect(t.reads.length).toBeGreaterThanOrEqual(3) })
 })
-it('teaches lessons 1 to 26', () => expect(teaching.map(t => t.number)).toEqual(Array.from({ length: 26 }, (_, i) => i + 1)))
+it('teaches lessons 1 to 50', () => expect(teaching.map(t => t.number)).toEqual(Array.from({ length: 50 }, (_, i) => i + 1)))
+
+describe('words of lessons 1 to 50', () => {
+  const all = wordLists.flatMap(l => l.vocabulary)
+  it('has every lesson, unique ids, a meaning, a voice and furigana on every kanji', () => {
+    expect(wordLists.map(l => l.number)).toEqual(Array.from({ length: 50 }, (_, i) => i + 1)); expect(new Set(all.map(w => w.id)).size).toBe(all.length); expect(all.length).toBe(1733)
+    for (const w of all) { expect(w.english && w.taglish && w.audio, w.id).toBeTruthy(); expect(w.text.replace(/\{.+?\|.+?\}/g, ''), w.id).not.toMatch(/[\u3400-\u9fff]/); if (w.audio!.includes('#')) { const [a, b] = w.audio!.split('#')[1].split('-').map(Number); expect(b - a, w.id).toBeGreaterThan(1500) } }
+  })
+  it('always has four different choices for every word', () => { for (const l of wordLists) for (const w of l.vocabulary) for (const s of ['a', 'b']) { const o = quizOptions(w, l.vocabulary, s + w.id); expect(o, w.id).toHaveLength(4); expect(o).toContain(w); expect(new Set(o.map(x => x.english)).size, w.id).toBe(4); expect(new Set(o.map(x => x.text)).size, w.id).toBe(4) } })
+})

@@ -1,0 +1,23 @@
+01 = [{先生|せんせい}に～]{聞|き}きます = ask [the teacher] = magtanong
+02 = {回|まわ}します = turn (a knob) = pihitin
+03 = {引|ひ}きます = pull = hilahin
+04 = {変|か}えます = change (something) = baguhin
+05 = [ドアに～]{触|さわ}ります = touch [a door] = hawakan, hipuin
+06 = [お{釣|つ}りが～]{出|で}ます = [change] comes out = lumabas ang sukli
+07 = [{道|みち}を～]{歩|ある}きます = walk [along a road] = maglakad
+08 = [{橋|はし}を～]{渡|わた}ります = cross [a bridge] = tumawid
+09 = [{右|みぎ}へ～]{曲|ま}がります = turn [to the right] = lumiko
+10 = {寂|さび}しい = lonely = malungkot, nangungulila
+11 = [お]{湯|ゆ} = hot water = mainit na tubig
+12 = {音|おと} = sound = tunog
+13 = サイズ = size = sukat
+14 = {故障|こしょう} = breakdown = sira
+15 = {道|みち} = road, way = daan
+16 = {交差点|こうさてん} = intersection = sangandaan
+17 = {信号|しんごう} = traffic light = ilaw-trapiko
+18 = {角|かど} = corner = kanto
+19 = {橋|はし} = bridge = tulay
+20 = {駐車場|ちゅうしゃじょう} = parking lot = paradahan
+21 = {建物|たてもの} = building = gusali
+22 = {何回|なんかい}も = many times = maraming beses
+23 = －{目|め} = the …th (二つ目: the second) = ika-…

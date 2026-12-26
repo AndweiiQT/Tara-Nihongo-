@@ -1,0 +1,64 @@
+go: Say how things were prepared, get things ready, and leave things as they are.
+k: 屋地図旅切事台所
+r: {部屋|へや}に{地図|ちず}がはってあります。 -- A map is on the wall of the room.
+r: {旅行|りょこう}の{前|まえ}に{切符|きっぷ}を{買|か}っておきます。 -- I buy the ticket before the trip.
+r: {机|つくえ}の{上|うえ}に{花|はな}が{飾|かざ}ってあります。 -- Flowers are on display on the desk.
+r: {食事|しょくじ}の{後|あと}で{台所|だいどころ}を{片付|かたづ}けておきます。 -- I tidy the kitchen after the meal.
+## V てあります ~ Someone did it on purpose
+i: You see a poster on the wall. Somebody put it there for a reason.
+b: {壁|かべ}に=on the wall / ポスターが=a poster / はってあります=has been put up -> There is a poster on the wall.
+p: て form + あります shows a state that someone made on purpose. The verb is one you do to a thing.
+t: Just the state / Someone prepared it
+t: ドアが{開|あ}いています / ドアが{開|あ}けてあります
+t: {電気|でんき}がついています / {電気|でんき}がつけてあります
+p: You do not say who did it.
+f: “Nakadikit na” kasi may naglagay.
+e: {机|つくえ}の{上|うえ}にメモが{置|お}い*てあります*。 -- A note has been left on the desk.
+e: {交番|こうばん}に{町|まち}の{地図|ちず}がはっ*てあります*。 -- There is a town map on display at the police box.
+e: カレンダーに{予定|よてい}が{書|か}い*てあります*。 -- The plans are written on the calendar.
+q: {玄関|げんかん}に{花|はな}が＿＿あります。 // {飾|かざ}って / {飾|かざ}り / {飾|かざ}られ // て form + あります.
+c: {冷蔵庫|れいぞうこ}にビールが＿＿。(someone put it) // {入|い}れてあります / {入|はい}っています / {入|い}れます // Somebody prepared it.
+## N は～に V てあります ~ Where it was put
+i: Someone asks where a thing is. You know because you put it there.
+b: はさみは=as for the scissors / {引|ひ}き{出|だ}しに=in the drawer / しまってあります=has been put away -> The scissors are in the drawer.
+p: Start with the thing and は when the question is about that thing.
+p: The place takes に.
+e: {資料|しりょう}*は*{机|つくえ}の{上|うえ}に{置|お}い*てあります*。 -- The documents are on the desk.
+e: お{皿|さら}*は*{棚|たな}に{並|なら}べ*てあります*。 -- The plates are lined up on the shelf.
+e: {会議|かいぎ}の{時間|じかん}*は*メールに{書|か}い*てあります*。 -- The meeting time is written in the email.
+q: かぎは{引|ひ}き{出|だ}し＿＿しまってあります。 // に / を / で // The place takes に.
+c: ごみ{箱|ばこ}はどこですか。……{部屋|へや}の{隅|すみ}に＿＿。 // {置|お}いてあります / {置|お}きます / {置|お}いておきます // It has been put there.
+## V ておきます ({準備|じゅんび}) ~ Do it in advance
+i: Guests come tomorrow. You get ready today.
+b: パーティーの{前|まえ}に=before the party / {飲|の}み{物|もの}を=drinks / {買|か}っておきます=buy in advance -> I will buy the drinks before the party.
+p: て form + おきます means you do it now so you are ready later.
+p: In casual speech ておきます becomes ときます: {買|か}っときます.
+f: “Bibili na ako nang maaga.”
+e: {旅行|りょこう}の{前|まえ}にホテルを{予約|よやく}し*ておきます*。 -- I book the hotel before the trip.
+e: {授業|じゅぎょう}の{前|まえ}に{新|あたら}しい{言葉|ことば}を{覚|おぼ}え*ておいてください*。 -- Please learn the new words before class.
+e: {会議|かいぎ}の{前|まえ}に{資料|しりょう}をコピーし*ておきました*。 -- I copied the documents before the meeting.
+q: {試験|しけん}の{前|まえ}によく{復習|ふくしゅう}＿＿。 // しておきます / してあります / しています // You do it to be ready.
+c: {友達|ともだち}が{来|き}ますから、{部屋|へや}を＿＿おきます。 // {掃除|そうじ}して / {掃除|そうじ}し / {掃除|そうじ}する // て form + おきます.
+## V ておきます ({片付|かたづ}け・そのまま) ~ Put it back, or leave it
+i: You finish using a thing. Or someone tells you not to touch it.
+b: そのままに=as it is / しておいてください=please leave -> Please leave it as it is.
+p: After using something, ておきます means you do what is needed for next time.
+p: そのままにしておきます means you keep the present state.
+t: Use / Example
+t: for next time / {元|もと}の{所|ところ}に{戻|もど}しておきます
+t: keep the state / つけておきます
+e: はさみを{使|つか}ったら、{元|もと}の{所|ところ}に{戻|もど}し*ておいてください*。 -- When you finish with the scissors, please put them back.
+e: まだ{使|つか}いますから、*そのままにしておいて*ください。 -- I am still using it, so please leave it.
+e: {暑|あつ}いですから、{窓|まど}を{開|あ}け*ておきましょう*。 -- It is hot, so let’s leave the window open.
+q: まだ{見|み}ていますから、テレビを＿＿おいてください。 // つけて / ついて / {消|け}して // Leave it on: つけて.
+c: いすはこのまま＿＿おいてください。 // にして / をして / でして // そのままにして / このままにして.
+## まだ ~ Still
+i: Someone is about to clear the table, but you have not finished.
+b: まだ=still / {食|た}べています=am eating -> I am still eating.
+p: まだ + a positive verb means the situation continues. You learned まだです as “not yet”.
+t: Still / Not yet
+t: まだ{雨|あめ}が{降|ふ}っています / まだ{食|た}べていません
+e: *まだ*{会議|かいぎ}をしています。 -- They are still in the meeting.
+e: *まだ*{時間|じかん}がありますから、ゆっくりしましょう。 -- There is still time, so let’s take it easy.
+q: ＿＿{使|つか}っていますから、{片付|かたづ}けないでください。 // まだ / もう / また // The action continues.
+c: 11{時|じ}ですが、{妹|いもうと}は＿＿{寝|ね}ています。 // まだ / もう / よく // She is still asleep.

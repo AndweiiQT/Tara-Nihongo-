@@ -1,0 +1,20 @@
+01 = {置|お}きます = put, place = ilagay
+02 = {作|つく}ります、{造|つく}ります = make, produce = gumawa
+03 = {売|う}ります = sell = magbenta
+04 = {知|し}ります = get to know = malaman, makilala
+05 = {住|す}みます = live (in a place) = tumira
+06 = {研究|けんきゅう}します = do research = magsaliksik
+07 = {資料|しりょう} = materials, documents = mga dokumento
+08 = カタログ = catalog = katalogo
+09 = {時刻表|じこくひょう} = timetable = iskedyul ng tren o bus
+10 = {服|ふく} = clothes = damit
+11 = {製品|せいひん} = product = produkto
+12 = ソフト = software = software
+13 = {電子辞書|でんしじしょ} = electronic dictionary = elektronikong diksiyonaryo
+14 = {経済|けいざい} = economy = ekonomiya
+15 = {市役所|しやくしょ} = city hall = city hall
+16 = {高校|こうこう} = senior high school = senior high school
+17 = {歯医者|はいしゃ} = dentist = dentista
+18 = {独身|どくしん} = single, unmarried = binata, dalaga
+19 = すみません = I’m sorry. = Pasensiya na po.
+20 = {皆|みな}さん = everyone (polite) = mga ginoo at ginang, lahat

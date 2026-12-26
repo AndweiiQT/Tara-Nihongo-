@@ -1,0 +1,20 @@
+01 = {信|しん}じます = believe, trust = maniwala
+02 = キャンセルします = cancel = kanselahin
+03 = {知|し}らせます = let someone know = ipaalam
+04 = {保証書|ほしょうしょ} = guarantee, warranty card = garantiya
+05 = {領収書|りょうしゅうしょ} = receipt = resibo
+06 = キャンプ = camp = kamping
+07 = {中止|ちゅうし} = cancellation (of an event) = pagkansela
+08 = {点|てん} = point, score = puntos
+09 = {梅|うめ} = plum blossom = bulaklak ng plum
+10 = 110{番|ばん} = 110 (police number) = 110, tawag sa pulis
+11 = 119{番|ばん} = 119 (fire, ambulance number) = 119, tawag sa bumbero
+12 = {急|きゅう}に = suddenly = bigla
+13 = {無理|むり}に = by force, against one’s will = pilit
+14 = {楽|たの}しみにしています = be looking forward to it = sabik na naghihintay
+15 = {以上|いじょう}です = That is all. = Iyon lang po.
+16 = {係員|かかりいん} = person in charge = taong nakatalaga
+17 = コース = course = kurso, ruta
+18 = スタート = start = umpisa
+19 = －{位|い} = … place (ranking) = ika-… puwesto
+20 = {優勝|ゆうしょう}します = win the championship = maging kampeon

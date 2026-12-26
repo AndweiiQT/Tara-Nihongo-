@@ -1,0 +1,34 @@
+01 = [{歯|は}を～]{磨|みが}きます = brush [one’s teeth], polish = magsipilyo
+02 = {組|く}み{立|た}てます = assemble = buuin
+03 = {折|お}ります = fold, bend, break = itiklop, baliin
+04 = [{忘|わす}れ{物|もの}に～]{気|き}がつきます = notice [something left behind] = mapansin
+05 = [しょうゆを～]つけます = dip [in soy sauce] = isawsaw
+06 = [かぎが～]{見|み}つかります = [a key] is found = matagpuan
+07 = {質問|しつもん}します = ask a question = magtanong (sa klase)
+08 = [{傘|かさ}を～]さします = put up [an umbrella] = magpayong
+09 = スポーツクラブ = sports club, gym = gym
+10 = [お]{城|しろ} = castle = kastilyo
+11 = {説明書|せつめいしょ} = instruction manual = manwal
+12 = {図|ず} = figure, diagram = dayagram
+13 = {線|せん} = line = linya
+14 = {矢印|やじるし} = arrow = palaso (tanda)
+15 = {黒|くろ} = black (noun) = kulay itim
+16 = {白|しろ} = white (noun) = kulay puti
+17 = {赤|あか} = red (noun) = kulay pula
+18 = {青|あお} = blue (noun) = kulay asul
+19 = {紺|こん} = navy blue = asul na maitim
+20 = {黄色|きいろ} = yellow = dilaw
+21 = {茶色|ちゃいろ} = brown = kayumanggi
+22 = しょうゆ = soy sauce = toyo
+23 = ソース = sauce (Worcestershire) = sarsa
+24 = お{客|きゃく}[さん] = customer, guest = kostumer, bisita
+25 = ～か～ = … or … = … o …
+26 = ゆうべ = last night = kagabi
+27 = さっき = a little while ago = kanina lang
+28 = {茶道|さどう} = tea ceremony = sining ng tsaa
+29 = お{茶|ちゃ}をたてます = prepare matcha = maghanda ng matcha
+30 = {先|さき}に = first, ahead of others = mauna
+31 = {載|の}せます = put on top, load = ipatong, isakay
+32 = これでいいですか。 = Is this all right? = Ayos na po ba ito?
+33 = いかがですか。 = How is it? Would you like some? = Kumusta po? Gusto po ba ninyo?
+34 = {苦|にが}い = bitter = mapait

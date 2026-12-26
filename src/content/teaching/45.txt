@@ -1,0 +1,56 @@
+go: Say what to do in a certain case, and show surprise at an unexpected result.
+k: 場合薬交曜働
+r: {会議|かいぎ}に{遅|おく}れる{場合|ばあい}は、{電話|でんわ}してください。 -- If you will be late for the meeting, please call.
+r: {薬|くすり}を{飲|の}んだのに、{熱|ねつ}が{下|さ}がりません。 -- I took medicine, but my fever does not go down.
+r: {道|みち}に{迷|まよ}った{場合|ばあい}は、{交番|こうばん}で{聞|き}いてください。 -- If you get lost, please ask at the police box.
+r: {今日|きょう}は{日曜日|にちようび}なのに、{働|はたら}いています。 -- It is Sunday, but I am working.
+## V {場合|ばあい}は ~ In case
+i: You read a rule or give instructions for a problem.
+b: {会議|かいぎ}に{間|ま}に{合|あ}わない=not make it to the meeting / {場合|ばあい}は=in the case that / {連絡|れんらく}してください=contact me -> If you cannot make the meeting, please contact me.
+p: Plain form + {場合|ばあい}は. It is for one of several possible cases, often a problem.
+t: Type / Before {場合|ばあい}は
+t: Verb / {遅|おく}れる{場合|ばあい}は, {遅|おく}れた{場合|ばあい}は
+t: い adjective / {悪|わる}い{場合|ばあい}は
+t: な adjective / {必要|ひつよう}な{場合|ばあい}は
+f: “Sakaling mahuli ka…”
+e: {地震|じしん}が{起|お}きた*{場合|ばあい}は*、すぐ{火|ひ}を{消|け}してください。 -- If an earthquake happens, put out any fire at once.
+e: {領収書|りょうしゅうしょ}が{必要|ひつよう}な*{場合|ばあい}は*、{係|かかり}に{言|い}ってください。 -- If you need a receipt, please tell the staff.
+e: {気分|きぶん}が{悪|わる}い*{場合|ばあい}は*、{休|やす}んでください。 -- If you feel sick, please rest.
+q: カードを＿＿{場合|ばあい}は、すぐ{連絡|れんらく}してください。 // なくした / なくして / なくしました // Plain form + {場合|ばあい}は.
+c: {会議室|かいぎしつ}が{必要|ひつよう}＿＿{場合|ばあい}は、{言|い}ってください。 // な / だ / に // な adjective + な + {場合|ばあい}は.
+## N の {場合|ばあい}は ~ In case of
+i: You talk about a case with one noun.
+b: {火事|かじ}の{場合|ばあい}は=in case of fire / 119{番|ばん}に{電話|でんわ}します=call 119 -> In case of fire, call 119.
+p: Noun + の + {場合|ばあい}は.
+e: {雨|あめ}*の{場合|ばあい}は*、{試合|しあい}は{中止|ちゅうし}です。 -- In case of rain, the game is canceled.
+e: キャンセル*の{場合|ばあい}は*、{早|はや}く{知|し}らせてください。 -- If you cancel, please let us know early.
+q: {地震|じしん}＿＿{場合|ばあい}は、エレベーターを{使|つか}わないでください。 // の / な / で // Noun + の + {場合|ばあい}は.
+c: {病気|びょうき}の＿＿は、{休|やす}んでもいいです。 // {場合|ばあい} / とおり / ため // In case of illness.
+## V のに、～ ~ Even though I did
+i: You expected one result. You got the opposite, and you are surprised or upset.
+b: {約束|やくそく}をしたのに=even though she promised / {来|き}ませんでした=didn’t come -> She promised, but she did not come.
+p: Plain form + のに. The feeling is surprise, regret or complaint.
+t: Type / Before のに
+t: Verb, い adjective / {行|い}くのに, {高|たか}いのに
+t: な adjective, noun / {暇|ひま}なのに, {日曜日|にちようび}なのに
+f: “Nangako siya, pero hindi dumating!”
+e: {薬|くすり}を{飲|の}んだ*のに*、{治|なお}りません。 -- I took medicine, but I am not getting better.
+e: この{店|みせ}は{高|たか}い*のに*、おいしくないです。 -- This restaurant is expensive, yet it is not good.
+e: きょうは{日曜日|にちようび}な*のに*、{働|はたら}かなければなりません。 -- It is Sunday, but I have to work.
+q: {一生懸命|いっしょうけんめい}{勉強|べんきょう}した＿＿、{合格|ごうかく}できませんでした。 // のに / ので / から // The result is the opposite.
+c: {彼|かれ}は{学生|がくせい}＿＿のに、{大|おお}きい{家|いえ}に{住|す}んでいます。 // な / だ / の // Noun + な + のに.
+## のに と ～が・～ても ~ Three ways to say “but”
+i: You choose the right “but” for your feeling.
+b: {春|はる}なのに=though it is spring / {寒|さむ}いです=it’s cold -> It is spring, but it is cold. (That is odd.)
+p: が only joins two facts. ても talks about an “if”. のに is a real fact plus your surprise.
+t: Form / Use
+t: ～が / plain contrast
+t: ～ても / even if it happens
+t: ～のに / it is a fact, and I’m surprised
+p: After のに you cannot make a request or a plan.
+x: {雨|あめ}が{降|ふ}っているのに、{行|い}きましょう。 >> {雨|あめ}が{降|ふ}っていますが、{行|い}きましょう。 ~ An invitation cannot follow のに.
+e: {練習|れんしゅう}した*のに*、{負|ま}けてしまいました。 -- We practiced, but we lost.
+e: {雨|あめ}が{降|ふ}っ*ても*、{行|い}きます。 -- I will go even if it rains.
+e: わたしの{部屋|へや}は{狭|せま}いです*が*、きれいです。 -- My room is small, but it is clean.
+q: あした{雨|あめ}が＿＿、{試合|しあい}があります。(even if) // {降|ふ}っても / {降|ふ}るのに / {降|ふ}ったのに // It is only an “if”: ても.
+c: 5{月|がつ}な＿＿、とても{暑|あつ}いです。どうしてでしょう。 // のに / ので / ても // A fact plus surprise: のに.

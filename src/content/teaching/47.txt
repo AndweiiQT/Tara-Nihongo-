@@ -1,0 +1,57 @@
+go: Pass on what you heard, and say what seems true to you.
+k: 明寒屋集町料理
+r: {天気予報|てんきよほう}によると、{明日|あした}は{寒|さむ}くなるそうです。 -- According to the forecast, it will get cold tomorrow.
+r: {隣|となり}の{部屋|へや}に{人|ひと}が{集|あつ}まっているようです。 -- There seem to be people gathered in the next room.
+r: この{町|まち}は{人口|じんこう}が{少|すく}ないそうです。 -- I hear this town has a small population.
+r: あの{店|みせ}の{料理|りょうり}はおいしいそうです。 -- I hear the food at that restaurant is good.
+## ～そうです ({伝聞|でんぶん}) ~ I hear that
+i: You tell someone what you read or heard.
+b: {天気予報|てんきよほう}によると=according to the forecast / あしたは{寒|さむ}くなる=it gets cold tomorrow / そうです=I hear -> According to the forecast, it will get cold tomorrow.
+p: Plain form + そうです. The source takes によると.
+t: Type / Before そうです
+t: Verb / {降|ふ}るそうです, {降|ふ}ったそうです
+t: い adjective / {寒|さむ}いそうです
+t: な adjective, noun / {元気|げんき}だそうです, {雨|あめ}だそうです
+f: “…daw” o “…raw”.
+e: ニュース*によると*、きのう{北海道|ほっかいどう}で{地震|じしん}があった*そうです*。 -- According to the news, there was an earthquake in Hokkaido yesterday.
+e: {木村|きむら}さんは{来月|らいげつ}{結婚|けっこん}する*そうです*。 -- I hear Ms. Kimura is getting married next month.
+e: {彼|かれ}のお{父|ちち}さんは{医者|いしゃ}だ*そうです*。 -- I hear his father is a doctor.
+q: {彼女|かのじょ}は{病気|びょうき}＿＿そうです。(I heard) // だ / な / の // Noun + だ + そうです.
+c: {新聞|しんぶん}＿＿、{物価|ぶっか}が{上|あ}がるそうです。 // によると / によって / について // The source takes によると.
+## ふたつの そうです ~ Looks, or I heard?
+i: One small change gives two meanings.
+b: おいしそうです=looks tasty / おいしいそうです=I hear it’s tasty -> It looks tasty. I hear it is tasty.
+p: Look at the form before そうです. A cut form means “looks”. A full plain form means “I heard”.
+t: Looks (your eyes) / I hear (other people)
+t: {雨|あめ}が{降|ふ}りそうです / {雨|あめ}が{降|ふ}るそうです
+t: この{料理|りょうり}はおいしそうです / この{料理|りょうり}はおいしいそうです
+t: {元気|げんき}そうです / {元気|げんき}だそうです
+f: “Mukhang uulan” laban sa “uulan daw”.
+e: {空|そら}が{暗|くら}いです。{雨|あめ}が*{降|ふ}りそうです*。 -- The sky is dark. It looks like rain.
+e: {天気予報|てんきよほう}によると、{雨|あめ}が*{降|ふ}るそうです*。 -- According to the forecast, it will rain.
+e: この{店|みせ}はとても*{安|やす}いそうです*。 -- I hear this shop is very cheap.
+q: {友達|ともだち}の{話|はなし}によると、あの{店|みせ}は＿＿です。 // おいしいそう / おいしそう / おいしくそう // You heard it: full form.
+c: わあ、このケーキ、＿＿ですね。 // おいしそう / おいしいそう / おいしいだそう // You see it: cut form.
+## ～ようです ~ It seems to me
+i: You hear voices or see lights and you work out what happened.
+b: {隣|となり}の{部屋|へや}に=in the next room / だれかいる=someone is / ようです=it seems -> There seems to be someone in the next room.
+p: You judge from what you see, hear, smell or feel. どうも often comes along.
+t: Type / Before ようです
+t: Verb, い adjective / いるようです, {暑|あつ}いようです
+t: な adjective / {好|す}きなようです
+t: noun / {留守|るす}のようです
+f: “Parang may tao sa kabilang kuwarto.”
+e: {人|ひと}が{大勢|おおぜい}{集|あつ}まっていますね。{事故|じこ}があった*ようです*。 -- A lot of people have gathered. It seems there was an accident.
+e: せきも{出|で}るし、{頭|あたま}も{痛|いた}い。*どうも*かぜをひいた*ようです*。 -- I am coughing and my head hurts. I seem to have caught a cold.
+e: {電気|でんき}が{消|き}えています。{留守|るす}の*ようです*。 -- The lights are off. They seem to be out.
+q: {部屋|へや}の{電気|でんき}が{消|き}えています。だれも＿＿ようです。 // いない / いなく / いません // Plain form + ようです.
+c: このスープは{子|こ}どもが{好|す}き＿＿ようです。 // な / だ / の // な adjective + な + ようです.
+## {声|こえ}／{音|おと}／におい／{味|あじ}が します ~ I can hear, smell, taste
+i: Your senses notice something.
+b: {変|へん}な{音|おと}が=a strange sound / しますね=there is -> There is a strange sound, isn’t there?
+p: {声|こえ}, {音|おと}, におい and {味|あじ} take がします. You notice it without trying.
+e: いい*においがします*ね。{何|なに}を{作|つく}っているんですか。 -- Something smells good. What are you making?
+e: {外|そと}で{子|こ}どもの*{声|こえ}がします*。 -- I hear children’s voices outside.
+e: このスープは{変|へん}な*{味|あじ}がします*。 -- This soup tastes strange.
+q: {台所|だいどころ}でおいしそうなにおい＿＿します。 // が / を / に // Sense + が + します.
+c: {隣|となり}の{部屋|へや}で{変|へん}な{音|おと}が＿＿。 // します / {聞|き}きます / あります // {音|おと}がします.

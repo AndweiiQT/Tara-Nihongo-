@@ -1,0 +1,17 @@
+01 = [{会社|かいしゃ}に～]{勤|つと}めます = work [for a company] = mamasukan
+02 = [いすに～]{掛|か}けます = sit [on a chair] = maupo
+03 = {過|す}ごします = spend (time) = magpalipas ng oras
+04 = いらっしゃいます = be, go, come (respectful) = nasa, pumunta, dumating (magalang)
+05 = {召|め}し{上|あ}がります = eat, drink (respectful) = kumain, uminom (magalang)
+06 = なさいます = do (respectful) = gumawa (magalang)
+07 = ご{覧|らん}になります = see, look at (respectful) = tumingin (magalang)
+08 = ご{存|ぞん}じです = know (respectful) = alam (magalang)
+09 = あいさつ = greeting = pagbati
+10 = {旅館|りょかん} = Japanese inn = panuluyang Hapones
+11 = バス{停|てい} = bus stop = hintuan ng bus
+12 = ～{様|さま} = Mr., Ms. (very polite) = G., Gng. (napakagalang)
+13 = たまに = once in a while = paminsan-minsan
+14 = ～といいます = My name is …, called … = … po ang pangalan
+15 = －{年|ねん}－{組|くみ} = … year, class … (at school) = baitang … pangkat …
+16 = [{熱|ねつ}を～]{出|だ}します = run [a fever] = lagnatin
+17 = {失礼|しつれい}いたします = Goodbye. Excuse me. (humble) = Paalam na po.

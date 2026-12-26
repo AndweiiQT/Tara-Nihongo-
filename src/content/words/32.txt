@@ -1,0 +1,46 @@
+01 = {運動|うんどう}します = exercise = mag-ehersisyo
+02 = {成功|せいこう}します = succeed = magtagumpay
+03 = [{試験|しけん}に～]{失敗|しっぱい}します = fail [an exam] = bumagsak
+04 = [{試験|しけん}に～]{合格|ごうかく}します = pass [an exam] = pumasa
+05 = [{雨|あめ}が～]やみます = [rain] stops = tumila
+06 = {晴|は}れます = become sunny, clear up = umaraw
+07 = {曇|くも}ります = become cloudy = kumulimlim
+08 = [{熱|ねつ}が～]{続|つづ}きます = [a fever] continues = magpatuloy
+09 = [かぜを～]ひきます = catch [a cold] = magkasipon
+10 = {冷|ひ}やします = cool, chill = palamigin
+11 = [{道|みち}が～]{込|こ}みます = [a road] gets crowded = sumikip, matrapik
+12 = [{道|みち}が～]すきます = [a road] gets less crowded = lumuwag
+13 = [{試合|しあい}に～]{出|で}ます = take part [in a match] = lumahok sa laro
+14 = [パーティーに～]{出|で}ます = attend [a party] = dumalo sa party
+15 = {無理|むり}をします = push yourself too hard = magpakapagod nang sobra
+16 = {十分|じゅうぶん}[な] = enough = sapat
+17 = おかしい = strange, funny = kakaiba, nakakatawa
+18 = うるさい = noisy = maingay
+19 = {先生|せんせい} = doctor (title) = doktor
+20 = やけど = burn (injury) = paso
+21 = けが = injury = sugat, pinsala
+22 = せき = cough = ubo
+23 = インフルエンザ = influenza = trangkaso
+24 = {空|そら} = sky = langit
+25 = {太陽|たいよう} = sun = araw (sa langit)
+26 = {星|ほし} = star = bituin
+27 = {風|かぜ} = wind = hangin
+28 = {東|ひがし} = east = silangan
+29 = {西|にし} = west = kanluran
+30 = {南|みなみ} = south = timog
+31 = {北|きた} = north = hilaga
+32 = {国際|こくさい}～ = international … = pandaigdigang …
+33 = {水道|すいどう} = tap water, water supply = tubig sa gripo
+34 = エンジン = engine = makina ng sasakyan
+35 = チーム = team = koponan
+36 = {今夜|こんや} = tonight = ngayong gabi
+37 = {夕方|ゆうがた} = late afternoon = dapit-hapon
+38 = まえ = before, in the past = dati
+39 = {遅|おそ}く = late (in time) = gabing-gabi, huli na
+40 = こんなに = this much = ganito ka-
+41 = そんなに = that much (what you said) = ganyan ka-
+42 = あんなに = that much (we both know) = ganoon ka-
+44 = {元気|げんき} = energy, good spirits = sigla
+45 = {胃|い} = stomach (organ) = sikmura
+46 = ストレス = stress = stress
+47 = それはいけませんね。 = That’s too bad. = Naku, kawawa naman.

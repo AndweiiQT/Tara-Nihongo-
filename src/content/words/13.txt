@@ -1,0 +1,25 @@
+01 = {遊|あそ}びます = play, have fun = maglaro, gumala
+02 = {泳|およ}ぎます = swim = lumangoy
+03 = {迎|むか}えます = go to meet, pick up = sunduin
+04 = {疲|つか}れます = get tired = mapagod
+05 = {結婚|けっこん}します = get married = magpakasal
+06 = {買|か}い{物|もの}します = go shopping = mamili
+07 = {食事|しょくじ}します = have a meal = kumain (pormal)
+08 = [{公園|こうえん}を～]{散歩|さんぽ}します = take a walk [in a park] = mamasyal
+09 = {大変|たいへん}[な] = hard, tough = mahirap, nakakapagod
+10 = {欲|ほ}しい = want (a thing) = gustong magkaroon
+11 = {広|ひろ}い = spacious, wide = maluwang
+12 = {狭|せま}い = narrow, cramped = makitid, masikip
+13 = プール = swimming pool = swimming pool
+14 = {川|かわ} = river = ilog
+15 = {美術|びじゅつ} = fine arts = sining
+16 = {釣|つ}り = fishing = pangingisda
+17 = スキー = skiing = skiing
+18 = {週末|しゅうまつ} = weekend = katapusan ng linggo
+19 = [お]{正月|しょうがつ} = New Year = Bagong Taon
+20 = ～ごろ = around … (time) = mga … (oras)
+21 = {何|なに}か = something = kahit ano, may ano
+22 = どこか = somewhere = kung saan
+23 = のどが{渇|かわ}きます。 = get thirsty = mauhaw
+24 = おなかがすきます。 = get hungry = magutom
+25 = そうしましょう。 = Let’s do that. = Sige, gawin natin iyan.

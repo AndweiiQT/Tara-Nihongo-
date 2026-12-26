@@ -1,0 +1,38 @@
+01 = {見|み}ます、{診|み}ます = check, examine = tingnan, suriin
+02 = {探|さが}します、{捜|さが}します = look for, search = maghanap
+03 = [{時間|じかん}に～]{遅|おく}れます = be late [for an appointment] = mahuli
+04 = [{時間|じかん}に～]{間|ま}に{合|あ}います = be in time [for an appointment] = umabot sa oras
+05 = やります = do (casual) = gawin (kaswal)
+06 = {拾|ひろ}います = pick up (from the ground) = pulutin
+07 = {連絡|れんらく}します = contact, get in touch = makipag-ugnayan
+08 = {気分|きぶん}がいい = feel well = maganda ang pakiramdam
+09 = {気分|きぶん}が{悪|わる}い = feel sick = masama ang pakiramdam
+10 = {運動会|うんどうかい} = sports day = araw ng palaro
+11 = {盆踊|ぼんおど}り = Bon Festival dance = sayaw sa Bon Festival
+12 = フリーマーケット = flea market = tiangge
+13 = {場所|ばしょ} = place, location = lugar, lokasyon
+14 = ボランティア = volunteer = boluntaryo
+15 = {財布|さいふ} = wallet = pitaka
+16 = ごみ = garbage = basura
+17 = {国会議事堂|こっかいぎじどう} = National Diet Building = gusali ng Kongreso ng Japan
+18 = {平日|へいじつ} = weekday = araw na may pasok
+19 = ～{弁|べん} = … dialect = diyalekto ng …
+20 = {今度|こんど} = next time, soon = sa susunod
+21 = ずいぶん = quite, a lot = medyo, sobra
+22 = {直接|ちょくせつ} = directly = direkta
+23 = いつでも = any time = kahit kailan
+24 = どこでも = anywhere = kahit saan
+25 = だれでも = anybody = kahit sino
+26 = {何|なん}でも = anything = kahit ano
+27 = こんな～ = … like this = ganitong …
+28 = そんな～ = … like that (near you) = ganyang …
+29 = あんな～ = … like that (we both know) = ganoong …
+30 = [{荷物|にもつ}が～]{片|かた}づきます = [boxes] get put in order = maayos, maligpit
+31 = [ごみを～]{出|だ}します = put out [the trash] = ilabas ang basura
+32 = {燃|も}えるごみ = burnable garbage = basurang nasusunog
+33 = {置|お}き{場|ば} = place to put things = lagayan
+34 = {横|よこ} = side, beside = gilid, tabi
+35 = {瓶|びん} = bottle = bote
+36 = {缶|かん} = can = lata
+37 = ガス = gas = gas
+38 = ～{会社|がいしゃ} = … company = kompanya ng …

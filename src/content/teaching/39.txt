@@ -1,0 +1,64 @@
+go: Give reasons for feelings and results with ～て, で and ので.
+k: 心用事帰台風止問題答
+r: ニュースを{聞|き}いて、{安心|あんしん}しました。 -- I was relieved to hear the news.
+r: {用事|ようじ}があるので、{早|はや}く{帰|かえ}ります。 -- I have something to do, so I am going home early.
+r: {台風|たいふう}で、{電車|でんしゃ}が{止|と}まりました。 -- The trains stopped because of the typhoon.
+r: この{問題|もんだい}は{難|むずか}しくて、{答|こた}えられません。 -- This question is too hard for me to answer.
+## V て、V なくて ({気持|きも}ち) ~ I felt this because
+i: You tell the reason for a feeling.
+b: ニュースを=the news / {聞|き}いて=heard and / びっくりしました=was surprised -> I was surprised to hear the news.
+p: The first part is the cause. The second part is a feeling: うれしい, {悲|かな}しい, びっくりします, {安心|あんしん}します, {困|こま}ります.
+p: The negative is なくて, not ないで.
+t: Yes / No
+t: {会|あ}えて、うれしいです / {会|あ}えなくて、{寂|さび}しいです
+f: “Nagulat ako nang marinig ko.”
+e: {家族|かぞく}に{会|あ}え*て*、うれしいです。 -- I am happy that I could see my family.
+e: {地震|じしん}で{人|ひと}がたくさん{死|し}ん*で*、{悲|かな}しいです。 -- I am sad that many people died in the earthquake.
+e: {家族|かぞく}に{会|あ}え*なくて*、{寂|さび}しいです。 -- I am lonely because I cannot see my family.
+q: {試験|しけん}に{合格|ごうかく}＿＿、{安心|あんしん}しました。 // して / しないで / するので // The cause of the feeling: て form.
+c: {電話|でんわ}がなくて＿＿。 // {心配|しんぱい}しました / {電話|でんわ}してください / {電話|でんわ}しましょう // A feeling follows, not a request.
+## ～て／くて／で、～ません ~ Too… to do
+i: You cannot do something, and you say why.
+b: {土曜日|どようび}は=Saturday / {都合|つごう}が{悪|わる}くて=is not convenient, so / {行|い}けません=can’t go -> Saturday is not convenient, so I cannot go.
+p: The second part is a “cannot” or a state. It cannot be a request, plan or invitation.
+t: Type / Form
+t: い adjective / {高|たか}くて, {高|たか}くなくて
+t: な adjective, noun / {複雑|ふくざつ}で, {複雑|ふくざつ}じゃなくて
+x: {危|あぶ}なくて、{入|はい}らないでください。 >> {危|あぶ}ないですから、{入|はい}らないでください。 ~ A request needs から or ので.
+e: {話|はなし}が{複雑|ふくざつ}*で*、よくわかりませんでした。 -- The story was complicated and I did not understand it well.
+e: このかばんは{重|おも}*くて*、{持|も}てません。 -- This bag is too heavy to carry.
+e: コーヒーは{熱|あつ}*くて*、まだ{飲|の}めません。 -- The coffee is too hot to drink yet.
+q: この{服|ふく}は＿＿、{着|き}られません。 // {小|ちい}さくて / {小|ちい}さいで / {小|ちい}さいくて // い → くて.
+c: きのうの{夜|よる}は＿＿、{寝|ね}られませんでした。 // うるさくて / うるさいで / うるさくなくて // The noise was the cause.
+## N で ~ Because of an event
+i: A big event caused the result.
+b: {地震|じしん}で=because of the earthquake / ビルが{倒|たお}れました=a building fell -> A building fell down because of the earthquake.
+p: Use N + で for natural events and accidents: {火事|かじ}, {事故|じこ}, {台風|たいふう}, {病気|びょうき}.
+e: {事故|じこ}*で*{電車|でんしゃ}が{遅|おく}れています。 -- The trains are late because of an accident.
+e: {雪|ゆき}*で*{飛行機|ひこうき}が{飛|と}びませんでした。 -- The plane did not fly because of the snow.
+e: {病気|びょうき}*で*{会社|かいしゃ}を{休|やす}みました。 -- I took a day off because I was ill.
+q: {火事|かじ}＿＿{家|いえ}が{焼|や}けました。 // で / に / を // The cause takes で.
+c: {台風|たいふう}＿＿{木|き}が{倒|たお}れました。 // で / から / が // An event as the cause: で.
+## ～ので、～ ~ A polite “because”
+i: You ask your boss or give an excuse politely.
+b: {用事|ようじ}があるので=since I have something to do / お{先|さき}に{失礼|しつれい}します=please excuse me first -> I have something to do, so please excuse me.
+p: ので is softer than から. It suits requests and apologies.
+t: Type / Before ので
+t: Verb, い adjective / {行|い}くので, {痛|いた}いので
+t: な adjective, noun / {暇|ひま}なので, {雨|あめ}なので
+p: Nouns and な adjectives take な.
+f: “Dahil po may lakad ako…”
+e: {気分|きぶん}が{悪|わる}い*ので*、{帰|かえ}ってもいいですか。 -- I feel sick, so may I go home?
+e: きょうは{妻|つま}の{誕生日|たんじょうび}な*ので*、{早|はや}く{帰|かえ}ります。 -- It is my wife’s birthday today, so I am going home early.
+e: バスが{来|こ}なかった*ので*、タクシーで{来|き}ました。 -- The bus did not come, so I came by taxi.
+q: きょうは{日曜日|にちようび}＿＿ので、{銀行|ぎんこう}は{休|やす}みです。 // な / だ / の // Noun + な + ので.
+c: {頭|あたま}が＿＿ので、{休|やす}んでもいいですか。 // {痛|いた}い / {痛|いた}いな / {痛|いた}くて // い adjectives stay as they are.
+## {途中|とちゅう}で・{途中|とちゅう}に ~ On the way
+i: Something happens before you arrive.
+b: {来|く}る{途中|とちゅう}で=on the way here / {事故|じこ}がありました=there was an accident -> There was an accident on the way here.
+p: {途中|とちゅう}で is for an event. {途中|とちゅう}に is for where something is.
+p: Before {途中|とちゅう} use the dictionary form or noun + の.
+e: {会社|かいしゃ}へ{行|い}く*{途中|とちゅう}で*、{友達|ともだち}に{会|あ}いました。 -- I met a friend on the way to work.
+e: {駅|えき}へ{行|い}く*{途中|とちゅう}に*、きれいな{公園|こうえん}があります。 -- There is a pretty park on the way to the station.
+q: {帰|かえ}る{途中|とちゅう}＿＿、{雨|あめ}が{降|ふ}ってきました。 // で / を / へ // An event happened: {途中|とちゅう}で.
+c: {旅行|りょこう}＿＿{途中|とちゅう}で、{病気|びょうき}になりました。 // の / な / だ // Noun + の + {途中|とちゅう}で.

@@ -1,0 +1,46 @@
+01 = [パンが～]{売|う}れます = [bread] sells well = mabenta
+02 = {踊|おど}ります = dance = sumayaw
+03 = かみます = chew, bite = ngumuya, kumagat
+04 = {選|えら}びます = choose = pumili
+05 = [{大学|だいがく}に～]{通|かよ}います = commute, go regularly [to university] = araw-araw na pumasok
+06 = メモします = take a memo = magtala
+07 = まじめ[な] = serious, diligent = seryoso, masipag
+08 = {熱心|ねっしん}[な] = eager, devoted = masigasig
+09 = {偉|えら}い = great, admirable = kahanga-hanga, dakila
+10 = ちょうどいい = just right = sakto
+11 = {景色|けしき} = scenery, view = tanawin
+12 = {美容院|びよういん} = hair salon = parlor
+13 = {台所|だいどころ} = kitchen = kusina
+14 = {経験|けいけん} = experience = karanasan
+15 = {力|ちから} = power, strength = lakas
+16 = {人気|にんき} = popularity = kasikatan
+17 = {形|かたち} = shape = hugis
+18 = {色|いろ} = color = kulay
+19 = {味|あじ} = taste = lasa
+20 = ガム = chewing gum = bubble gum
+21 = {品物|しなもの} = goods = paninda
+22 = {値段|ねだん} = price = presyo
+23 = {給料|きゅうりょう} = salary = suweldo
+24 = ボーナス = bonus = bonus
+25 = ゲーム = game = laro (video game)
+26 = {番組|ばんぐみ} = TV program = programa
+27 = ドラマ = drama series = teleserye
+28 = {歌手|かしゅ} = singer = mang-aawit
+29 = {小説|しょうせつ} = novel = nobela
+30 = {小説家|しょうせつか} = novelist = nobelista
+31 = ～{家|か} = -er, -ist (specialist) = dalubhasa sa …
+32 = ～{機|き} = … machine = makinang pang-…
+33 = {息子|むすこ} = my son = anak kong lalaki
+34 = {息子|むすこ}さん = son (someone else’s) = anak niyang lalaki
+35 = {娘|むすめ} = my daughter = anak kong babae
+36 = {娘|むすめ}さん = daughter (someone else’s) = anak niyang babae
+37 = {自分|じぶん} = oneself = sarili
+38 = {将来|しょうらい} = future = kinabukasan
+39 = しばらく = for a while = pansamantala
+40 = たいてい = usually, mostly = kadalasan
+41 = それに = what is more, besides = bukod pa roon
+42 = それで = so, that is why = kaya naman
+43 = お{願|ねが}いがあるんですが。 = I have a favor to ask. = May ipapakiusap po sana ako.
+44 = {実|じつ}は = to tell the truth = sa totoo lang
+45 = {会話|かいわ} = conversation = usapan
+46 = うーん = Hmm… (thinking) = Hmm…

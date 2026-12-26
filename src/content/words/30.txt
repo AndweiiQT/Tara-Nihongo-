@@ -1,0 +1,41 @@
+01 = はります = stick, put up (a poster) = idikit
+02 = {掛|か}けます = hang = isabit
+03 = {飾|かざ}ります = decorate, display = magdekorasyon
+04 = {並|なら}べます = line up, arrange = ihanay
+05 = {植|う}えます = plant = magtanim
+06 = {戻|もど}します = put back, return = ibalik sa lugar
+07 = まとめます = put together, sum up = pagsama-samahin, buurin
+08 = しまいます = put away = itabi, itago
+09 = {決|き}めます = decide = magpasya
+10 = {予習|よしゅう}します = prepare for a lesson = mag-aral nang maaga
+11 = {復習|ふくしゅう}します = review a lesson = magbalik-aral
+12 = そのままにします = leave it as it is = hayaan na lang
+13 = {授業|じゅぎょう} = class, lesson = klase
+14 = {講義|こうぎ} = lecture = panayam
+15 = ミーティング = meeting (loanword) = miting
+16 = {予定|よてい} = plan, schedule = plano
+17 = お{知|し}らせ = notice = paunawa
+18 = ガイドブック = guidebook = gabay na aklat
+19 = カレンダー = calendar = kalendaryo
+20 = ポスター = poster = paskil
+21 = {予定表|よていひょう} = schedule sheet = talaan ng iskedyul
+22 = ごみ{箱|ばこ} = trash can = basurahan
+23 = {人形|にんぎょう} = doll = manika
+24 = {花瓶|かびん} = vase = plorera
+25 = {鏡|かがみ} = mirror = salamin (pangmukha)
+26 = {引|ひ}き{出|だ}し = drawer = drower
+27 = {玄関|げんかん} = entrance hall = bungad ng bahay
+28 = {廊下|ろうか} = hallway = pasilyo
+29 = {壁|かべ} = wall = dingding
+30 = {池|いけ} = pond = lawa-lawaan
+31 = {元|もと}の{所|ところ} = original place = dating lugar
+32 = {周|まわ}り = around, surroundings = paligid
+33 = {真|ま}ん{中|なか} = the middle, center = gitna
+34 = {隅|すみ} = corner (inside a room) = sulok
+35 = まだ = still = hanggang ngayon
+36 = リュック = backpack = backpack
+37 = {非常袋|ひじょうぶくろ} = emergency bag = bag pang-emergency
+38 = {非常時|ひじょうじ} = emergency = oras ng kagipitan
+39 = {生活|せいかつ}します = live, make a living = mamuhay
+40 = {懐中電灯|かいちゅうでんとう} = flashlight = plaslayt
+41 = ～とか、～とか = things like … and … = gaya ng …, …

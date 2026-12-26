@@ -1,0 +1,45 @@
+01 = ここ = here = dito
+02 = そこ = there, near you = diyan
+03 = あそこ = over there = doon
+04 = どこ = where = saan
+05 = こちら = this way, here (polite) = dito po
+06 = そちら = that way, near you (polite) = diyan po
+07 = あちら = that way over there (polite) = doon po
+08 = どちら = which way, where (polite) = saan po
+09 = {教室|きょうしつ} = classroom = silid-aralan
+10 = {食堂|しょくどう} = canteen, dining hall = kantina
+11 = {事務所|じむしょ} = office = opisina
+12 = {会議室|かいぎしつ} = meeting room = silid-pulungan
+13 = {受付|うけつけ} = reception desk = reception
+14 = ロビー = lobby = lobby
+15 = {部屋|へや} = room = kuwarto
+16 = トイレ = toilet = CR, banyo
+17 = お{手洗|てあら}い = restroom (polite word) = palikuran
+18 = {階段|かいだん} = stairs = hagdan
+19 = エレベーター = elevator = elevator
+20 = エスカレーター = escalator = escalator
+21 = {自動販売機|じどうはんばいき} = vending machine = vending machine
+22 = {電話|でんわ} = telephone, phone call = telepono, tawag
+23 = [お]{国|くに} = country = bansa
+24 = {会社|かいしゃ} = company = kompanya
+25 = うち = house, home = bahay
+26 = {靴|くつ} = shoes = sapatos
+27 = ネクタイ = necktie = kurbata
+28 = ワイン = wine = alak na ubas
+29 = {売|う}り{場|ば} = counter or section in a store = bilihan sa loob ng tindahan
+30 = {地下|ちか} = basement = basement
+31 = －{階|かい} = floor number … = ika-… palapag
+32 = {何階|なんがい} = what floor = anong palapag
+33 = －{円|えん} = … yen = … yen
+34 = いくら = how much = magkano
+35 = {百|ひゃく} = hundred = isang daan
+36 = {千|せん} = thousand = isang libo
+37 = {万|まん} = ten thousand = sampung libo
+38 = すみません。 = Excuse me. = Mawalang-galang po.
+39 = どうも。 = Thanks. = Salamat.
+44 = イタリア = Italy = Italya
+45 = スイス = Switzerland = Switzerland
+46 = フランス = France = Pransya
+47 = ジャカルタ = Jakarta = Jakarta
+48 = バンコク = Bangkok = Bangkok
+49 = ベルリン = Berlin = Berlin

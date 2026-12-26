@@ -1,0 +1,39 @@
+01 = {包|つつ}みます = wrap = balutin
+02 = {沸|わ}かします = boil (water) = magpakulo
+03 = {混|ま}ぜます = mix = haluin
+04 = {計算|けいさん}します = calculate = magkuwenta
+05 = {並|なら}びます = stand in line = pumila
+06 = {丈夫|じょうぶ}[な] = strong, sturdy = matibay
+07 = アパート = apartment = apartment
+08 = {弁護士|べんごし} = lawyer = abogado
+09 = {音楽家|おんがくか} = musician = musikero
+10 = {子|こ}どもたち = children = mga bata
+11 = {自然|しぜん} = nature = kalikasan
+12 = {教育|きょういく} = education = edukasyon
+13 = {文化|ぶんか} = culture = kultura
+14 = {社会|しゃかい} = society = lipunan
+15 = {政治|せいじ} = politics = politika
+16 = {法律|ほうりつ} = law = batas
+17 = {戦争|せんそう} = war = digmaan
+18 = {平和|へいわ} = peace = kapayapaan
+19 = {目的|もくてき} = purpose = layunin
+20 = {論文|ろんぶん} = thesis, academic paper = tesis
+21 = {楽|たの}しみ = something to look forward to = kinasasabikan
+22 = ミキサー = blender = blender
+23 = やかん = kettle = takure
+24 = ふた = lid, cap = takip
+25 = {栓抜|せんぬ}き = bottle opener = pambukas ng bote
+26 = {缶切|かんき}り = can opener = abrelata
+27 = {缶詰|かんづめ} = canned food = de-lata
+28 = のし{袋|ぶくろ} = gift money envelope = sobre para sa perang regalo
+29 = ふろしき = wrapping cloth = telang pambalot
+30 = そろばん = abacus = abako
+31 = {体温計|たいおんけい} = thermometer = termometro
+32 = {材料|ざいりょう} = ingredients, materials = sangkap
+33 = ある～ = a certain … = isang …
+34 = {一生懸命|いっしょうけんめい} = with all your effort = buong sikap
+35 = なぜ = why (a little formal) = bakit (pormal)
+36 = どのくらい = how much, how many = gaano, ilan
+41 = [ボーナスが～]{出|で}ます = [a bonus] is paid = matanggap ang bonus
+42 = {半分|はんぶん} = half = kalahati
+43 = ローン = loan = utang, loan

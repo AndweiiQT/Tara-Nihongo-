@@ -1,0 +1,58 @@
+go: Turn an action into a noun with の, and say when or why something happened.
+k: 旅楽妹歌薬海村
+r: {一人|ひとり}で{旅行|りょこう}するのは{楽|たの}しいです。 -- Traveling alone is fun.
+r: {妹|いもうと}は{歌|うた}うのが{上手|じょうず}です。 -- My younger sister is good at singing.
+r: {薬|くすり}を{買|か}うのを{忘|わす}れました。 -- I forgot to buy the medicine.
+r: わたしが{生|う}まれたのは{北海道|ほっかいどう}の{小|ちい}さい{村|むら}です。 -- I was born in a small village in Hokkaido.
+## V のは ～です ~ Doing it is…
+i: You give your opinion about an action.
+b: テニスを=tennis / するのは=doing / おもしろいです=is fun -> Playing tennis is fun.
+p: Dictionary form + の makes a noun. Then は and an adjective: {難|むずか}しい, {楽|たの}しい, {大変|たいへん}, {危険|きけん}.
+f: “Ang paglalaro ng tennis ay masaya.”
+e: {朝|あさ}{早|はや}く{起|お}きる*のは*{気持|きも}ちがいいです。 -- Getting up early feels good.
+e: {一人|ひとり}で{子|こ}どもを{育|そだ}てる*のは*{大変|たいへん}です。 -- Raising a child alone is hard.
+e: {漢字|かんじ}を{覚|おぼ}える*のは*おもしろいです。 -- Memorizing kanji is interesting.
+q: {夜|よる}{一人|ひとり}で＿＿のは{危|あぶ}ないです。 // {歩|ある}く / {歩|ある}き / {歩|ある}いて // Dictionary form + の.
+c: {毎日|まいにち}{日記|にっき}を{書|か}く＿＿{難|むずか}しいです。 // のは / とは / をは // Verb + の + は.
+## V のが ～です ~ Like, good at, fast
+i: You say what someone likes or does well.
+b: わたしは=I / {花|はな}を{育|そだ}てるのが=growing flowers / {好|す}きです=like -> I like growing flowers.
+p: {好|す}き, {嫌|きら}い, {上手|じょうず}, {下手|へた}, {速|はや}い and {遅|おそ}い take が, so the verb takes のが.
+e: {子|こ}どもたちは{絵|え}をかく*のが*{好|す}きです。 -- The children like drawing.
+e: {日本人|にほんじん}は{歩|ある}く*のが*{速|はや}いです。 -- Japanese people walk fast.
+e: {兄|あに}は{料理|りょうり}を{作|つく}る*のが*{上手|じょうず}です。 -- My older brother is good at cooking.
+q: {彼|かれ}は{食|た}べる＿＿{速|はや}いです。 // のが / のを / のに // {速|はや}い takes が.
+c: わたしは{人|ひと}の{前|まえ}で＿＿のが{下手|へた}です。 // {話|はな}す / {話|はな}し / {話|はな}して // Dictionary form + のが.
+## V のを {忘|わす}れました ~ I forgot to
+i: You remember it too late.
+b: {牛乳|ぎゅうにゅう}を=milk / {買|か}うのを=to buy / {忘|わす}れました=forgot -> I forgot to buy milk.
+p: Dictionary form + のを{忘|わす}れました. You did not do it.
+x: {薬|くすり}を{飲|の}んだのを{忘|わす}れました。 >> {薬|くすり}を{飲|の}むのを{忘|わす}れました。 ~ For “forgot to”, keep the dictionary form.
+f: “Nakalimutan kong…”
+e: {電気|でんき}を{消|け}す*のを{忘|わす}れました*。 -- I forgot to turn off the light.
+e: かぎを{掛|か}ける*のを{忘|わす}れて*、{出|で}かけてしまいました。 -- I went out and forgot to lock the door.
+e: {宿題|しゅくだい}をする*のを{忘|わす}れました*。 -- I forgot to do my homework.
+q: {友達|ともだち}に{電話|でんわ}する＿＿{忘|わす}れました。 // のを / のが / のは // {忘|わす}れます takes を.
+c: {切手|きって}を＿＿のを{忘|わす}れて、{手紙|てがみ}を{出|だ}しました。 // はる / はった / はって // Dictionary form + のを{忘|わす}れました.
+## V のを {知|し}っていますか ~ Did you know that
+i: You share news.
+b: {駅前|えきまえ}に{大|おお}きいホテルが=a big hotel by the station / できたのを=that it was built / {知|し}っていますか=do you know -> Did you know a big hotel opened by the station?
+p: Plain form + のを{知|し}っていますか. If you did not know, answer いいえ、{知|し}りませんでした.
+p: {知|し}りませんでした, because now you know.
+e: あした{会議|かいぎ}がある*のを{知|し}っていますか*。 -- Did you know there is a meeting tomorrow?
+e: {木村|きむら}さんに{赤|あか}ちゃんが{生|う}まれた*のを{知|し}っていますか*。 -- Did you know Ms. Kimura had a baby?
+e: {来週|らいしゅう}から{授業|じゅぎょう}が{始|はじ}まる*のを{知|し}っています*か。 -- Do you know that classes start next week?
+q: A：{山田|やまだ}さんが{結婚|けっこん}したのを{知|し}っていますか。　B：いいえ、＿＿。 // {知|し}りませんでした / {知|し}っていません / {知|し}りました // You just learned it.
+c: {田中|たなか}さんが{会社|かいしゃ}をやめた＿＿{知|し}っていますか。 // のを / のは / とを // Plain form + のを{知|し}っていますか.
+## V のは N です ~ It was… that…
+i: You want to stress one piece: the place, time, person or reason.
+b: わたしが{初|はじ}めて{来|き}たのは=the time I first came / {去年|きょねん}の12{月|がつ}です=is last December -> It was last December that I first came.
+p: Move the important part to the end, just before です.
+t: Normal / Stressed
+t: {娘|むすめ}は{北海道|ほっかいどう}で{生|う}まれました / {娘|むすめ}が{生|う}まれたのは{北海道|ほっかいどう}です
+p: Inside the first part, the person takes が.
+e: わたしが{生|う}まれた*のは*{小|ちい}さい{村|むら}*です*。 -- The place where I was born is a small village.
+e: {大切|たいせつ}な*のは*{健康|けんこう}*です*。 -- What matters is health.
+e: このケーキを{作|つく}った*のは*{妹|いもうと}*です*。 -- It was my younger sister who made this cake.
+q: わたしが{日本|にほん}へ{来|き}た＿＿、{去年|きょねん}の4{月|がつ}です。 // のは / のを / のが // The stressed part comes after のは.
+c: {妹|いもうと}が＿＿のは、この{病院|びょういん}です。 // {生|う}まれた / {生|う}まれて / {生|う}まれ // Plain form + のは.

@@ -1,0 +1,20 @@
+01 = [{輸出|ゆしゅつ}が～]{増|ふ}えます = [exports] increase = dumami
+02 = [{輸出|ゆしゅつ}が～]{減|へ}ります = [exports] decrease = kumonti
+03 = [{値段|ねだん}が～]{上|あ}がります = [a price] goes up = tumaas
+04 = [{値段|ねだん}が～]{下|さ}がります = [a price] goes down = bumaba ang presyo
+05 = [ひもが～]{切|き}れます = [a string] snaps = maputol
+06 = [ボタンが～]とれます = [a button] comes off = matanggal
+07 = [{荷物|にもつ}が～]{落|お}ちます = [luggage] falls = mahulog
+08 = [ガソリンが～]なくなります = [gasoline] runs out = maubos
+09 = {変|へん}[な] = strange = kakatwa
+10 = {幸|しあわ}せ[な] = happy = maligaya
+11 = {楽|らく}[な] = easy, comfortable = magaan, komportable
+12 = うまい = tasty = malinamnam
+13 = まずい = tastes bad = hindi masarap
+14 = つまらない = boring = nakakabagot
+15 = {優|やさ}しい = gentle, kind = mapagmahal, mabait
+16 = ガソリン = gasoline = gasolina
+17 = {火|ひ} = fire, flame = apoy
+18 = パンフレット = pamphlet = polyeto
+19 = {今|いま}にも = at any moment = anumang sandali
+20 = わあ = Wow! = Wow!

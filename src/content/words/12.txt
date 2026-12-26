@@ -1,0 +1,45 @@
+01 = {簡単|かんたん}[な] = simple, easy = simple, madali
+02 = {近|ちか}い = near = malapit
+03 = {遠|とお}い = far = malayo
+04 = {速|はや}い = fast = mabilis
+05 = {早|はや}い = early = maaga
+06 = {遅|おそ}い = slow, late = mabagal, huli
+07 = [{人|ひと}が～]{多|おお}い = many [people] = marami
+08 = [{人|ひと}が～]{少|すく}ない = few [people] = kaunti
+09 = {暖|あたた}かい、{温|あたた}かい = warm = maligamgam
+10 = {涼|すず}しい = pleasantly cool = presko
+11 = {甘|あま}い = sweet = matamis
+12 = {辛|から}い = spicy = maanghang
+13 = {重|おも}い = heavy = mabigat
+14 = {軽|かる}い = light (weight) = magaan
+15 = [コーヒーが～]いい = prefer [coffee] = mas gusto
+16 = {季節|きせつ} = season = panahon ng taon
+17 = {春|はる} = spring = tagsibol
+18 = {夏|なつ} = summer = tag-init
+19 = {秋|あき} = autumn = taglagas
+20 = {冬|ふゆ} = winter = taglamig
+21 = {天気|てんき} = weather = lagay ng panahon
+22 = {雨|あめ} = rain = ulan
+23 = {雪|ゆき} = snow = niyebe
+24 = {曇|くも}り = cloudy = maulap
+25 = ホテル = hotel = hotel
+26 = {空港|くうこう} = airport = paliparan
+27 = {海|うみ} = sea = dagat
+28 = {世界|せかい} = world = mundo
+29 = パーティー = party = handaan, party
+30 = [お]{祭|まつ}り = festival = pista
+31 = すき{焼|や}き = sukiyaki (beef hot pot) = sukiyaki
+32 = {刺身|さしみ} = sliced raw fish = sashimi
+33 = [お]すし = sushi = sushi
+34 = てんぷら = tempura = tempura
+35 = {豚肉|ぶたにく} = pork = karneng baboy
+36 = とり{肉|にく} = chicken meat = karneng manok
+37 = {牛肉|ぎゅうにく} = beef = karneng baka
+38 = レモン = lemon = lemon
+39 = {生|い}け{花|ばな} = flower arranging = pag-aayos ng bulaklak
+40 = {紅葉|もみじ} = red autumn leaves = pulang dahon sa taglagas
+41 = どちら = which one (of two) = alin sa dalawa
+42 = どちらも = both = pareho, kapwa
+43 = {一番|いちばん} = the most, number one = pinaka-
+44 = ずっと = by far, much more = higit na, malayong mas
+45 = {初|はじ}めて = for the first time = unang beses

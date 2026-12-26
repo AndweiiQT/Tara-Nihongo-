@@ -1,0 +1,67 @@
+go: Say you make or let someone do something, and ask for permission very politely.
+k: 英教室通好仕事帰
+r: {娘|むすめ}を{英語|えいご}の{教室|きょうしつ}に{通|かよ}わせています。 -- I have my daughter go to English class.
+r: {子|こ}どもに{好|す}きな{仕事|しごと}をさせます。 -- I let my child do the work he likes.
+r: {部下|ぶか}を{大阪|おおさか}へ{出張|しゅっちょう}させました。 -- I sent my staff to Osaka on business.
+r: すみませんが、{早|はや}く{帰|かえ}らせていただけませんか。 -- Excuse me, could you let me go home early?
+## {使役形|しえきけい} ~ How to make the form
+i: First the shape. It covers both “make” and “let”.
+b: {息子|むすこ}を=my son / {買|か}い{物|もの}に=shopping / {行|い}かせました=made go -> I made my son go shopping.
+p: Group 1 changes to the a sound + せます. Group 2 takes させます.
+t: Group / ます form / Make or let
+t: 1 / {行|い}きます / {行|い}かせます
+t: 1 / {飲|の}みます / {飲|の}ませます
+t: 2 / {食|た}べます / {食|た}べさせます
+t: 3 / します, {来|き}ます / させます, {来|こ}させます
+p: Every one works like a Group 2 verb: {行|い}かせて, {行|い}かせない.
+f: “pa-…-in”: pakainin, papuntahin.
+e: {子|こ}どもに{野菜|やさい}を*{食|た}べさせます*。 -- I make my child eat vegetables.
+e: {犬|いぬ}に{水|みず}を*{飲|の}ませました*。 -- I gave the dog water to drink.
+e: {娘|むすめ}に{部屋|へや}を*{掃除|そうじ}させました*。 -- I had my daughter clean her room.
+q: {子|こ}どもに{薬|くすり}を＿＿。(make drink) // {飲|の}ませます / {飲|の}まれます / {飲|の}めます // Group 1: {飲|の}みます → {飲|の}ませます.
+c: {弟|おとうと}に{荷物|にもつ}を＿＿。(make hold) // {持|も}たせます / {持|も}ちさせます / {持|も}たれます // Group 1: {持|も}ちます → {持|も}たせます.
+## N を V-(さ)せます ~ Make someone go
+i: The verb has no を of its own, such as {行|い}きます or {休|やす}みます.
+b: {部長|ぶちょう}は=the manager / {中村|なかむら}さんを=Mr. Nakamura / {大阪|おおさか}へ{出張|しゅっちょう}させます=sends on business -> The manager sends Mr. Nakamura to Osaka on business.
+p: With verbs that take no object, the person takes を.
+p: Use it for people below you: parent to child, boss to staff.
+x: わたしは{部長|ぶちょう}を{手伝|てつだ}わせました。 >> わたしは{部長|ぶちょう}に{手伝|てつだ}っていただきました。 ~ Never use it for someone above you.
+e: わたしは{娘|むすめ}*を*{自由|じゆう}に{遊|あそ}ば*せました*。 -- I let my daughter play freely.
+e: {先生|せんせい}は{熱|ねつ}がある{生徒|せいと}*を*うちへ{帰|かえ}ら*せました*。 -- The teacher sent the student with a fever home.
+e: {息子|むすこ}*を*{塾|じゅく}に{通|かよ}わ*せています*。 -- I have my son go to cram school.
+q: {疲|つか}れていましたから、{娘|むすめ}＿＿{学校|がっこう}を{休|やす}ませました。 // に / が / へ // {学校|がっこう}を is already there, so the person takes に.
+c: {母|はは}は{妹|いもうと}＿＿{買|か}い{物|もの}に{行|い}かせました。 // を / が / で // {行|い}きます has no object: the person takes を.
+## N1 に N2 を V-(さ)せます ~ Make someone do a thing
+i: The verb already has を.
+b: わたしは=I / {娘|むすめ}に=my daughter / ピアノを=the piano / {習|なら}わせます=make/let learn -> I have my daughter learn the piano.
+p: One sentence cannot have two を, so the person takes に.
+t: Verb / Person takes
+t: no object: {行|い}きます / を
+t: with object: {食|た}べます / に
+e: {朝|あさ}は{忙|いそが}しいですから、{娘|むすめ}*に*{朝|あさ}ご{飯|はん}の{準備|じゅんび}を{手伝|てつだ}わ*せます*。 -- Mornings are busy, so I have my daughter help with breakfast.
+e: {先生|せんせい}は{生徒|せいと}*に*{自分|じぶん}の{意見|いけん}を{言|い}わ*せました*。 -- The teacher had the students give their own opinions.
+e: {部長|ぶちょう}は{山田|やまだ}さん*に*{資料|しりょう}を{作|つく}ら*せました*。 -- The manager had Mr. Yamada make the documents.
+q: {母|はは}は{弟|おとうと}＿＿{部屋|へや}を{片付|かたづ}けさせました。 // に / を / が // {部屋|へや}を is there, so the person takes に.
+c: {先生|せんせい}は{生徒|せいと}に{本|ほん}を＿＿。 // {読|よ}ませました / {読|よ}まれました / {読|よ}めました // The teacher made them read.
+## させます: {許可|きょか} ~ Let them do it
+i: The person wants to do it, and you say yes.
+b: {子|こ}どもに=my child / {好|す}きなことを=what he likes / させます=let do -> I let my child do what he likes.
+p: The form is the same for “make” and “let”. Words like {好|す}きな, {自由|じゆう}に and したいなら show it is “let”.
+e: {子|こ}どもが{留学|りゅうがく}したいと{言|い}ったら、{留学|りゅうがく}*させます*。 -- If my child wants to study abroad, I will let him.
+e: {娘|むすめ}に{好|す}きな{物|もの}を{買|か}わ*せました*。 -- I let my daughter buy what she liked.
+e: {子|こ}どもたちを{公園|こうえん}で{自由|じゆう}に{遊|あそ}ば*せています*。 -- We let the children play freely in the park.
+q: {息子|むすこ}が{行|い}きたいと{言|い}ったので、{一人|ひとり}で＿＿。 // {行|い}かせました / {行|い}かれました / {行|い}けました // You let him go.
+c: {子|こ}どもに{自由|じゆう}に{絵|え}を＿＿います。 // かかせて / かかれて / かけて // Let them draw freely.
+## V-(さ)せて いただけませんか ~ Please let me
+i: You ask your boss for permission, very politely.
+b: あした=tomorrow / {休|やす}ませて=let me take off / いただけませんか=could you -> Could you let me take tomorrow off?
+p: The one who acts is you. The other person gives permission.
+t: Who acts / Form
+t: you (the listener) / {説明|せつめい}していただけませんか
+t: me / {説明|せつめい}させていただけませんか
+f: “Puwede po ba akong…?”
+e: すみませんが、ここに{車|くるま}を{止|と}め*させていただけませんか*。 -- Excuse me, could you let me park here?
+e: {気分|きぶん}が{悪|わる}いので、{早|はや}く{帰|かえ}ら*せていただけませんか*。 -- I feel sick, so could you let me go home early?
+e: この{資料|しりょう}をコピー*させていただけませんか*。 -- Could you let me copy these documents?
+q: すみません。{電話|でんわ}を＿＿いただけませんか。(I want to use it) // {使|つか}わせて / {使|つか}って / {使|つか}われて // I act, so the causative.
+c: {友達|ともだち}の{結婚式|けっこんしき}があるので、{早退|そうたい}＿＿いただけませんか。 // させて / して / されて // I leave early with permission.

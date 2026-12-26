@@ -1,5 +1,6 @@
 import { Component, useEffect, type ReactNode } from 'react'
-import { lessonByNumber, partsOf } from './content'
+import { lessonByNumber, partsOf, wordsByNumber } from './content'
+import { nextPart } from './lib/journey'
 import { lessonProgress } from './lib/progress'
 import { useOffline } from './lib/offline'
 import { getSetting, setSetting, useStore } from './lib/store'
@@ -17,13 +18,15 @@ import { Stamp } from './screens/Stamp'
 import { Vocabulary } from './screens/Vocabulary'
 import { Shell, useHash } from './ui/parts'
 
-const SCREENS = { vocabulary: Vocabulary, reading: ReadingPart, listening: ListeningPart, stamp: Stamp }
+const SCREENS = { reading: ReadingPart, listening: ListeningPart, stamp: Stamp }
 function Page({ hash }: { hash: string }) {
   const { events } = useStore(), m = hash.match(/^lesson-(\d+)(?:-(\w+))?$/), n = m ? Number(m[1]) : 0, lesson = lessonByNumber(n), open = partsOf(n).length > 0
   useEffect(() => { if (open && getSetting('lastLesson', 0) !== n) void setSetting('lastLesson', n) }, [n, open])
   const part = lesson && (m![2] ?? lessonProgress(lesson.id, events).next ?? 'stamp')
+  const own = open && !lesson ? m![2] ?? nextPart(n, events) ?? 'lesson' : part
+  if (own === 'vocabulary') return <Vocabulary key={hash} lesson={wordsByNumber(n)!} />
   if (open && (!lesson || part === 'lesson')) return <LessonPart key={n} number={n} />
-  if (lesson) { const S = SCREENS[part as keyof typeof SCREENS] ?? Vocabulary; return <S key={hash} lesson={lesson} /> }
+  if (lesson) { const S = SCREENS[part as keyof typeof SCREENS] ?? Stamp; return <S key={hash} lesson={lesson} /> }
   const learn = Number(hash.match(/^learn-(\d+)$/)?.[1] ?? n)
   if (learn >= 1 && learn <= 50) return <Learn number={learn} />
   if (hash === 'route') return <Route />

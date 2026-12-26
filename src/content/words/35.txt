@@ -1,0 +1,37 @@
+01 = [{花|はな}が～]{咲|さ}きます = [flowers] bloom = mamulaklak
+02 = [{色|いろ}が～]{変|か}わります = [a color] changes = magbago
+03 = {困|こま}ります = be in trouble = mamroblema
+04 = [{丸|まる}を～]{付|つ}けます = draw [a circle] = bilugan
+05 = [{病気|びょうき}が～]{治|なお}ります = [an illness] gets cured = gumaling
+06 = [{故障|こしょう}が～]{直|なお}ります = [a breakdown] is fixed = maayos ang sira
+07 = クリックします = click = i-click
+08 = {入力|にゅうりょく}します = type in, input = mag-type
+09 = {正|ただ}しい = correct = tama
+10 = {向|む}こう = over there, the other side = sa kabila
+11 = {島|しま} = island = isla
+12 = {港|みなと} = port = daungan
+13 = {近所|きんじょ} = neighborhood = kapitbahayan
+14 = {屋上|おくじょう} = rooftop = bubungang puwedeng akyatan
+15 = {海外|かいがい} = overseas = sa ibayong-dagat
+16 = {山登|やまのぼ}り = mountain climbing = pag-akyat ng bundok
+17 = {歴史|れきし} = history = kasaysayan
+18 = {機会|きかい} = opportunity = pagkakataon
+19 = {許可|きょか} = permission = pahintulot
+20 = {丸|まる} = circle = bilog
+21 = ふりがな = furigana, small reading aid = furigana
+22 = {設備|せつび} = facilities, equipment = pasilidad
+23 = レバー = lever = pingga
+24 = キー = key (computer, car) = key
+25 = カーテン = curtain = kurtina
+26 = ひも = string = tali
+27 = {炊飯器|すいはんき} = rice cooker = rice cooker
+28 = {葉|は} = leaf = dahon
+29 = {昔|むかし} = long ago = noong unang panahon
+30 = もっと = more = mas, higit pa
+31 = これで{終|お}わりましょう。 = Let’s finish here. = Dito na tayo magtapos.
+43 = それなら = in that case = kung ganoon
+44 = {夜行|やこう}バス = overnight bus = bus na panggabi
+45 = さあ = Well, I’m not sure… = Ewan ko nga po…
+46 = {旅行社|りょこうしゃ} = travel agency = travel agency
+47 = {詳|くわ}しい = detailed, knows a lot = detalyado, maalam
+48 = スキー{場|じょう} = ski resort = ski resort

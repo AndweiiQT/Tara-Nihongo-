@@ -3,13 +3,10 @@
 Copy the shape of `src/content/lesson-01.json`. The format is in `src/lib/types.ts`. `npm test` finds most mistakes.
 
 ## Steps for lesson NN
-1. **Words.** Read `source/vocabulary/lesson-NN.json`. Use every word with `"extra": false` and skip the rest.
-   - Keep the order. Ids look like `lNN-word`, and never change later.
-   - Many words in lessons 11-25 have no `reading`. Add it, and show me those words so I can check them.
-   - Write the text as `{漢字|かんじ}`. Add a short Taglish meaning where it helps.
-   - Give words that are easy to mix up, or have nearly the same meaning, a shared `confusedWith` or `group`, so a quiz never has two right answers.
-2. **Word audio.** It is already made in `source/word-audio/lesson-NN/`, named by the original id such as `v02-01.mp3`. The voice is VOICEVOX and the pitch follows a standard accent dictionary. Copy only the study words to `public/audio/lesson-NN/` and put the file name in `audio`.
-3. **Lesson.** Lessons 1 to 26 are already written in `src/content/teaching/`. For later lessons, see Grammar below. When you add a full lesson file for 2 to 26, copy its `c:` questions into `ticketCheck` with the same ids (`l02-c1`, `l02-c2`…) and answers.
+1. **Words.** Lessons 2 to 50 are in `src/content/words/NN.txt`, one word per line: `07 = {本|ほん} = book = libro` (number, Japanese, English, Tagalog). The number belongs to my progress: never change or reuse it. Add new words at the end. `src/lib/words.ts` reads the file.
+   - A quiz never shows two words that share an English or Tagalog meaning, so keep different meanings different: `my father` and `father (someone else’s)`.
+2. **Word audio.** `public/audio/words/NN.mp3` holds all words of a lesson in one file. After changing words or voices, run `python3 scripts/pack_words.py`. It needs `source/word-audio/`, and writes the places into `src/content/words/voices.json`.
+3. **Lesson.** Lessons 1 to 50 are already written in `src/content/teaching/`. See Grammar below for the marks. When you add a full lesson file with a reading, copy its `c:` questions into `ticketCheck` with the same ids (`l02-c1`, `l02-c2`…) and answers.
 4. **Reading.** Write an original passage of about 120-300 characters, using only words and grammar up to this lesson. Add 3-4 true or false statements, each with one clear `proof` sentence.
 5. **Listening.** See below.
 6. **Switch it on.** Lessons are never locked: I can open any of them in any order. Import the file in `src/content/index.ts` and add it to `lessons`. A scene picture is optional: put an SVG in `src/art/` and add it to `scenes`.
@@ -27,7 +24,7 @@ Every lesson can also have one original computer-voice conversation. `scripts/vo
 If a lesson has no listening clip yet, tell me. Do not invent one.
 
 ## Grammar (the lesson proper)
-Lessons 1 to 26 are ready in `src/content/teaching/NN.txt`. A new file, such as `27.txt`, appears in the app by itself.
+Lessons 1 to 50 are ready in `src/content/teaching/NN.txt`. Lessons 1 to 26 follow my class slides. Lessons 27 to 50 follow the usual order of the book, because I had no slides for them yet.
 Every point teaches first and shows examples after. One line is one thing, and each line starts with a mark:
 - `go:` what you can do after the lesson. `k:` kanji for the kanji step. `r:` a sentence to read, ` -- ` English. These come first.
 - `## pattern ~ short title` starts a point.

@@ -3,7 +3,7 @@ import { play, wordAudio } from '../lib/audio'
 import { answerQuiz, firstTryRight, quizFinished, quizOptions, startQuiz, type QuizState } from '../lib/quiz'
 import { shuffle } from '../lib/random'
 import { getDraft, newId, record, setDraft } from '../lib/store'
-import type { Lesson, Word } from '../lib/types'
+import type { Word, WordList } from '../lib/types'
 import { usePages } from '../ui/pages'
 import { Big, En, End, go, Ja, Line, Question, Says, Speak } from '../ui/parts'
 import { Frame } from './Frame'
@@ -13,7 +13,7 @@ type Phase = 'list' | 'cards' | 'quiz' | 'recall' | 'done'
 interface Draft { phase: Phase; seed: string; cards: string[]; quiz?: QuizState; recall: string[]; score?: [number, number] }
 const BACK_AFTER = 5
 
-export function Vocabulary({ lesson }: { lesson: Lesson }) {
+export function Vocabulary({ lesson }: { lesson: WordList }) {
   const key = lesson.id + '/vocabulary', words = lesson.vocabulary, word = (id: string) => words.find(w => w.id === id)!
   const fresh = (): Draft => ({ phase: 'list', seed: newId(), cards: words.map(w => w.id), recall: [] })
   const [d, setD] = useState<Draft>(() => { const old = getDraft<Draft>(key); return old?.cards ? old : fresh() })

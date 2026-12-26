@@ -1,0 +1,67 @@
+go: Give advice, say what will probably happen, and what might happen.
+k: 運動明雪降夕方風強夜
+r: {毎日|まいにち}{運動|うんどう}したほうがいいです。 -- You had better exercise every day.
+r: {明日|あした}は{雪|ゆき}が{降|ふ}るでしょう。 -- It will probably snow tomorrow.
+r: {夕方|ゆうがた}から{風|かぜ}が{強|つよ}くなるかもしれません。 -- The wind may get stronger from late afternoon.
+r: {今夜|こんや}は{星|ほし}が{見|み}えるでしょう。 -- You will probably see stars tonight.
+## ～たほうがいいです ~ You had better
+i: Your friend has a fever. You give honest advice.
+b: {薬|くすり}を=medicine / {飲|の}んだ=took (た form) / ほうがいいです=would be better -> You had better take some medicine.
+p: た form + ほうがいいです is advice to do. ない form + ほうがいいです is advice not to do.
+t: Do / Do not
+t: {休|やす}んだほうがいいです / {出|で}かけないほうがいいです
+p: It can sound strong. For a light suggestion, use たらどうですか.
+f: “Mas mabuting magpahinga ka.”
+e: {熱|ねつ}がありますから、{病院|びょういん}へ{行|い}っ*たほうがいいです*。 -- You have a fever, so you should go to the hospital.
+e: {毎日|まいにち}{野菜|やさい}を{食|た}べ*たほうがいいです*よ。 -- You should eat vegetables every day.
+e: きょうはおふろに{入|はい}ら*ないほうがいいです*。 -- You had better not take a bath today.
+q: {疲|つか}れているとき、{早|はや}く＿＿ほうがいいです。 // {寝|ね}た / {寝|ね}て / {寝|ね}よう // た form + ほうがいいです.
+c: {体|からだ}に{悪|わる}いですから、たばこは＿＿ほうがいいです。 // {吸|す}わない / {吸|す}った / {吸|す}って // Advice not to do it.
+## ～でしょう ~ It will probably
+i: You make a careful guess, like a weather report.
+b: あしたは=tomorrow / {雨|あめ}が{降|ふ}る=it rains / でしょう=probably -> It will probably rain tomorrow.
+p: Use the plain form before でしょう. Nouns and な adjectives have no だ.
+t: Type / Before でしょう
+t: Verb / {降|ふ}るでしょう
+t: い adjective / {寒|さむ}いでしょう
+t: な adjective, noun / {暇|ひま}でしょう, {雨|あめ}でしょう
+p: With a question word, でしょうか makes a soft question: {合格|ごうかく}できるでしょうか.
+e: あしたは{晴|は}れる*でしょう*。 -- It will probably be sunny tomorrow.
+e: {山|やま}の{上|うえ}は{寒|さむ}い*でしょう*。 -- It is probably cold on the mountain.
+e: リーさんは{合格|ごうかく}する*でしょうか*。 -- I wonder if Mr. Lee will pass.
+q: {週末|しゅうまつ}の{天気|てんき}は＿＿でしょう。 // {雨|あめ} / {雨|あめ}だ / {雨|あめ}な // Noun + でしょう, without だ.
+c: {彼|かれ}はたぶん＿＿でしょう。 // {来|く}る / {来|き}ます / {来|き}て // Plain form + でしょう.
+## ～かもしれません ~ It might
+i: You are not sure. The chance is small or medium.
+b: {約束|やくそく}の{時間|じかん}に=for the appointment / {間|ま}に{合|あ}わない=not be in time / かもしれません=may -> We may not be in time.
+p: The form before it is the same as before でしょう.
+t: Word / How sure
+t: でしょう / likely
+t: かもしれません / possible, maybe half
+f: “Baka…”
+e: {午後|ごご}から{雪|ゆき}が{降|ふ}る*かもしれません*。 -- It may snow this afternoon.
+e: {道|みち}が{込|こ}んでいますから、{遅|おく}れる*かもしれません*。 -- The road is crowded, so I may be late.
+e: あの{人|ひと}は{先生|せんせい}*かもしれません*。 -- That person may be a teacher.
+q: {荷物|にもつ}が{多|おお}いですから、タクシーのほうが＿＿かもしれません。 // {便利|べんり} / {便利|べんり}だ / {便利|べんり}な // な adjective without だ.
+c: {今晩|こんばん}は＿＿かもしれません。(might not go home) // {帰|かえ}らない / {帰|かえ}りません / {帰|かえ}らなくて // Plain form + かもしれません.
+## きっと・たぶん・もしかしたら ~ How sure are you
+i: You add one small word to show how sure you are.
+b: たぶん=probably / {来|く}るでしょう=will come -> He will probably come.
+p: Match the word with the ending.
+t: Word / Ending / Sure
+t: きっと / ～でしょう / almost certain
+t: たぶん / ～でしょう / likely
+t: もしかしたら / ～かもしれません / only possible
+e: {中村|なかむら}さんは*きっと*{合格|ごうかく}する*でしょう*。 -- Mr. Nakamura will surely pass.
+e: *もしかしたら*、{来月|らいげつ}{引|ひ}っ{越|こ}しする*かもしれません*。 -- I might possibly move next month.
+q: ＿＿{試合|しあい}に{負|ま}けるかもしれません。 // もしかしたら / きっと / ぜひ // It goes with かもしれません.
+c: よく{勉強|べんきょう}しましたから、＿＿{大丈夫|だいじょうぶ}でしょう。 // きっと / もしかしたら / あまり // You are almost certain.
+## {数量|すうりょう}で ~ Within, for that much
+i: You say how much time or money is enough.
+b: 1{週間|しゅうかん}で=in one week / {治|なお}ります=gets better -> It will get better in a week.
+p: で after an amount shows the limit or the cost.
+p: With time it answers “How long does it take to finish?”
+e: この{仕事|しごと}は30{分|ぷん}*で*できます。 -- This job can be done in 30 minutes.
+e: このパソコンは5{万円|まんえん}*で*{買|か}えます。 -- You can buy this computer for 50,000 yen.
+q: けがは2{週間|しゅうかん}＿＿{治|なお}りました。 // で / に / を // The time needed to finish: で.
+c: {駅|えき}まで10{分|ぷん}＿＿{行|い}けます。 // で / が / へ // Within ten minutes.

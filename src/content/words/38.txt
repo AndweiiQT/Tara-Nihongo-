@@ -1,0 +1,38 @@
+01 = [{旅行|りょこう}に～]{参加|さんか}します = join [a tour] = sumali
+02 = {育|そだ}てます = raise, bring up = magpalaki
+03 = {運|はこ}びます = carry, transport = buhatin, ihatid
+04 = {入院|にゅういん}します = be hospitalized = ma-ospital
+05 = {退院|たいいん}します = leave the hospital = lumabas ng ospital
+06 = [{電源|でんげん}を～]{入|い}れます = switch on [the power] = buksan ang kuryente
+07 = [{電源|でんげん}を～]{切|き}ります = switch off [the power] = patayin ang kuryente
+08 = [かぎを～]{掛|か}けます = lock [with a key] = i-lock
+09 = [うそを～]つきます = tell [a lie] = magsinungaling
+10 = {気持|きも}ちがいい = pleasant, feels good = masarap sa pakiramdam
+11 = {気持|きも}ちが{悪|わる}い = unpleasant, gross = nakakadiri
+12 = {大|おお}きな～ = big … = malaking …
+13 = {小|ちい}さな～ = small … = maliit na …
+14 = {赤|あか}ちゃん = baby = sanggol
+15 = {小学校|しょうがっこう} = elementary school = elementarya
+16 = {中学校|ちゅうがっこう} = junior high school = junior high school
+17 = {駅前|えきまえ} = in front of the station = harap ng istasyon
+18 = {海岸|かいがん} = coast, seashore = baybayin
+19 = {工場|こうじょう} = factory = pabrika
+20 = {村|むら} = village = nayon
+21 = かな = kana script = kana
+22 = {指輪|ゆびわ} = ring = singsing
+23 = {電源|でんげん} = power switch = switch ng kuryente
+24 = {習慣|しゅうかん} = custom, habit = kaugalian
+25 = {健康|けんこう} = health = kalusugan
+26 = ～{製|せい} = made in … = gawa sa …
+27 = おととし = the year before last = dalawang taon na ang nakaraan
+28 = [あ、]いけない。 = Oh no! = Naku!
+29 = お{先|さき}に[{失礼|しつれい}します]。 = Goodbye, I’m leaving before you. = Mauna na po ako.
+33 = {回覧|かいらん} = notice passed around = paikot na paunawa
+34 = {研究室|けんきゅうしつ} = professor’s office, lab = silid-pananaliksik
+35 = きちんと = neatly, properly = maayos
+36 = {整理|せいり}します = put in order = isaayos
+37 = {方法|ほうほう} = method = pamamaraan
+38 = ～という = called … = tinatawag na …
+39 = －{冊|さつ} = counter for books = bilang ng libro
+40 = はんこ = name stamp, seal = pantatak ng pangalan
+41 = [はんこを～]{押|お}します = press [a seal], stamp = magtatak

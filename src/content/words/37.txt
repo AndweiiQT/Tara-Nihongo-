@@ -1,0 +1,40 @@
+01 = {褒|ほ}めます = praise = purihin
+02 = しかります = scold = pagalitan
+03 = {誘|さそ}います = invite (to do something together) = yayain
+04 = {招待|しょうたい}します = invite (to a party) = imbitahan
+05 = {頼|たの}みます = ask (a favor) = makiusap
+06 = {注意|ちゅうい}します = warn, caution = pagsabihan
+07 = とります = steal, take = nakawin
+08 = {踏|ふ}みます = step on = apakan
+09 = {壊|こわ}します = break, destroy = sirain
+10 = {汚|よご}します = make dirty = dumihan
+11 = {行|おこな}います = hold, carry out = isagawa
+12 = {輸出|ゆしゅつ}します = export = mag-export
+13 = {輸入|ゆにゅう}します = import = mag-import
+14 = {翻訳|ほんやく}します = translate = magsalin
+15 = {発明|はつめい}します = invent = mag-imbento
+16 = {発見|はっけん}します = discover = makatuklas
+17 = {米|こめ} = rice (uncooked) = bigas
+18 = {麦|むぎ} = wheat, barley = trigo
+19 = {石油|せきゆ} = petroleum, oil = langis
+20 = {原料|げんりょう} = raw material = hilaw na materyal
+21 = インスタントラーメン = instant noodles = instant noodles
+22 = デート = date (with someone) = deyt
+23 = {泥棒|どろぼう} = thief = magnanakaw
+24 = {警官|けいかん} = police officer = pulis
+25 = {世界中|せかいじゅう} = all over the world = buong mundo
+26 = ～{中|じゅう} = all over … = buong …
+27 = －{世紀|せいき} = … century = ika-… siglo
+28 = {何語|なにご} = what language = anong wika
+29 = だれか = somebody = may isang tao
+30 = よかったですね。 = That’s great for you. = Buti naman po.
+39 = {皆様|みなさま} = everyone (very polite) = kayong lahat po
+40 = [うちが～]{焼|や}けます = [a house] burns down = masunog
+41 = その{後|ご} = after that = pagkaraan niyon
+42 = {世界遺産|せかいいさん} = World Heritage Site = World Heritage Site
+43 = ～の{一|ひと}つ = one of the … = isa sa mga …
+44 = {金色|きんいろ} = gold color = kulay ginto
+45 = {本物|ほんもの} = the real thing = tunay, orihinal
+46 = {金|きん} = gold = ginto
+47 = －キロ = … kilograms, … kilometers = … kilo, … kilometro
+48 = {美|うつく}しい = beautiful = marikit

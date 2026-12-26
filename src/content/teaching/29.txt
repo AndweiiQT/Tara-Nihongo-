@@ -1,0 +1,65 @@
+go: Describe the state of things, say something is finished, and show regret.
+k: 開題終電気駅
+r: {窓|まど}が{開|あ}いています。 -- The window is open.
+r: {電気|でんき}が{消|き}えています。 -- The light is off.
+r: {宿題|しゅくだい}はもう{終|お}わってしまいました。 -- I have already finished my homework.
+r: {駅|えき}にかばんを{忘|わす}れてしまいました。 -- I left my bag at the station.
+## V ています ({状態|じょうたい}) ~ How it looks now
+i: You see the result of a change. The door is open and you do not care who opened it.
+b: {窓|まど}が=the window / {開|あ}いています=is open -> The window is open.
+p: With verbs like {開|あ}きます or {壊|こわ}れます, ています means the change happened and you see the result.
+t: It happens / State now
+t: {開|あ}きます / {開|あ}いています (open)
+t: {閉|し}まります / {閉|し}まっています (closed)
+t: つきます / ついています (on)
+t: {消|き}えます / {消|き}えています (off)
+t: {壊|こわ}れます / {壊|こわ}れています (broken)
+p: These verbs take が. Nobody “does” the action.
+f: “Nakabukas ang bintana.” Tulad ng “naka-…”.
+e: あ、コップが{割|わ}れ*ています*。 -- Oh, the glass is broken.
+e: {電気|でんき}がつい*ています*から、{人|ひと}がいます。 -- The light is on, so someone is there.
+e: この{道|みち}は{込|こ}ん*でいます*。 -- This road is crowded.
+q: ドアが＿＿。(It is closed now.) // {閉|し}まっています / {閉|し}めています / {閉|し}まります // The state after closing.
+c: このパソコンは＿＿から、{使|つか}えません。 // {壊|こわ}れています / {壊|こわ}しています / {壊|こわ}れます // It is in a broken state.
+## Nは V ています ~ About the thing you mean
+i: You already have the thing in mind and say its state.
+b: このいすは=as for this chair / {壊|こわ}れています=is broken -> This chair is broken.
+p: Use が when you report what you just saw. Use は when you talk about a thing you both know.
+t: Just noticed / Already the topic
+t: いすが{壊|こわ}れています / このいすは{壊|こわ}れています
+e: この{自動販売機|じどうはんばいき}*は*{壊|こわ}れ*ています*。 -- This vending machine is broken.
+e: その{店|みせ}*は*もう{閉|し}まっ*ています*よ。 -- That shop is already closed.
+e: このシャツ*は*ちょっと{汚|よご}れ*ています*ね。 -- This shirt is a little dirty.
+q: この{袋|ふくろ}＿＿{破|やぶ}れています。ほかのをください。 // は / を / に // You talk about this bag.
+c: このコップ＿＿{汚|よご}れています。{取|と}り{替|か}えてください。 // は / を / で // The cup is the topic.
+## V てしまいました・てしまいます ~ All done
+i: You want to say it is completely finished.
+b: {宿題|しゅくだい}を=homework / {全部|ぜんぶ}=all / してしまいました=did completely -> I finished all my homework.
+p: て form + しまいました stresses that it is completely done. もう and {全部|ぜんぶ} often come along.
+p: てしまいます is for a plan: “I will get it done.”
+f: “Natapos ko na lahat.”
+e: この{本|ほん}はもう{全部|ぜんぶ}{読|よ}ん*でしまいました*。 -- I have already read this whole book.
+e: {昼|ひる}ご{飯|はん}までにレポートを{書|か}い*てしまいます*。 -- I will get the report done by lunch.
+e: お{菓子|かし}を{全部|ぜんぶ}{食|た}べ*てしまいました*。 -- I ate up all the sweets.
+q: {会議|かいぎ}の{資料|しりょう}はもう＿＿しまいました。 // {作|つく}って / {作|つく}り / {作|つく}る // て form + しまいました.
+c: 5{時|じ}までにこの{仕事|しごと}を＿＿。(I will finish it) // やってしまいます / やっています / やってあります // A plan to complete it.
+## V てしまいました ({残念|ざんねん}) ~ Oh no
+i: Something bad happened and you feel sorry about it.
+b: パスポートを=passport / なくしてしまいました=lost, sadly -> I lost my passport.
+p: Same form, different feeling: regret or embarrassment. The situation tells you which one it is.
+f: “Naku, nawala ko.” May panghihinayang.
+e: {電車|でんしゃ}にかばんを{忘|わす}れ*てしまいました*。 -- I left my bag on the train.
+e: {大切|たいせつ}なカメラが{壊|こわ}れ*てしまいました*。 -- My precious camera broke.
+e: {約束|やくそく}の{時間|じかん}に{遅|おく}れ*てしまいました*。すみません。 -- I was late for the appointment. I’m sorry.
+q: かぎを＿＿しまいました。どうしましょう。 // なくして / なくし / なくなって // て form of なくします.
+c: すみません。コップを＿＿。(regret) // {割|わ}ってしまいました / {割|わ}ってあります / {割|わ}っています // You are sorry you broke it.
+## ～ました ({見|み}つけた) ~ Found it
+i: You find the thing you were looking for.
+b: ありましたよ=there it is -> Found it!
+p: When you find something, Japanese uses the past: ありました. The moment of finding is finished.
+p: Say あ、ありました for things and あ、いました for people or animals.
+e: かぎはどこですか。あ、*ありました*。 -- Where is the key? Ah, here it is.
+e: {田中|たなか}さんは？あ、あそこに*いました*。 -- Where is Mr. Tanaka? Ah, there he is.
+e: わたしの{傘|かさ}、*ありました*。よかった。 -- I found my umbrella. What a relief.
+q: めがね、めがね…。あ、＿＿。 // ありました / あります / いました // You just found a thing.
+c: {猫|ねこ}はどこ？あ、＿＿。 // いました / ありました / います // A cat is alive: いました.

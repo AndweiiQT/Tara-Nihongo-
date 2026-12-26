@@ -1,0 +1,20 @@
+01 = [ビザが～]{要|い}ります = need [a visa] = kailanganin
+02 = {調|しら}べます = look up, check = alamin, saliksikin
+03 = {修理|しゅうり}します = repair = kumpunihin
+04 = {僕|ぼく} = I (casual, men) = ako (kaswal)
+05 = {君|きみ} = you (casual) = ikaw (kaswal)
+06 = ～{君|くん} = friendly title for boys, juniors = tawag sa lalaking kaibigan
+07 = うん = yeah (casual yes) = oo (kaswal)
+08 = ううん = nope (casual no) = hindi (kaswal)
+09 = {言葉|ことば} = word, language = salita
+10 = {着物|きもの} = kimono = kimono
+11 = ビザ = visa = visa
+12 = {初|はじ}め = the beginning = simula
+13 = {終|お}わり = the end = wakas
+14 = こっち = here, this way (casual) = dito (kaswal)
+15 = そっち = there, that way (casual) = diyan (kaswal)
+16 = あっち = over there (casual) = doon (kaswal)
+17 = どっち = which one, where (casual) = alin, saan (kaswal)
+18 = みんなで = all together = sama-sama
+19 = ～けど = …, but (casual) = …, kaso …
+20 = おなかがいっぱいです = I’m full. = Busog na ako.

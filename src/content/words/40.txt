@@ -1,0 +1,45 @@
+01 = {数|かぞ}えます = count = magbilang
+02 = {測|はか}ります = measure (length, temperature) = sukatin
+03 = {量|はか}ります = weigh = timbangin
+04 = {確|たし}かめます = make sure, confirm = tiyakin
+05 = [サイズが～]{合|あ}います = [a size] fits = kasya
+06 = {出発|しゅっぱつ}します = depart = umalis (biyahe)
+07 = {到着|とうちゃく}します = arrive (formal) = dumating (pormal)
+08 = {酔|よ}います = get drunk = malasing
+09 = うまくいきます = go well = maging maayos
+10 = [{問題|もんだい}が～]{出|で}ます = [a question] appears on a test = lumabas sa eksamen
+11 = {相談|そうだん}します = talk over, ask for advice = kumonsulta
+12 = {必要|ひつよう}[な] = necessary = kailangan
+13 = {天気予報|てんきよほう} = weather forecast = ulat-panahon
+14 = {忘年会|ぼうねんかい} = year-end party = party sa katapusan ng taon
+15 = {新年会|しんねんかい} = New Year party = party sa Bagong Taon
+16 = {二次会|にじかい} = second party, afterparty = kasunod na inuman
+17 = {発表会|はっぴょうかい} = presentation event, recital = palatuntunan
+18 = {大会|たいかい} = tournament, convention = paligsahan
+19 = マラソン = marathon = marathon
+20 = コンテスト = contest = patimpalak
+21 = {表|おもて} = front side = harap, mukha
+22 = {裏|うら} = back side = likod, kabila
+23 = まちがい = mistake = pagkakamali
+24 = {傷|きず} = scratch, wound = gasgas, sugat
+25 = ズボン = trousers = pantalon
+26 = [お]{年寄|としよ}り = elderly person = matanda
+27 = {長|なが}さ = length = haba
+28 = {重|おも}さ = weight = bigat
+29 = {高|たか}さ = height = taas
+30 = {大|おお}きさ = size = laki
+31 = －{便|びん} = flight number … = flight …
+32 = －{個|こ} = counter for small things = bilang ng maliliit na bagay
+33 = －{本|ほん}（{本|ぽん}、{本|ぼん}） = counter for long things = bilang ng mahahabang bagay
+34 = －{杯|はい}（{杯|ぱい}、{杯|ばい}） = … cups, … glasses = … tasa, … baso
+35 = －センチ = … centimeters = … sentimetro
+36 = －ミリ = … millimeters = … milimetro
+37 = －グラム = … grams = … gramo
+38 = ～{以上|いじょう} = … or more = … o higit pa
+39 = ～{以下|いか} = … or less = … o mas mababa
+45 = どうでしょうか。 = What do you think? (polite) = Ano po kaya sa tingin ninyo?
+46 = テスト = test = pagsusulit
+47 = {成績|せいせき} = grades, results = marka, grado
+48 = ところで = by the way = siya nga pala
+49 = いらっしゃいます = come (respectful) = dumating po
+50 = {様子|ようす} = condition, how things look = kalagayan

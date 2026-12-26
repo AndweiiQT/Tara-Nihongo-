@@ -1,0 +1,40 @@
+01 = {切|き}ります = cut = maghiwa, gumupit
+02 = {送|おく}ります = send = magpadala
+03 = あげます = give = magbigay
+04 = もらいます = receive = tumanggap
+05 = {貸|か}します = lend = magpahiram
+06 = {借|か}ります = borrow = manghiram
+07 = {教|おし}えます = teach = magturo
+08 = {習|なら}います = learn from someone = matuto, magpaturo
+09 = [{電話|でんわ}を～]かけます = make [a phone call] = tumawag
+10 = {手|て} = hand = kamay
+11 = はし = chopsticks = chopsticks
+12 = スプーン = spoon = kutsara
+13 = ナイフ = knife = kutsilyo
+14 = フォーク = fork = tinidor
+15 = はさみ = scissors = gunting
+16 = パソコン = personal computer = PC
+17 = ケータイ = mobile phone = cellphone
+18 = メール = email = email
+19 = {年賀状|ねんがじょう} = New Year’s card = kard pang-Bagong Taon
+20 = パンチ = hole puncher = pambutas ng papel
+21 = ホッチキス = stapler = stapler
+22 = セロテープ = clear tape = Scotch tape
+23 = {消|け}しゴム = eraser = pambura
+24 = {紙|かみ} = paper = papel
+25 = {花|はな} = flower = bulaklak
+26 = シャツ = shirt = kamiseta, polo
+27 = プレゼント = present, gift = regalo
+28 = {荷物|にもつ} = luggage, parcel = bagahe
+29 = お{金|かね} = money = pera
+30 = {切符|きっぷ} = ticket (train, bus) = tiket
+31 = クリスマス = Christmas = Pasko
+32 = {父|ちち} = my father = tatay ko
+33 = {母|はは} = my mother = nanay ko
+34 = お{父|とう}さん = father (someone else’s) = tatay ng iba
+35 = お{母|かあ}さん = mother (someone else’s) = nanay ng iba
+36 = もう = already = na (tapos na)
+37 = まだ = not yet = hindi pa
+38 = これから = from now on, soon = mula ngayon
+39 = [～、]すてきですね。 = What a nice …! = Ang ganda naman ng …!
+46 = スペイン = Spain = Espanya
