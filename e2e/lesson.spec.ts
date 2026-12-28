@@ -11,6 +11,7 @@ async function fits(p: Page) {
 }
 /** Lesson pages turn like slides: nothing may be cut off or need scrolling. */
 async function noScroll(p: Page, where: string) {
+  await p.evaluate(() => document.fonts.ready.then(() => new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)))))
   await p.evaluate(() => { document.getAnimations().forEach(a => { try { a.finish() } catch { /* endless ones keep running */ } }) })
   await fits(p); expect(await p.evaluate(() => { const r = (q: string) => document.querySelector(q)?.getBoundingClientRect(), a = r('.steps button:last-child'), b = r('.top .lesson-nav'); return !!a && !!b && a.right > b.left + 1 && a.left < b.right && a.bottom > b.top + 1 && a.top < b.bottom }), `${where} tabs under the lesson switcher`).toBe(false)
   expect(await p.evaluate(() => ({ page: document.documentElement.scrollHeight - innerHeight > 1, cut: [...document.querySelectorAll('.col, .forms, .sheet, .play, .try button')].filter(e => e.scrollHeight > e.clientHeight + 2 || e.scrollWidth > e.clientWidth + 1).map(e => e.className) })), where).toEqual({ page: false, cut: [] })

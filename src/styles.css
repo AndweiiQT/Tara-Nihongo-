@@ -472,7 +472,7 @@ rt { font-size: .5em; color: var(--furigana) }
 
 /* Pages with the menu */
 .page { width: min(1240px, 100%); margin: 0 auto; padding: max(12px, env(safe-area-inset-top)) 16px 22px; display: grid; gap: 14px; align-content: start } .page-head { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 18px } .page-head h1 { margin: 0 auto 0 0; font-size: 27px; line-height: 1.25; font-weight: 800 } .page h2, .under h2 { font-size: 19px; font-weight: 800 } .page-head .lesson-nav { margin: 0 } .back, .lead-row a { text-decoration: none; font-weight: 700 }
-.seg { background: #e6eff2 } .seg button { transition: background .2s } .seg [aria-pressed=true] { box-shadow: 0 2px 0 #cbd9df } .lesson-nav { background: none } .lesson-nav b, .lesson-nav label { font-weight: 700; font-size: 16px } .here { white-space: nowrap }
+.seg { background: #e6eff2 } .seg button { transition: background .2s } .seg [aria-pressed=true] { box-shadow: 0 2px 0 #cbd9df } .lesson-nav { background: none } .lesson-nav b, .lesson-nav label { font-weight: 700; font-size: 16px }
 .tickets { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 12px } .tickets li { animation: rise .4s ease-out backwards } .tickets a { height: 100%; min-height: 78px; padding: 10px 16px; display: flex; align-items: center; gap: 16px; color: var(--ink); text-decoration: none } .tickets span { flex: 1; min-width: 0 } .tickets strong { display: block; font-size: 18px; line-height: 1.35 } .tickets small { display: block; font-size: 15px; line-height: 1.3 } .tickets .here { background: var(--tara-yellow); border-color: #e9c33d; white-space: normal } .tickets .here .num { background: var(--signal-red) } .tickets .soon .num { background: #dbe6ea; color: var(--ink) } .tickets .stamp { width: 42px; height: 42px; border-width: 3px; font-size: 20px; background: #fff }
 .regions { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px } .regions button { padding: 8px 4px } .regions span { display: grid; align-items: end; justify-items: center; height: 38px } .regions img { max-width: 80%; max-height: 38px } .regions b { display: block; font-size: 15px; font-weight: 800; padding-top: 4px } .regions small { font-size: 14px } .regions [aria-pressed=true] { background: var(--tara-yellow); border-color: #e9c33d }
 
@@ -559,17 +559,17 @@ rt { font-size: .5em; color: var(--furigana) }
 @media (min-width: 760px) and (max-width: 819px) { .play .top { gap: 6px } .play .top .steps button { padding-inline: 7px } }
 /* Monitors: larger lesson text, and short pages sit in the middle of the screen instead of at the top. */
 @media (min-width: 1200px) and (min-height: 820px) {
-  .play:is(.on-lesson, .on-reading, .on-vocabulary):not(:has(.stage)) { --z: 1.2; zoom: var(--z); height: calc(100dvh / var(--z)) }
+  .play:is(.on-lesson, .on-reading, .on-vocabulary, .on-listening):not(:has(.stage)) { --z: 1.2; zoom: var(--z); height: calc(100dvh / var(--z)) }
   .on-lesson .sheet::before { content: ''; flex: 1 1 0 } .on-lesson .sheet::after { content: ''; flex: 1.5 1 0 }
   .on-lesson .sheet:has(.measuring)::before, .on-lesson .sheet:has(.measuring)::after { flex: 0 0 0 }
   .on-lesson .sheet > .fit:not(:has(.measuring)) { flex: none }
   .on-lesson .sheet { gap: 16px } .on-lesson .point-list { gap: 18px; margin-top: 8px } .on-lesson .point-list button { min-height: 104px }
 }
-@media (min-width: 1500px) and (min-height: 900px) { .play:is(.on-lesson, .on-reading, .on-vocabulary):not(:has(.stage)) { --z: 1.35 } }
-@media (min-width: 2200px) and (min-height: 1100px) { .play:is(.on-lesson, .on-reading, .on-vocabulary):not(:has(.stage)) { --z: 1.6 } }
+@media (min-width: 1500px) and (min-height: 900px) { .play:is(.on-lesson, .on-reading, .on-vocabulary, .on-listening):not(:has(.stage)) { --z: 1.35 } }
+@media (min-width: 2200px) and (min-height: 1100px) { .play:is(.on-lesson, .on-reading, .on-vocabulary, .on-listening):not(:has(.stage)) { --z: 1.6 } }
 @media (min-width: 760px) { .play .sheet + .foot > div { width: min(1240px, 100%) } }
 @media (min-width: 1200px) and (min-height: 820px) {
-  .on-reading .sheet::before { content: ''; flex: 1 1 0 } .on-reading .sheet::after { content: ''; flex: 1.5 1 0 }
+  :is(.on-reading, .on-listening) .sheet::before { content: ''; flex: 1 1 0 } :is(.on-reading, .on-listening) .sheet::after { content: ''; flex: 1.5 1 0 }
   .on-lesson .recap { min-height: 92px; padding: 14px 22px } .on-lesson .recap > .ja, .on-lesson .recap .marked, .on-lesson .recap > :not(b) { font-size: 22px } .on-lesson .recap b, .on-lesson .recap b .ja { font-size: 18px }
   .on-lesson .pages .try .options button { padding-inline: 8px } .on-lesson .pages .try .options button .ja { overflow-wrap: normal; white-space: nowrap; font-size: 18px } .on-lesson .pages .try .options.stack button .ja { white-space: normal }
   .on-lesson .pages .try .options:not(.stack) { display: flex; flex-wrap: wrap } .on-lesson .pages .try .options:not(.stack) button { flex: 1 1 auto; width: auto; min-width: 100px }
@@ -582,3 +582,25 @@ rt { font-size: .5em; color: var(--furigana) }
 @media (min-width: 760px) and (max-height: 700px) { .stage:not(.trace, .five) { gap: 14px } .stage:not(.trace, .five) .who .figure { width: 92px } .stage:not(.trace, .five) .options button { min-height: 54px } .stage:not(.trace, .five) .them { margin-bottom: 12px } }
 @media (max-width: 759px) { .cars.n3 .car:nth-of-type(3) { grid-column: 1 / -1 } }
 @media (max-width: 599px) and (max-height: 760px) { .stage { gap: 12px } .stage .options { gap: 8px } .stage .options button { min-height: 54px } }
+/* Phones: the picture ends under the title, and the parts of the lesson stand below it with room around them. */
+@media (max-width: 759px) {
+  .scene { display: grid; background: #fff } .scene .title { grid-area: 1 / 1; min-height: 0; padding-bottom: 50vw; background: var(--sky) } .scene .cloud { z-index: 1 }
+  .scene .land { grid-area: 1 / 1; position: relative; inset: auto; align-self: end; left: -14%; width: 150%; min-width: 0; z-index: 0; pointer-events: none } .scene .title { z-index: auto } .scene .title > * { position: relative; z-index: 2 } .scene .land { z-index: 1 }
+  .scene .cars { grid-area: 2 / 1; padding: 20px 20px 4px }
+}
+.cloud { overflow: visible } .under h2 a { margin-block: -10px -6px; position: relative; z-index: 1 }
+@media (max-width: 759px) { .car { border: 2px solid var(--line); border-bottom: 5px solid #c6d5dd } .car.on { border-color: #e9c33d; border-bottom-color: #d8a92c } .under h2 a { padding-top: 0; min-height: 40px; margin-block: -8px -4px } .under .tickets { margin-top: 6px } }
+/* Tablets: the landmark stands between the title and the edge, not behind it. */
+@media (min-width: 760px) and (max-width: 1099px) { .scene .land { left: -12% } }
+/* Very small phones */
+@media (max-width: 350px) {
+  .top .lesson-nav { gap: 0; margin-inline: auto 0 } .top .lesson-nav label, .top .lesson-nav > b { font-size: 14px; padding-inline: 0 } .top .x { width: 40px } .top .text-menu > summary { padding-inline: 4px; min-width: 40px } .top .lesson-nav > :is(a, i, span) { width: 36px; min-width: 36px }
+  .regions b { font-size: 12px } .regions small { font-size: 12px } .regions { gap: 6px } .regions button { padding-inline: 1px } .seg button { padding-inline: 8px; min-width: 0; font-size: 14px } .who { gap: 12px } .who .figure { width: 58px } .them { padding: 8px 12px 10px } .ask { font-size: 19px } .rows > * { flex-wrap: wrap } .point-list button { min-height: 54px }
+  .five.narrow .who .figure { display: none } .five.narrow .them::before { content: none } .five.narrow .them { margin-bottom: 0 }
+}
+@media (max-width: 599px) and (max-height: 600px) { .five.narrow .big-pad { max-height: 190px; width: auto } .options button { min-height: 48px } .stage .options { gap: 7px } }
+/* Clouds stay clear of titles and buttons. */
+@media (min-width: 760px) { .scene .cloud { top: 21%; right: 3% } .scene .c2 { top: 5%; right: auto; left: 64% } } @media (min-width: 760px) and (max-width: 1399px) { .scene .c2 { display: none } }
+.mistake-list li > span { min-width: 0; overflow-wrap: anywhere } @media (max-width: 350px) { .mistake-list li { flex-wrap: wrap } }
+@media (max-width: 599px) and (max-height: 600px) { .five.narrow .big-pad { max-height: 150px } .five.narrow { gap: 6px } }
+@media (max-width: 759px) { .under h2 a { min-height: 44px; margin-block: -10px -8px } .under .tickets { margin-top: 12px } }

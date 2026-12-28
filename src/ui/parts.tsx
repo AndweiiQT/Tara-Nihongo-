@@ -83,7 +83,7 @@ export function Question({ label, prompt, items, right, stack, why, onAnswer, on
   useLayoutEffect(() => { if (checked) stage.current?.querySelector('.right')?.scrollIntoView({ block: 'nearest' }) }, [checked])
   return <><main className={`stage ${above ? 'with-player' : ''}`} ref={stage}>{above}<Says mood={mood === 'ok' ? 'yay' : mood === 'no' ? 'oops' : 'ask'} label={label}>{prompt}</Says>
     <div className={`options ${stack ? 'stack' : ''} ${items.length === 3 ? 'three' : ''}`}>{items.map((o, i) => <button key={o.key} type="button" disabled={checked} aria-pressed={sel === o.key} className={checked ? o.key === right ? 'right' : o.key === sel ? 'wrong' : 'quiet' : ''} onClick={() => setSel(o.key)}><kbd aria-hidden="true">{i + 1}</kbd><span>{o.node}</span></button>)}</div></main>
-    <Foot mood={mood}><div className="why" aria-live="polite">{checked ? <><b>{ok ? 'Ayos, that is right.' : <>Sayang, it is {items.find(x => x.key === right)?.node}</>}</b><div>{why(ok)}</div></> : extra}</div>
+    <Foot mood={mood}><div className="why" aria-live="polite">{checked ? <><b>{ok ? 'Ayos, that is right.' : <>Sayang! The answer: {items.find(x => x.key === right)?.node}</>}</b><div>{why(ok)}</div></> : extra}</div>
       <button type="button" className={`big-button ${mood}`} disabled={sel === null} onClick={act}>{checked ? next : 'Check'}</button></Foot></>
 }
 /** The end of a task. */
